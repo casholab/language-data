@@ -1,0 +1,45 @@
+{
+  "language_code": "bo",
+  "script_code": "Tibt",
+  "spacing_type": "SYLLABLE_MARKED",
+  "primary_attributes": {
+    "boundary_marking": "EXPLICIT_SEPARATOR",
+    "segmentation_unit": "SYLLABLE",
+    "segmentation_predictability": "DETERMINISTIC",
+    "space_semantics": "PHRASE_DELIMITER",
+    "internal_separators": true
+  },
+  "secondary_attributes": {
+    "script_mixing_cues": false,
+    "cursive_joining": false,
+    "vowel_representation": "DIACRITIC",
+    "pedagogical_spacing": false,
+    "line_break_rules": "SYLLABLE_BOUNDARY"
+  },
+  "separator_character": {
+    "codepoint": "U+0F0B",
+    "name": "TIBETAN MARK INTERSYLLABIC TSHEG",
+    "glyph": "་",
+    "function": "SYLLABLE_SEPARATOR"
+  },
+  "computational": {
+    "tokenization_difficulty": 2,
+    "recommended_approach": "SEPARATOR_SPLIT",
+    "common_tokenizers": ["botok", "pybo"],
+    "ambiguity_notes": "Syllable segmentation is trivial (split on tsheg). Word segmentation requires morphological analysis as words span multiple syllables. Compound detection is the main challenge."
+  },
+  "notes": "Tibetan uses tsheg (་) after every syllable. Words are multi-syllable units not explicitly marked. Shad (།) marks phrase/sentence boundaries. Double shad (༎) marks section breaks. Spaces may appear in modern digital text but are not traditional.",
+  "examples": [
+    {
+      "text": "བོད་སྐད་སློབ་སྦྱོང་བྱེད་པ།",
+      "segmented": "བོད་སྐད་|སློབ་སྦྱོང་|བྱེད་པ",
+      "translation": "Studying Tibetan language"
+    },
+    {
+      "text": "ང་བོད་ལ་འགྲོ་གི་ཡོད།",
+      "segmented": "ང་|བོད་|ལ་|འགྲོ་གི་|ཡོད",
+      "translation": "I am going to Tibet"
+    }
+  ]
+}
+

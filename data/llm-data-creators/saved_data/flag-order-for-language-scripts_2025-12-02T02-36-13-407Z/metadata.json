@@ -1,0 +1,52 @@
+{
+  "name": "flag-order-for-language-scripts",
+  "promptHash": "d19cf5668e6bd215",
+  "startedAt": "2025-12-02T02:37:28.102Z",
+  "models": [
+    {
+      "id": "openai/gpt-5.1",
+      "name": "GPT-5.1"
+    }
+  ],
+  "grader": null,
+  "settings": {
+    "logLevel": "standard",
+    "throttleMs": 20,
+    "maxTokens": 3000
+  },
+  "prompts": {
+    "main": "ls=>`For the language-script variant \"${ls.language_in_script}\" (language code: ${ls.language}-${ls.script_variant}), return a list of 2-letter country codes (ISO 3166-1 alpha-2) whose flag would represent this language-script for instance zh-Hant would be TW | MO | HK and zh-Hans would be CN | SG`",
+    "grader": null
+  },
+  "schemas": {
+    "main": {
+      "name": "flag_order_script",
+      "strict": true,
+      "schema": {
+        "type": "object",
+        "properties": {
+          "language": {
+            "type": "string"
+          },
+          "script_variant": {
+            "type": "string"
+          },
+          "country_codes": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          }
+        },
+        "required": [
+          "language",
+          "script_variant",
+          "country_codes"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "grader": null
+  },
+  "csvHeader": "language,script_variant,country_codes"
+}

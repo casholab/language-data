@@ -1,0 +1,77 @@
+{
+  "name": "script-local-names",
+  "promptHash": "7dfc233b6483b642",
+  "startedAt": "2025-12-02T02:23:04.986Z",
+  "models": [
+    {
+      "id": "openai/gpt-5.1",
+      "name": "GPT-5.1"
+    },
+    {
+      "id": "anthropic/claude-opus-4.5",
+      "name": "Claude Opus 4.5"
+    },
+    {
+      "id": "google/gemini-3-pro-preview",
+      "name": "Gemini 3 Pro"
+    }
+  ],
+  "grader": {
+    "id": "openai/gpt-5.1",
+    "name": "GPT-5.1 (Grader)"
+  },
+  "settings": {
+    "logLevel": "standard",
+    "throttleMs": 20,
+    "maxTokens": 3000
+  },
+  "prompts": {
+    "main": "row=>`Language: ${row.language_name}${row.language_endonym?` (${row.language_endonym})`:\"\"} [${row.language}]\nScript: ${row.script_variant}\n\n1. script_name_local: What is \"${row.script_variant}\" called in ${row.language_name}, written in ${row.script_variant}?\n   Example: Cyrillic in Russian \\u2192 \\u041A\\u0438\\u0440\\u0438\\u043B\\u043B\\u0438\\u0446\\u0430\n\n2. language_in_script: What is \"${row.language_name}\" called, written in ${row.script_variant}?\n   Example: Serbian in Cyrillic \\u2192 \\u0421\\u0440\\u043F\\u0441\\u043A\\u0438`",
+    "grader": "(row,responses)=>{const responsesText=responses.map(r=>{try{const parsed=JSON.parse(r.response);return`${r.modelName}:\n  script_name_local: ${parsed.script_name_local}\n  language_in_script: ${parsed.language_in_script}`}catch{return`${r.modelName}: [parse error]`}}).join(\"\\n\\n\");return`We asked 3 models to provide script/language names for:\n- Language: ${row.language_name} (${row.language})\n- Endonym: ${row.language_endonym||\"not available\"}\n- Script variant: ${row.script_variant}\n\nResults:\n${responsesText}\n\nPlease determine the single best answer for:\n1. script_name_local: The name of the ${row.script_variant} script written in that script itself\n2. language_in_script: The name of \"${row.language_name}\" written in ${row.script_variant} script\n\nPick the most accurate responses. If models disagree, prefer the one that correctly uses the specified script's characters.`}"
+  },
+  "schemas": {
+    "main": {
+      "name": "script_local_names",
+      "strict": true,
+      "schema": {
+        "type": "object",
+        "properties": {
+          "script_name_local": {
+            "type": "string",
+            "description": "The name of the script written in that script itself"
+          },
+          "language_in_script": {
+            "type": "string",
+            "description": "The name of the language written in the specified script"
+          }
+        },
+        "required": [
+          "script_name_local",
+          "language_in_script"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "grader": {
+      "name": "script_local_names_consensus",
+      "strict": true,
+      "schema": {
+        "type": "object",
+        "properties": {
+          "script_name_local": {
+            "type": "string"
+          },
+          "language_in_script": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "script_name_local",
+          "language_in_script"
+        ],
+        "additionalProperties": false
+      }
+    }
+  },
+  "csvHeader": "language,script_variant,script_name_local,language_in_script"
+}

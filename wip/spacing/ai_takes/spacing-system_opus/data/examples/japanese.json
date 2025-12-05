@@ -1,0 +1,39 @@
+{
+  "language_code": "ja",
+  "script_code": "Jpan",
+  "spacing_type": "HYBRID_SEGMENTED",
+  "primary_attributes": {
+    "boundary_marking": "HYBRID",
+    "segmentation_unit": "MORPHEME",
+    "segmentation_predictability": "RULE_BASED",
+    "space_semantics": "OPTIONAL_AID",
+    "internal_separators": false
+  },
+  "secondary_attributes": {
+    "script_mixing_cues": true,
+    "cursive_joining": false,
+    "vowel_representation": "FULL",
+    "pedagogical_spacing": true,
+    "line_break_rules": "ANY_CHARACTER"
+  },
+  "computational": {
+    "tokenization_difficulty": 3,
+    "recommended_approach": "HYBRID_RULES_MODEL",
+    "common_tokenizers": ["MeCab", "Sudachi", "Kuromoji", "Janome", "SudachiPy"],
+    "ambiguity_notes": "Script transitions (kanji↔kana) provide strong boundary hints. Katakana clearly marks loanwords. Particles are separate morphemes. Unknown words and names are challenging."
+  },
+  "notes": "Japanese mixes kanji, hiragana, and katakana. Script changes often indicate word boundaries. Katakana isolates loanwords as clear units. Spaces used around Latin text and in children's books. Modern digital text increasingly uses spaces for readability.",
+  "examples": [
+    {
+      "text": "私は日本語を勉強しています",
+      "segmented": "私|は|日本語|を|勉強|し|て|い|ます",
+      "translation": "I am studying Japanese"
+    },
+    {
+      "text": "東京スカイツリーは高いです",
+      "segmented": "東京|スカイツリー|は|高い|です",
+      "translation": "Tokyo Skytree is tall"
+    }
+  ]
+}
+

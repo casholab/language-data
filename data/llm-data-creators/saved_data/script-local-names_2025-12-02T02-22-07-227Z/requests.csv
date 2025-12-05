@@ -1,0 +1,448 @@
+timestamp,model,input_vars,response,cost,error
+2025-12-02T02:23:09.967Z,openai/gpt-5.1,sd_Arab,"{""script_name_local"":""عربي"",""language_in_script"":""سنڌي""}",0.00234506,
+2025-12-02T02:23:10.049Z,openai/gpt-5.1,su_Latn,"{""script_name_local"":""Aksara Latin"",""language_in_script"":""Basa Sunda""}",0.00219285,
+2025-12-02T02:23:10.412Z,openai/gpt-5.1,jv_Latn,"{""script_name_local"":""Aksara Latin"",""language_in_script"":""Basa Jawa""}",0.00150356,
+2025-12-02T02:23:11.094Z,openai/gpt-5.1,tk_Latn,"{""script_name_local"":""Latyn"",""language_in_script"":""Türkmen""}",0.00251708,
+2025-12-02T02:23:11.363Z,openai/gpt-5.1,ja_Hira,"{""script_name_local"":""ひらがな"",""language_in_script"":""にほんご""}",0.00156296,
+2025-12-02T02:23:11.562Z,openai/gpt-5.1,su_Sund,"{""script_name_local"":""ᮃᮊ᮪ᮞᮛ ᮞᮥᮔ᮪ᮓ"",""language_in_script"":""ᮘᮞ ᮞᮥᮔ᮪ᮓ""}",0.00280294,
+2025-12-02T02:23:11.698Z,openai/gpt-5.1,ja_Kana,"{""script_name_local"":""かな"",""language_in_script"":""にほんご""}",0.00147881,
+2025-12-02T02:23:11.757Z,openai/gpt-5.1,kok_Deva,"{""script_name_local"":""देवनागरी"",""language_in_script"":""कोंकणी""}",0.00262474,
+2025-12-02T02:23:11.905Z,openai/gpt-5.1,sat_Deva,"{""script_name_local"":""देवनागरी"",""language_in_script"":""संताली""}",0.00302569,
+2025-12-02T02:23:11.988Z,openai/gpt-5.1,so_Latn,"{""script_name_local"":""Far Laatiin"",""language_in_script"":""Af-Soomaali""}",0.00206291,
+2025-12-02T02:23:12.223Z,openai/gpt-5.1,ha_Latn,"{""script_name_local"":""Latin"",""language_in_script"":""Hausa""}",0.00270270,
+2025-12-02T02:23:12.334Z,openai/gpt-5.1,sat_Olck,"{""script_name_local"":""ᱚᱞ ᱪᱤᱠᱤ"",""language_in_script"":""ᱥᱟᱱᱛᱟᱲᱤ""}",0.00429289,
+2025-12-02T02:23:12.458Z,openai/gpt-5.1,wo_Latn,"{""script_name_local"":""latin"",""language_in_script"":""Wolof""}",0.00262845,
+2025-12-02T02:23:12.601Z,openai/gpt-5.1,doi_Deva,"{""script_name_local"":""देवनागरी"",""language_in_script"":""डोगरी""}",0.00240570,
+2025-12-02T02:23:12.764Z,openai/gpt-5.1,cnr_Latn,"{""script_name_local"":""latinica"",""language_in_script"":""crnogorski""}",0.00210251,
+2025-12-02T02:23:13.392Z,anthropic/claude-opus-4.5,sd_Arab,"{""script_name_local"":""عربي"",""language_in_script"":""سنڌي""}",0.00219780,
+2025-12-02T02:23:13.708Z,openai/gpt-5.1,iu_Latn,"{""script_name_local"":""qaliujaaqpait"",""language_in_script"":""Inuktitut""}",0.00295515,
+2025-12-02T02:23:14.336Z,openai/gpt-5.1,brx_Deva,"{""script_name_local"":""देवनागरी"",""language_in_script"":""बड़ो""}",0.00442283,
+2025-12-02T02:23:14.369Z,openai/gpt-5.1,tzm_Tfng,"{""script_name_local"":""ⵜⵉⴼⵉⵏⴰⵖ"",""language_in_script"":""ⵜⴰⵎⴰⵣⵉⵖⵜ""}",0.00521730,
+2025-12-02T02:23:14.570Z,anthropic/claude-opus-4.5,su_Latn,"{""script_name_local"":""Aksara Latén"",""language_in_script"":""Basa Sunda""}",0.00234135,
+2025-12-02T02:23:14.585Z,anthropic/claude-opus-4.5,jv_Latn,"{""script_name_local"":""Aksara Latin"",""language_in_script"":""Basa Jawa""}",0.00229680,
+2025-12-02T02:23:14.726Z,anthropic/claude-opus-4.5,tk_Latn,"{""script_name_local"":""Latyn elipbiýi"",""language_in_script"":""Türkmençe""}",0.00236115,
+2025-12-02T02:23:14.974Z,anthropic/claude-opus-4.5,ja_Hira,"{""script_name_local"":""ひらがな"",""language_in_script"":""にほんご""}",0.00222255,
+2025-12-02T02:23:15.171Z,openai/gpt-5.1,nqo_Nkoo,"{""script_name_local"":""ߒߞߏ"",""language_in_script"":""ߒߞߏ""}",0.00436837,
+2025-12-02T02:23:15.366Z,openai/gpt-5.1,tg_Latn,"{""script_name_local"":""xatti lotini"",""language_in_script"":""tojiki""}",0.00483615,
+2025-12-02T02:23:15.721Z,openai/gpt-5.1,be_Cyrl,"{""script_name_local"":""Кірыліца"",""language_in_script"":""беларуская""}",0.00363949,
+2025-12-02T02:23:15.898Z,openai/gpt-5.1,ks_Deva,"{""script_name_local"":""देवनागरी"",""language_in_script"":""कॉशुर""}",0.00579397,
+2025-12-02T02:23:15.962Z,anthropic/claude-opus-4.5,so_Latn,"{""script_name_local"":""Laatiin"",""language_in_script"":""Af-Soomaali""}",0.00232650,
+2025-12-02T02:23:16.001Z,anthropic/claude-opus-4.5,ha_Latn,"{""script_name_local"":""Rubutun Latin"",""language_in_script"":""Hausa""}",0.00222750,
+2025-12-02T02:23:16.037Z,openai/gpt-5.1,tt_Latn,"{""script_name_local"":""Latın älifbası"",""language_in_script"":""tatar""}",0.00281531,
+2025-12-02T02:23:16.132Z,anthropic/claude-opus-4.5,cnr_Latn,"{""script_name_local"":""Latinica"",""language_in_script"":""Crnogorski""}",0.00224235,
+2025-12-02T02:23:16.133Z,openai/gpt-5.1,cnr_Cyrl,"{""script_name_local"":""Ћирилица"",""language_in_script"":""Црногорски""}",0.00350831,
+2025-12-02T02:23:16.202Z,anthropic/claude-opus-4.5,kok_Deva,"{""script_name_local"":""देवनागरी"",""language_in_script"":""कोंकणी""}",0.00242550,
+2025-12-02T02:23:16.328Z,openai/gpt-5.1,tg_Cyrl,"{""script_name_local"":""хатти кириллӣ"",""language_in_script"":""тоҷикӣ""}",0.00370755,
+2025-12-02T02:23:17.050Z,anthropic/claude-opus-4.5,doi_Deva,"{""script_name_local"":""देवनागरी"",""language_in_script"":""डोगरी""}",0.00239085,
+2025-12-02T02:23:17.110Z,anthropic/claude-opus-4.5,su_Sund,"{""script_name_local"":""ᮃᮊ᮪ᮞᮛ ᮞᮥᮔ᮪ᮓ"",""language_in_script"":""ᮘᮞ ᮞᮥᮔ᮪ᮓ""}",0.00365310,
+2025-12-02T02:23:17.159Z,anthropic/claude-opus-4.5,ja_Kana,"{""script_name_local"":""かな"",""language_in_script"":""にほんご""}",0.00214830,
+2025-12-02T02:23:17.213Z,openai/gpt-5.1,syr_Syrc,"{""script_name_local"":""ܣܪܛܐ ܣܘܪܝܝܐ"",""language_in_script"":""ܣܘܪܝܝܐ""}",0.00586699,
+2025-12-02T02:23:17.281Z,anthropic/claude-opus-4.5,sat_Olck,"{""script_name_local"":""ᱚᱞ ᱪᱤᱠᱤ"",""language_in_script"":""ᱥᱟᱱᱛᱟᱲᱤ""}",0.00324225,
+2025-12-02T02:23:17.618Z,openai/gpt-5.1,mni_Mtei,"{""script_name_local"":""ꯃꯩꯇꯩ ꯃꯌꯦꯛ"",""language_in_script"":""ꯃꯩꯇꯩꯂꯣꯟ""}",0.00563063,
+2025-12-02T02:23:17.686Z,anthropic/claude-opus-4.5,wo_Latn,"{""script_name_local"":""Bataaxal bu Latin"",""language_in_script"":""Wolof""}",0.00227700,
+2025-12-02T02:23:17.899Z,openai/gpt-5.1,kok_Latn,"{""script_name_local"":""Romi lipi"",""language_in_script"":""Konkani""}",0.00653524,
+2025-12-02T02:23:17.922Z,anthropic/claude-opus-4.5,iu_Latn,"{""script_name_local"":""Qaliujaaqpait"",""language_in_script"":""Inuktitut""}",0.00250965,
+2025-12-02T02:23:18.163Z,openai/gpt-5.1,mnk_Latn,"{""script_name_local"":""Latin"",""language_in_script"":""Mandiŋka""}",0.00554276,
+2025-12-02T02:23:18.594Z,anthropic/claude-opus-4.5,sat_Deva,"{""script_name_local"":""देवनागरी"",""language_in_script"":""संताली""}",0.00235125,
+2025-12-02T02:23:18.664Z,openai/gpt-5.1,be_Latn,"{""script_name_local"":""Łacinka"",""language_in_script"":""biełaruskaja""}",0.00570859,
+2025-12-02T02:23:18.857Z,anthropic/claude-opus-4.5,tg_Latn,"{""script_name_local"":""Lotinī"",""language_in_script"":""Tojikī""}",0.00228195,
+2025-12-02T02:23:19.056Z,anthropic/claude-opus-4.5,tzm_Tfng,"{""script_name_local"":""ⵜⵉⴼⵉⵏⴰⵖ"",""language_in_script"":""ⵜⴰⵎⴰⵣⵉⵖⵜ""}",0.00326700,
+2025-12-02T02:23:19.089Z,anthropic/claude-opus-4.5,brx_Deva,"{""script_name_local"":""देवनागरी"",""language_in_script"":""बड़ो""}",0.00231660,
+2025-12-02T02:23:19.237Z,anthropic/claude-opus-4.5,cnr_Cyrl,"{""script_name_local"":""Ћирилица"",""language_in_script"":""Црногорски""}",0.00231660,
+2025-12-02T02:23:19.467Z,anthropic/claude-opus-4.5,be_Cyrl,"{""script_name_local"":""Кірыліца"",""language_in_script"":""Беларуская""}",0.00233640,
+2025-12-02T02:23:19.518Z,openai/gpt-5.1,vai_Latn,"{""script_name_local"":""Latin"",""language_in_script"":""Vai""}",0.00570611,
+2025-12-02T02:23:19.620Z,openai/gpt-5.1,so_Arab,"{""script_name_local"":""فَرْ عَرَبِي"",""language_in_script"":""اف صومالي""}",0.00693866,
+2025-12-02T02:23:19.812Z,openai/gpt-5.1,sd_Deva,"{""script_name_local"":""देवनागरी"",""language_in_script"":""सिन्धी""}",0.00543881,
+2025-12-02T02:23:19.814Z,anthropic/claude-opus-4.5,ks_Deva,"{""script_name_local"":""देवनागरी"",""language_in_script"":""कॉशुर""}",0.00236115,
+2025-12-02T02:23:19.950Z,openai/gpt-5.1,sat_Beng,"{""script_name_local"":""বাংলা লিপি"",""language_in_script"":""সান্তালি""}",0.00681367,
+2025-12-02T02:23:20.052Z,anthropic/claude-opus-4.5,tg_Cyrl,"{""script_name_local"":""Кириллӣ"",""language_in_script"":""Тоҷикӣ""}",0.00245520,
+2025-12-02T02:23:20.210Z,anthropic/claude-opus-4.5,tt_Latn,"{""script_name_local"":""Latin"",""language_in_script"":""Tatar""}",0.00213345,
+2025-12-02T02:23:20.361Z,openai/gpt-5.1,ks_Arab,"{""script_name_local"":""عربی"",""language_in_script"":""کٲشُر""}",0.00557122,
+2025-12-02T02:23:20.734Z,anthropic/claude-opus-4.5,syr_Syrc,"{""script_name_local"":""ܣܘܪܝܝܐ"",""language_in_script"":""ܣܘܪܝܝܐ""}",0.00274725,
+2025-12-02T02:23:20.909Z,google/gemini-3-pro-preview,su_Latn,"{
+  ""script_name_local"": ""Aksara Latén"",
+  ""language_in_script"": ""Basa Sunda""
+}",0.00397782,
+2025-12-02T02:23:21.220Z,anthropic/claude-opus-4.5,kok_Latn,"{""script_name_local"":""Latin"",""language_in_script"":""Konknni""}",0.00225225,
+2025-12-02T02:23:21.240Z,openai/gpt-5.1,mnk_Nkoo,"{""script_name_local"":""ߒߞߏ"",""language_in_script"":""ߡߊ߲ߘߌ߲ߞߊ""}",0.00687926,
+2025-12-02T02:23:21.377Z,google/gemini-3-pro-preview,kok_Deva,"{
+  ""script_name_local"": ""देवनागरी"",
+  ""language_in_script"": ""कोंकणी""
+}",0.00267894,
+2025-12-02T02:23:21.567Z,openai/gpt-5.1,kok_Arab,"{""script_name_local"":""عربی لیپی"",""language_in_script"":""کونکنی""}",0.00730249,
+2025-12-02T02:23:21.689Z,openai/gpt-5.1,sat_Latn,"{""script_name_local"":""Latin akhar"",""language_in_script"":""Santali""}",0.00548089,
+2025-12-02T02:23:21.727Z,openai/gpt-5.1,ky_Latn,"{""script_name_local"":""Latyn alfaviti"",""language_in_script"":""kyrgyzcha""}",0.00703519,
+2025-12-02T02:23:21.939Z,anthropic/claude-opus-4.5,mni_Mtei,"{""script_name_local"":""ꯃꯩꯇꯩ ꯃꯌꯦꯛ"",""language_in_script"":""ꯃꯩꯇꯩꯂꯣꯟ""}",0.00339570,
+2025-12-02T02:23:21.972Z,anthropic/claude-opus-4.5,nqo_Nkoo,"{""script_name_local"":""ߒߞߏ"",""language_in_script"":""ߒߞߏ""}",0.00247995,
+2025-12-02T02:23:22.003Z,openai/gpt-5.1,ff_Latn,"{""script_name_local"":""Laatiin"",""language_in_script"":""Fulfulde""}",0.00740891,
+2025-12-02T02:23:22.112Z,anthropic/claude-opus-4.5,mnk_Latn,"{""script_name_local"":""Lateŋ"",""language_in_script"":""Mandinka""}",0.00223245,
+2025-12-02T02:23:22.202Z,anthropic/claude-opus-4.5,so_Arab,"{""script_name_local"":""عربي"",""language_in_script"":""صومالي""}",0.00218790,
+2025-12-02T02:23:22.238Z,openai/gpt-5.1,rhg_Latn,"{""script_name_local"":""Latin"",""language_in_script"":""Ruáingga""}",0.00770591,
+2025-12-02T02:23:22.253Z,google/gemini-3-pro-preview,doi_Deva,"{
+  ""script_name_local"": ""देवनागरी"",
+  ""language_in_script"": ""डोगरी""
+}",0.00164538,
+2025-12-02T02:23:22.445Z,openai/gpt-5.1,yi_Hebr,"{""script_name_local"":""עברעישע שריפֿט"",""language_in_script"":""ייִדיש""}",0.00938025,
+2025-12-02T02:23:22.452Z,openai/gpt-5.1,tt_Cyrl,"{""script_name_local"":""Кириллица"",""language_in_script"":""татар теле""}",0.00692381,
+2025-12-02T02:23:22.600Z,openai/gpt-5.1,man_Latn,"{""script_name_local"":""latin"",""language_in_script"":""Máninkakan""}",0.00735075,
+2025-12-02T02:23:22.772Z,anthropic/claude-opus-4.5,vai_Latn,"{""script_name_local"":""Laatiŋ"",""language_in_script"":""Vai""}",0.00223740,
+2025-12-02T02:23:22.811Z,openai/gpt-5.1,tg_Arab,"{""script_name_local"":""عربی"",""language_in_script"":""تاجیکی""}",0.00733590,
+2025-12-02T02:23:22.983Z,openai/gpt-5.1,jv_Java,"{""script_name_local"":""ꦲꦏ꧀ꦱꦫꦗꦮ"",""language_in_script"":""ꦧꦱꦗꦮ""}",0.00998291,
+2025-12-02T02:23:23.435Z,anthropic/claude-opus-4.5,be_Latn,"{""script_name_local"":""Łacinka"",""language_in_script"":""Biełaruskaja""}",0.00231165,
+2025-12-02T02:23:23.438Z,anthropic/claude-opus-4.5,sat_Beng,"{""script_name_local"":""বাংলা"",""language_in_script"":""সাঁওতালি""}",0.00245025,
+2025-12-02T02:23:23.937Z,anthropic/claude-opus-4.5,ks_Arab,"{""script_name_local"":""عربی"",""language_in_script"":""کٲشُر""}",0.00224730,
+2025-12-02T02:23:24.257Z,anthropic/claude-opus-4.5,sd_Deva,"{""script_name_local"":""देवनागरी"",""language_in_script"":""सिन्धी""}",0.00233640,
+2025-12-02T02:23:24.652Z,openai/gpt-5.1,kok_Deva_grader,"{""script_name_local"":""देवनागरी"",""language_in_script"":""कोंकणी""}",0.00113726,
+2025-12-02T02:23:24.684Z,openai/gpt-5.1,ja_Jpan,"{""script_name_local"":""日本語の文字（漢字仮名交じり）"",""language_in_script"":""日本語""}",0.00828506,
+2025-12-02T02:23:24.889Z,google/gemini-3-pro-preview,cnr_Cyrl,"{
+  ""script_name_local"": ""Ћирилица"",
+  ""language_in_script"": ""Црногорски""
+}",0.00215622,
+2025-12-02T02:23:24.896Z,anthropic/claude-opus-4.5,ky_Latn,"{""script_name_local"":""Latin"",""language_in_script"":""Kyrgyzcha""}",0.00221265,
+2025-12-02T02:23:25.199Z,openai/gpt-5.1,ff_Arab,"{""script_name_local"":""عربي"",""language_in_script"":""فلفلدي""}",0.00874046,
+2025-12-02T02:23:25.529Z,anthropic/claude-opus-4.5,ff_Latn,"{""script_name_local"":""Binndi Laateŋ"",""language_in_script"":""Fulfulde""}",0.00238095,
+2025-12-02T02:23:25.739Z,anthropic/claude-opus-4.5,rhg_Latn,"{""script_name_local"":""Latin"",""language_in_script"":""Ruáingga""}",0.00217305,
+2025-12-02T02:23:25.902Z,anthropic/claude-opus-4.5,sat_Latn,"{""script_name_local"":""Latin"",""language_in_script"":""Santali""}",0.00222750,
+2025-12-02T02:23:25.967Z,anthropic/claude-opus-4.5,kok_Arab,"{""script_name_local"":""عربي"",""language_in_script"":""کونکنی""}",0.00228690,
+2025-12-02T02:23:26.001Z,anthropic/claude-opus-4.5,tg_Arab,"{""script_name_local"":""عربی"",""language_in_script"":""تاجیکی""}",0.00224235,
+2025-12-02T02:23:26.061Z,anthropic/claude-opus-4.5,yi_Hebr,"{""script_name_local"":""העברעיִש"",""language_in_script"":""ייִדיש""}",0.00235620,
+2025-12-02T02:23:26.201Z,anthropic/claude-opus-4.5,man_Latn,"{""script_name_local"":""Sɛbɛnnikalan Tubabukan"",""language_in_script"":""Màninkakan""}",0.00250965,
+2025-12-02T02:23:26.331Z,google/gemini-3-pro-preview,tzm_Tfng,"{
+  ""script_name_local"": ""ⵜⵉⴼⵉⵏⴰⵖ"",
+  ""language_in_script"": ""ⵜⴰⵎⴰⵣⵉⵖⵜ""
+}",0.00497376,
+2025-12-02T02:23:26.408Z,openai/gpt-5.1,chr_Cher,"{""script_name_local"":""ᏣᎳᎩ ᏗᎪᏪᎵᏗ"",""language_in_script"":""ᏣᎳᎩ""}",0.01136891,
+2025-12-02T02:23:26.414Z,anthropic/claude-opus-4.5,tt_Cyrl,"{""script_name_local"":""Кирилл"",""language_in_script"":""Татар""}",0.00223245,
+2025-12-02T02:23:26.474Z,openai/gpt-5.1,vai_Vaii,"{""script_name_local"":""ꕙꔤ"",""language_in_script"":""ꕙꔤ""}",0.00832961,
+2025-12-02T02:23:26.556Z,anthropic/claude-opus-4.5,jv_Java,"{""script_name_local"":""ꦲꦏ꧀ꦱꦫꦗꦮ"",""language_in_script"":""ꦧꦱꦗꦮ""}",0.00297495,
+2025-12-02T02:23:26.631Z,openai/gpt-5.1,doi_Deva_grader,"{""script_name_local"":""देवनागरी"",""language_in_script"":""डोगरी""}",0.00231907,
+2025-12-02T02:23:27.134Z,openai/gpt-5.1,tk_Arab,"{""script_name_local"":""عەرەپ"",""language_in_script"":""تورکمن""}",0.01035293,
+2025-12-02T02:23:27.230Z,google/gemini-3-pro-preview,cnr_Latn,"{
+  ""script_name_local"": ""Latinica"",
+  ""language_in_script"": ""Crnogorski""
+}",0.00597564,
+2025-12-02T02:23:27.764Z,openai/gpt-5.1,oj_Latn,"{""script_name_local"":""Roman"",""language_in_script"":""Ojibwemowin""}",0.01040366,
+2025-12-02T02:23:27.926Z,google/gemini-3-pro-preview,jv_Latn,"{
+  ""script_name_local"": ""Aksara Latin"",
+  ""language_in_script"": ""Basa Jawa""
+}",0.00957528,
+2025-12-02T02:23:27.983Z,anthropic/claude-opus-4.5,mnk_Nkoo,"{""script_name_local"":""ߒߞߏ"",""language_in_script"":""ߡߊ߲ߘߌ߲ߞߊ""}",0.00277200,
+2025-12-02T02:23:28.168Z,google/gemini-3-pro-preview,be_Cyrl,"{
+  ""script_name_local"": ""Кірыліца"",
+  ""language_in_script"": ""беларуская""
+}",0.00576774,
+2025-12-02T02:23:28.217Z,google/gemini-3-pro-preview,sat_Olck,"{
+  ""script_name_local"": ""ᱚᱞ ᱪᱤᱠᱤ"",
+  ""language_in_script"": ""ᱥᱟᱱᱛᱟᱲᱤ""
+}",0.00865458,
+2025-12-02T02:23:28.280Z,openai/gpt-5.1,wo_Arab,"{""script_name_local"":""أراب"",""language_in_script"":""وولوف""}",0.00943470,
+2025-12-02T02:23:28.307Z,openai/gpt-5.1,ku_Cyrl,"{""script_name_local"":""Кирили"",""language_in_script"":""Курди""}",0.01125878,
+2025-12-02T02:23:28.503Z,google/gemini-3-pro-preview,ja_Hira,"{
+  ""script_name_local"": ""ひらがな"",
+  ""language_in_script"": ""にほんご""
+}",0.00486486,
+2025-12-02T02:23:28.544Z,openai/gpt-5.1,cr_Cans,"{""script_name_local"":""ᓀᐦᐃᔭᐍᐏᐣ ᓱᓕᒪᒃ"",""language_in_script"":""ᓀᐦᐃᔭᐍᐏᐣ""}",0.01174759,
+2025-12-02T02:23:28.587Z,google/gemini-3-pro-preview,iu_Latn,"{
+  ""script_name_local"": ""qaliujaaqpait"",
+  ""language_in_script"": ""Inuktitut""
+}",0.00717354,
+2025-12-02T02:23:28.828Z,openai/gpt-5.1,syr_Latn,"{""script_name_local"":""Ktābā Lṭināyā"",""language_in_script"":""Suryāyā""}",0.01358899,
+2025-12-02T02:23:28.846Z,anthropic/claude-opus-4.5,ff_Arab,"{""script_name_local"":""عربي"",""language_in_script"":""فُلْفُلْدِ""}",0.00234135,
+2025-12-02T02:23:28.896Z,openai/gpt-5.1,su_Latn_grader,"{""script_name_local"":""Aksara Latin"",""language_in_script"":""Basa Sunda""}",0.00276210,
+2025-12-02T02:23:29.051Z,google/gemini-3-pro-preview,mni_Mtei,"{
+  ""script_name_local"": ""ꯃꯩꯇꯩ ꯃꯌꯦꯛ"",
+  ""language_in_script"": ""ꯃꯩꯇꯩꯂꯣꯟ""
+}",0.00572022,
+2025-12-02T02:23:29.280Z,openai/gpt-5.1,cnr_Cyrl_grader,"{""script_name_local"":""Ћирилица"",""language_in_script"":""Црногорски""}",0.00203940,
+2025-12-02T02:23:29.324Z,openai/gpt-5.1,tzm_Latn,"{""script_name_local"":""Asekkil n Tlatin"",""language_in_script"":""Tamaziɣt n Atlasi Amidgal""}",0.00908820,
+2025-12-02T02:23:29.531Z,anthropic/claude-opus-4.5,chr_Cher,"{""script_name_local"":""ᏣᎳᎩ ᎪᏪᎶᏗ"",""language_in_script"":""ᏣᎳᎩ""}",0.00295515,
+2025-12-02T02:23:29.541Z,google/gemini-3-pro-preview,tk_Latn,"{
+  ""script_name_local"": ""Latyn"",
+  ""language_in_script"": ""Türkmençe""
+}",0.00913770,
+2025-12-02T02:23:29.602Z,google/gemini-3-pro-preview,wo_Latn,"{
+  ""script_name_local"": ""Latiŋ"",
+  ""language_in_script"": ""Wolof""
+}",0.00966042,
+2025-12-02T02:23:29.715Z,openai/gpt-5.1,iu_Cans,"{""script_name_local"":""ᓱᓕᕋᔭᐅᔪᑦ"",""language_in_script"":""ᐃᓄᒃᑎᑐᑦ""}",0.01244925,
+2025-12-02T02:23:29.776Z,anthropic/claude-opus-4.5,ja_Jpan,"{""script_name_local"":""日本語文字"",""language_in_script"":""日本語""}",0.00219780,
+2025-12-02T02:23:30.284Z,anthropic/claude-opus-4.5,tk_Arab,"{""script_name_local"":""عرب"",""language_in_script"":""تورکمنچه""}",0.00224730,
+2025-12-02T02:23:30.353Z,openai/gpt-5.1,mni_Beng,"{""script_name_local"":""বাংলা লিপি"",""language_in_script"":""মেইতেই লোন্""}",0.00860681,
+2025-12-02T02:23:30.556Z,anthropic/claude-opus-4.5,vai_Vaii,"{""script_name_local"":""ꕙꔤ"",""language_in_script"":""ꕙꔤ""}",0.00243540,
+2025-12-02T02:23:30.707Z,openai/gpt-5.1,chr_Latn,"{""script_name_local"":""Latin digoweli"",""language_in_script"":""Tsalagi""}",0.01099766,
+2025-12-02T02:23:31.150Z,google/gemini-3-pro-preview,kok_Latn,"{
+  ""script_name_local"": ""Romi"",
+  ""language_in_script"": ""Konknni""
+}",0.00634392,
+2025-12-02T02:23:31.469Z,openai/gpt-5.1,cr_Latn,"{""script_name_local"":""Lâtin"",""language_in_script"":""Nēhiyawēwin""}",0.01205449,
+2025-12-02T02:23:31.495Z,anthropic/claude-opus-4.5,wo_Arab,"{""script_name_local"":""عربي"",""language_in_script"":""ولوف""}",0.00216315,
+2025-12-02T02:23:31.548Z,openai/gpt-5.1,sat_Olck_grader,"{""script_name_local"":""ᱚᱞ ᱪᱤᱠᱤ"",""language_in_script"":""ᱥᱟᱱᱛᱟᱲᱤ""}",0.00194659,
+2025-12-02T02:23:31.605Z,google/gemini-3-pro-preview,nqo_Nkoo,"{
+  ""script_name_local"": ""ߒߞߏ"",
+  ""language_in_script"": ""ߒߞߏ""
+}",0.00679734,
+2025-12-02T02:23:31.947Z,anthropic/claude-opus-4.5,ku_Cyrl,"{""script_name_local"":""Кириллица"",""language_in_script"":""Курдӣ""}",0.00227205,
+2025-12-02T02:23:32.205Z,anthropic/claude-opus-4.5,oj_Latn,"{""script_name_local"":""Zhaaganaashii-mazina'iganan"",""language_in_script"":""Anishinaabemowin""}",0.00259380,
+2025-12-02T02:23:32.447Z,openai/gpt-5.1,jv_Latn_grader,"{""script_name_local"":""Aksara Latin"",""language_in_script"":""Basa Jawa""}",0.00125730,
+2025-12-02T02:23:32.712Z,anthropic/claude-opus-4.5,tzm_Latn,"{""script_name_local"":""Agemmay Alatini"",""language_in_script"":""Tamaziɣt n Aṭlas Ammas""}",0.00264825,
+2025-12-02T02:23:32.715Z,google/gemini-3-pro-preview,ja_Kana,"{
+  ""script_name_local"": ""かな"",
+  ""language_in_script"": ""にほんご""
+}",0.01397484,
+2025-12-02T02:23:32.808Z,anthropic/claude-opus-4.5,syr_Latn,"{""script_name_local"":""Kthobo Latini"",""language_in_script"":""Suryoyo""}",0.00235125,
+2025-12-02T02:23:32.881Z,openai/gpt-5.1,mni_Mtei_grader,"{""script_name_local"":""ꯃꯩꯇꯩ ꯃꯌꯦꯛ"",""language_in_script"":""ꯃꯩꯇꯩꯂꯣꯟ""}",0.00221513,
+2025-12-02T02:23:33.078Z,anthropic/claude-opus-4.5,iu_Cans,"{""script_name_local"":""ᖃᓂᐅᔮᖅᐸᐃᑦ"",""language_in_script"":""ᐃᓄᒃᑎᑐᑦ""}",0.00330165,
+2025-12-02T02:23:33.178Z,anthropic/claude-opus-4.5,cr_Cans,"{""script_name_local"":""ᓀᐦᐃᔭᐍᐏᐣ ᒪᓯᓇᐦᐃᑲᓇ"",""language_in_script"":""ᓀᐦᐃᔭᐍᐏᐣ""}",0.00376200,
+2025-12-02T02:23:33.385Z,openai/gpt-5.1,ja_Hira_grader,"{""script_name_local"":""ひらがな"",""language_in_script"":""にほんご""}",0.00146644,
+2025-12-02T02:23:33.441Z,openai/gpt-5.1,be_Cyrl_grader,"{""script_name_local"":""Кірыліца"",""language_in_script"":""беларуская""}",0.00157163,
+2025-12-02T02:23:33.699Z,openai/gpt-5.1,iu_Latn_grader,"{""script_name_local"":""Qaliujaaqpait"",""language_in_script"":""Inuktitut""}",0.00259380,
+2025-12-02T02:23:33.838Z,openai/gpt-5.1,man_Nkoo,"{""script_name_local"":""ߒߞߏ"",""language_in_script"":""ߡߊߣߌ߲ߞߊ""}",0.01653795,
+2025-12-02T02:23:34.282Z,anthropic/claude-opus-4.5,chr_Latn,"{""script_name_local"":""Yonegv Goweli"",""language_in_script"":""Tsalagi""}",0.00236115,
+2025-12-02T02:23:34.386Z,google/gemini-3-pro-preview,tg_Cyrl,"{""script_name_local"": ""Кириллӣ"", ""language_in_script"": ""Тоҷикӣ""}",0.01008810,
+2025-12-02T02:23:34.425Z,anthropic/claude-opus-4.5,mni_Beng,"{""script_name_local"":""বাংলা"",""language_in_script"":""মৈতৈলোন""}",0.00247995,
+2025-12-02T02:23:34.705Z,anthropic/claude-opus-4.5,cr_Latn,"{""script_name_local"":""Akayâsîmowin masinahikēwina"",""language_in_script"":""Nēhiyawēwin""}",0.00262350,
+2025-12-02T02:23:35.087Z,openai/gpt-5.1,tzm_Tfng_grader,"{""script_name_local"":""ⵜⵉⴼⵉⵏⴰⵖ"",""language_in_script"":""ⵜⴰⵎⴰⵣⵉⵖⵜ""}",0.00269280,
+2025-12-02T02:23:35.421Z,google/gemini-3-pro-preview,sd_Arab,"{
+  ""script_name_local"": ""عربي"",
+  ""language_in_script"": ""سنڌي""
+}",0.02021580,
+2025-12-02T02:23:35.684Z,google/gemini-3-pro-preview,sd_Deva,"{
+  ""script_name_local"": ""देवनागरी"",
+  ""language_in_script"": ""सिंधी""
+}",0.00814176,
+2025-12-02T02:23:36.589Z,google/gemini-3-pro-preview,jv_Java,"{
+  ""script_name_local"": ""ꦲꦏ꧀ꦱꦫꦗꦮ"",
+  ""language_in_script"": ""ꦧꦱꦗꦮ""
+}",0.00733194,
+2025-12-02T02:23:36.846Z,openai/gpt-5.1,cnr_Latn_grader,"{""script_name_local"":""latinica"",""language_in_script"":""crnogorski""}",0.00292545,
+2025-12-02T02:23:38.004Z,anthropic/claude-opus-4.5,man_Nkoo,"{""script_name_local"":""ߒߞߏ"",""language_in_script"":""ߡߊ߲ߘߋ߲ߞߊ߲""}",0.00285120,
+2025-12-02T02:23:38.333Z,google/gemini-3-pro-preview,be_Latn,"{
+  ""script_name_local"": ""łacinka"",
+  ""language_in_script"": ""biełaruskaja""
+}",0.01104840,
+2025-12-02T02:23:39.162Z,google/gemini-3-pro-preview,ks_Arab,"{
+  ""script_name_local"": ""عربی"",
+  ""language_in_script"": ""کٲشُر""
+}",0.01352538,
+2025-12-02T02:23:39.171Z,openai/gpt-5.1,sd_Arab_grader,"{""script_name_local"":""عربي"",""language_in_script"":""سنڌي""}",0.00110014,
+2025-12-02T02:23:39.249Z,google/gemini-3-pro-preview,brx_Deva,"{
+  ""script_name_local"": ""देवनागरी"",
+  ""language_in_script"": ""बर'""
+}",0.01179486,
+2025-12-02T02:23:39.361Z,openai/gpt-5.1,ja_Kana_grader,"{""script_name_local"":""かな"",""language_in_script"":""にほんご""}",0.00205549,
+2025-12-02T02:23:39.506Z,openai/gpt-5.1,tk_Latn_grader,"{""script_name_local"":""Latyn elipbiýi"",""language_in_script"":""Türkmençe""}",0.00406271,
+2025-12-02T02:23:39.829Z,openai/gpt-5.1,nqo_Nkoo_grader,"{""script_name_local"":""ߒߞߏ"",""language_in_script"":""ߒߞߏ""}",0.00259999,
+2025-12-02T02:23:40.581Z,google/gemini-3-pro-preview,ha_Latn,"{
+  ""script_name_local"": ""Boko"",
+  ""language_in_script"": ""Hausa""
+}",0.01687158,
+2025-12-02T02:23:40.636Z,google/gemini-3-pro-preview,yi_Hebr,"{
+  ""script_name_local"": ""העברעיִש"",
+  ""language_in_script"": ""ייִדיש""
+}",0.01575882,
+2025-12-02T02:23:40.926Z,google/gemini-3-pro-preview,tg_Latn,"{
+  ""script_name_local"": ""Lotinī"",
+  ""language_in_script"": ""Tojikī""
+}",0.01623006,
+2025-12-02T02:23:41.917Z,openai/gpt-5.1,tk_Cyrl,"{""script_name_local"":""Кирил элипбийи"",""language_in_script"":""Түркменче""}",0.01968368,
+2025-12-02T02:23:42.273Z,openai/gpt-5.1,ha_Arab,"{""script_name_local"":""لَرَبْچِي"",""language_in_script"":""هَوْسَ""}",0.01436985,
+2025-12-02T02:23:42.724Z,openai/gpt-5.1,tg_Cyrl_grader,"{""script_name_local"":""Кириллӣ"",""language_in_script"":""тоҷикӣ""}",0.00566156,
+2025-12-02T02:23:42.848Z,google/gemini-3-pro-preview,su_Sund,"{
+  ""script_name_local"": ""ᮃᮊ᮪ᮞᮛ ᮞᮥᮔ᮪ᮓ"",
+  ""language_in_script"": ""ᮘᮞ ᮞᮥᮔ᮪ᮓ""
+}",0.02176614,
+2025-12-02T02:23:43.201Z,google/gemini-3-pro-preview,iu_Cans,"{
+  ""script_name_local"": ""ᖃᓂᐅᔮᖅᐸᐃᑦ"",
+  ""language_in_script"": ""ᐃᓄᒃᑎᑐᑦ""
+}",0.00667458,
+2025-12-02T02:23:43.591Z,openai/gpt-5.1,rhg_Arab,"{""script_name_local"":""عربی"",""language_in_script"":""روهينجا""}",0.01477946,
+2025-12-02T02:23:43.832Z,google/gemini-3-pro-preview,syr_Latn,"{
+  ""script_name_local"": ""Laṭīnāyā"",
+  ""language_in_script"": ""Suryāyā""
+}",0.01102068,
+2025-12-02T02:23:43.842Z,google/gemini-3-pro-preview,kok_Arab,"{
+  ""script_name_local"": ""عربی"",
+  ""language_in_script"": ""کونکنی""
+}",0.01186614,
+2025-12-02T02:23:45.535Z,openai/gpt-5.1,ks_Arab_grader,"{""script_name_local"":""عربی"",""language_in_script"":""کٲشُر""}",0.00283016,
+2025-12-02T02:23:45.567Z,anthropic/claude-opus-4.5,ha_Arab,"{""script_name_local"":""عَرَبِ"",""language_in_script"":""هَوُسَ""}",0.00233640,
+2025-12-02T02:23:45.902Z,google/gemini-3-pro-preview,tt_Latn,"{
+  ""script_name_local"": ""Latin"",
+  ""language_in_script"": ""tatar tele""
+}",0.02281554,
+2025-12-02T02:23:45.945Z,anthropic/claude-opus-4.5,tk_Cyrl,"{""script_name_local"":""Кирил"",""language_in_script"":""Түркменче""}",0.00226215,
+2025-12-02T02:23:46.240Z,google/gemini-3-pro-preview,tg_Arab,"{
+  ""script_name_local"": ""عربی"",
+  ""language_in_script"": ""تاجیکی""
+}",0.01855062,
+2025-12-02T02:23:47.032Z,google/gemini-3-pro-preview,man_Latn,"{
+  ""script_name_local"": ""Latɛn"",
+  ""language_in_script"": ""Màninkakan""
+}",0.01732104,
+2025-12-02T02:23:47.097Z,openai/gpt-5.1,sd_Deva_grader,"{""script_name_local"":""देवनागरी"",""language_in_script"":""सिंधी""}",0.00583976,
+2025-12-02T02:23:47.207Z,google/gemini-3-pro-preview,rhg_Latn,"{
+  ""script_name_local"": ""Latin"",
+  ""language_in_script"": ""Ruáingga""
+}",0.01575882,
+2025-12-02T02:23:47.338Z,google/gemini-3-pro-preview,mnk_Nkoo,"{
+  ""script_name_local"": ""ߒߞߏ"",
+  ""language_in_script"": ""ߡߊ߲߬ߘߌ߲߬ߞߊ""
+}",0.01842786,
+2025-12-02T02:23:47.471Z,google/gemini-3-pro-preview,man_Nkoo,"{
+  ""script_name_local"": ""ߒߞߏ"",
+  ""language_in_script"": ""ߡߊ߬ߣߌ߲߬ߞߊ߬ߞߊ߲""
+}",0.00844866,
+2025-12-02T02:23:47.660Z,anthropic/claude-opus-4.5,rhg_Arab,"{""script_name_local"":""عربی"",""language_in_script"":""روهينڠيا""}",0.00223245,
+2025-12-02T02:23:47.716Z,google/gemini-3-pro-preview,mnk_Latn,"{
+  ""script_name_local"": ""Latin"",
+  ""language_in_script"": ""Mandinka""
+}",0.02076822,
+2025-12-02T02:23:48.236Z,google/gemini-3-pro-preview,tzm_Latn,"{
+  ""script_name_local"": ""Talatint"",
+  ""language_in_script"": ""Tamaziɣt""
+}",0.01665774,
+2025-12-02T02:23:48.771Z,google/gemini-3-pro-preview,ky_Latn,"{
+  ""script_name_local"": ""Latyn"",
+  ""language_in_script"": ""Kyrgyzcha""
+}",0.02627658,
+2025-12-02T02:23:49.323Z,google/gemini-3-pro-preview,chr_Cher,"{
+  ""script_name_local"": ""ᏣᎳᎩ"",
+  ""language_in_script"": ""ᏣᎳᎩ""
+}",0.01693890,
+2025-12-02T02:23:49.548Z,openai/gpt-5.1,wo_Latn_grader,"{""script_name_local"":""Bataaxal bu Latin"",""language_in_script"":""Wolof""}",0.00600311,
+2025-12-02T02:23:49.756Z,google/gemini-3-pro-preview,vai_Vaii,"{
+  ""script_name_local"": ""ꕙꔤ"",
+  ""language_in_script"": ""ꕙꔤ""
+}",0.01386792,
+2025-12-02T02:23:51.583Z,google/gemini-3-pro-preview,ks_Deva,"{
+  ""script_name_local"": ""देवनागरी"",
+  ""language_in_script"": ""कॉशुर""
+}",0.02476584,
+2025-12-02T02:23:51.750Z,openai/gpt-5.1,rhg_Rohg,"{""script_name_local"":""Hanifi Rohingya (autonym; I’m currently unable to reliably render it in Rohg script)"",""language_in_script"":""Ruáingga (Rohingya autonym; I’m currently unable to reliably render it in Rohg script)""}",0.02057715,
+2025-12-02T02:23:52.906Z,openai/gpt-5.1,ha_Latn_grader,"{""script_name_local"":""Boko"",""language_in_script"":""Hausa""}",0.00542767,
+2025-12-02T02:23:53.026Z,openai/gpt-5.1,tg_Arab_grader,"{""script_name_local"":""عربی"",""language_in_script"":""تاجیکی""}",0.00221389,
+2025-12-02T02:23:53.203Z,google/gemini-3-pro-preview,chr_Latn,"{
+  ""script_name_local"": ""Latini"",
+  ""language_in_script"": ""Tsalagi""
+}",0.01712502,
+2025-12-02T02:23:53.641Z,openai/gpt-5.1,kok_Arab_grader,"{""script_name_local"":""عربی لیپی"",""language_in_script"":""کونکنی""}",0.00410355,
+2025-12-02T02:23:53.828Z,openai/gpt-5.1,kok_Latn_grader,"{""script_name_local"":""Romi"",""language_in_script"":""Konknni""}",0.00786803,
+2025-12-02T02:23:54.020Z,google/gemini-3-pro-preview,so_Latn,{},0.03580434,
+2025-12-02T02:23:54.443Z,google/gemini-3-pro-preview,sat_Deva,"{
+  ""script_name_local"": ""देवनागरी"",
+  ""language_in_script"": ""संताली""
+}",0.03402432,
+2025-12-02T02:23:54.684Z,openai/gpt-5.1,brx_Deva_grader,"{""script_name_local"":""देवनागरी"",""language_in_script"":""बड़ो""}",0.00478665,
+2025-12-02T02:23:54.969Z,google/gemini-3-pro-preview,sat_Beng,"{
+  ""script_name_local"": ""বাংলা"",
+  ""language_in_script"": ""সান্তালি""
+}",0.03208590,
+2025-12-02T02:23:54.986Z,google/gemini-3-pro-preview,syr_Syrc,"{
+  ""script_name_local"": ""ܐܠܦ ܒܝܬ ܣܘܪܝܝܐ"",
+  ""language_in_script"": ""ܣܘܪܝܝܐ""
+}",0.02952972,
+2025-12-02T02:23:55.014Z,google/gemini-3-pro-preview,sat_Latn,"{
+  ""script_name_local"": ""Latin"",
+  ""language_in_script"": ""Santali""
+}",0.02588058,
+2025-12-02T02:23:55.063Z,google/gemini-3-pro-preview,ff_Latn,"{
+  ""script_name_local"": ""Latin"",
+  ""language_in_script"": ""Fulfulde""
+}",0.02736954,
+2025-12-02T02:23:55.243Z,google/gemini-3-pro-preview,vai_Latn,"{
+  ""script_name_local"": ""Lati"",
+  ""language_in_script"": ""Vai""
+}",0.02763684,
+2025-12-02T02:23:55.713Z,openai/gpt-5.1,vai_Vaii_grader,"{""script_name_local"":""ꕙꔤ"",""language_in_script"":""ꕙꔤ""}",0.00152584,
+2025-12-02T02:23:55.816Z,openai/gpt-5.1,mnk_Latn_grader,"{""script_name_local"":""Latin"",""language_in_script"":""Mandinka""}",0.00304920,
+2025-12-02T02:23:56.145Z,anthropic/claude-opus-4.5,rhg_Rohg,"{""script_name_local"":""𐴌𐴟𐴇𐴥𐴝𐴚𐴒𐴙𐴝"",""language_in_script"":""𐴌𐴟𐴇𐴥𐴝𐴚𐴒𐴙𐴝""}",0.00380655,
+2025-12-02T02:23:56.895Z,openai/gpt-5.1,rhg_Latn_grader,"{""script_name_local"":""Latin"",""language_in_script"":""Ruáingga""}",0.00299723,
+2025-12-02T02:23:57.057Z,openai/gpt-5.1,iu_Cans_grader,"{""script_name_local"":""ᖃᓂᐅᔮᖅᐸᐃᑦ"",""language_in_script"":""ᐃᓄᒃᑎᑐᑦ""}",0.00756731,
+2025-12-02T02:23:57.440Z,openai/gpt-5.1,tg_Latn_grader,"{""script_name_local"":""Lotinī"",""language_in_script"":""Tojikī""}",0.00709583,
+2025-12-02T02:23:57.832Z,openai/gpt-5.1,su_Sund_grader,"{""script_name_local"":""ᮃᮊ᮪ᮞᮛ ᮞᮥᮔ᮪ᮓ"",""language_in_script"":""ᮘᮞ ᮞᮥᮔ᮪ᮓ""}",0.00632363,
+2025-12-02T02:23:58.262Z,openai/gpt-5.1,be_Latn_grader,"{""script_name_local"":""Łacinka"",""language_in_script"":""biełaruskaja""}",0.00622339,
+2025-12-02T02:23:59.126Z,google/gemini-3-pro-preview,tt_Cyrl,"{
+  ""script_name_local"": ""Кириллица"",
+  ""language_in_script"": ""Татар теле""
+}",0.03184434,
+2025-12-02T02:23:59.603Z,google/gemini-3-pro-preview,ha_Arab,"{
+  ""script_name_local"": ""عَجَمِي"",
+  ""language_in_script"": ""هَوْسَ""
+}",0.01382832,
+2025-12-02T02:24:00.041Z,google/gemini-3-pro-preview,mni_Beng,"{
+  ""script_name_local"": ""বাংলা"",
+  ""language_in_script"": ""মণিপুরী""
+}",0.02139390,
+2025-12-02T02:24:00.693Z,openai/gpt-5.1,yi_Hebr_grader,"{""script_name_local"":""עברעישע שריפֿט"",""language_in_script"":""יידיש""}",0.00938767,
+2025-12-02T02:24:00.887Z,google/gemini-3-pro-preview,cr_Cans,"{
+  ""script_name_local"": ""ᒐᐦᑭᐯᐦᐃᑲᐣ"",
+  ""language_in_script"": ""ᓀᐦᐃᔭᐍᐏᐣ""
+}",0.02642706,
+2025-12-02T02:24:01.403Z,google/gemini-3-pro-preview,so_Arab,{},0.03579642,
+2025-12-02T02:24:02.083Z,openai/gpt-5.1,sat_Beng_grader,"{""script_name_local"":""বাংলা লিপি"",""language_in_script"":""সাঁওতালি""}",0.00441045,
+2025-12-02T02:24:02.463Z,openai/gpt-5.1,chr_Cher_grader,"{""script_name_local"":""ᏣᎳᎩ ᏗᎪᏪᎵᏗ"",""language_in_script"":""ᏣᎳᎩ""}",0.00731610,
+2025-12-02T02:24:02.464Z,google/gemini-3-pro-preview,oj_Latn,{},0.03582414,
+2025-12-02T02:24:03.563Z,openai/gpt-5.1,mnk_Nkoo_grader,"{""script_name_local"":""ߒߞߏ"",""language_in_script"":""ߡߊ߲ߘߌ߲ߞߊ""}",0.00778140,
+2025-12-02T02:24:03.574Z,openai/gpt-5.1,syr_Syrc_grader,"{""script_name_local"":""ܣܪܛܐ ܣܘܪܝܝܐ"",""language_in_script"":""ܣܘܪܝܝܐ""}",0.00489431,
+2025-12-02T02:24:03.969Z,openai/gpt-5.1,so_Latn_grader,"{""script_name_local"":""Far Laatiin"",""language_in_script"":""Af-Soomaali""}",0.00384863,
+2025-12-02T02:24:03.999Z,openai/gpt-5.1,ks_Deva_grader,"{""script_name_local"":""देवनागरी"",""language_in_script"":""कॉशुर""}",0.00529526,
+2025-12-02T02:24:04.742Z,openai/gpt-5.1,sat_Deva_grader,"{""script_name_local"":""देवनागरी"",""language_in_script"":""संताली""}",0.00281284,
+2025-12-02T02:24:05.159Z,google/gemini-3-pro-preview,tk_Arab,"{
+  ""script_name_local"": ""عرب"",
+  ""language_in_script"": ""توركمنچه""
+}",0.03456090,
+2025-12-02T02:24:05.510Z,openai/gpt-5.1,ky_Latn_grader,"{""script_name_local"":""Latyn"",""language_in_script"":""Kyrgyzcha""}",0.00834199,
+2025-12-02T02:24:05.682Z,openai/gpt-5.1,sat_Latn_grader,"{""script_name_local"":""Latin"",""language_in_script"":""Santali""}",0.00420008,
+2025-12-02T02:24:05.688Z,openai/gpt-5.1,tt_Cyrl_grader,"{""script_name_local"":""Кириллица"",""language_in_script"":""татар теле""}",0.00359370,
+2025-12-02T02:24:05.983Z,google/gemini-3-pro-preview,ja_Jpan,{},0.03579444,
+2025-12-02T02:24:07.548Z,openai/gpt-5.1,man_Latn_grader,"{""script_name_local"":""Latɛn"",""language_in_script"":""Màninkakan""}",0.00933199,
+2025-12-02T02:24:07.598Z,google/gemini-3-pro-preview,ku_Cyrl,{},0.03580236,
+2025-12-02T02:24:08.375Z,openai/gpt-5.1,man_Nkoo_grader,"{""script_name_local"":""ߒߞߏ"",""language_in_script"":""ߡߊ߬ߣߌ߲߬ߞߊ߬ߞߊ߲""}",0.00960176,
+2025-12-02T02:24:08.547Z,google/gemini-3-pro-preview,wo_Arab,{},0.03580236,
+2025-12-02T02:24:09.086Z,openai/gpt-5.1,ff_Latn_grader,"{""script_name_local"":""Laatiin"",""language_in_script"":""Fulfulde""}",0.00532249,
+2025-12-02T02:24:09.306Z,openai/gpt-5.1,jv_Java_grader,"{""script_name_local"":""ꦄꦏ꧀ꦱꦫꦗꦮ"",""language_in_script"":""ꦧꦱꦗꦮ""}",0.01369912,
+2025-12-02T02:24:10.661Z,openai/gpt-5.1,tt_Latn_grader,"{""script_name_local"":""Latın älifbası"",""language_in_script"":""tatar tele""}",0.00997178,
+2025-12-02T02:24:11.657Z,google/gemini-3-pro-preview,rhg_Arab,"{
+  ""script_name_local"": ""عَربِي"",
+  ""language_in_script"": ""رُهَन्गَ""
+}",0.01940994,
+2025-12-02T02:24:12.022Z,openai/gpt-5.1,vai_Latn_grader,"{""script_name_local"":""Latin"",""language_in_script"":""Vai""}",0.00862042,
+2025-12-02T02:24:12.051Z,google/gemini-3-pro-preview,ff_Arab,{},0.03580236,
+2025-12-02T02:24:12.621Z,openai/gpt-5.1,ja_Jpan_grader,"{""script_name_local"":""日本語の文字（漢字仮名交じり）"",""language_in_script"":""日本語""}",0.00363206,
+2025-12-02T02:24:14.159Z,openai/gpt-5.1,syr_Latn_grader,"{""script_name_local"":""Ktābā Lṭināyā"",""language_in_script"":""Suryāyā""}",0.01497994,
+2025-12-02T02:24:14.472Z,google/gemini-3-pro-preview,cr_Latn,{},0.03580434,
+2025-12-02T02:24:14.737Z,openai/gpt-5.1,oj_Latn_grader,"{""script_name_local"":""Roman"",""language_in_script"":""Anishinaabemowin""}",0.00796208,
+2025-12-02T02:24:15.171Z,openai/gpt-5.1,tzm_Latn_grader,"{""script_name_local"":""Agemmay Alatini"",""language_in_script"":""Tamaziɣt n Aṭlas Ammas""}",0.01176491,
+2025-12-02T02:24:18.621Z,openai/gpt-5.1,oj_Cans,"{""script_name_local"":""ᓂᓯᐱᐦᐃᑲᓐ"",""language_in_script"":""ᐊᓂᔑᓈᐯᒧᐎᓐ""}",0.02788706,
+2025-12-02T02:24:20.052Z,openai/gpt-5.1,wo_Arab_grader,"{""script_name_local"":""عربي"",""language_in_script"":""ولوف""}",0.00529031,
+2025-12-02T02:24:20.093Z,openai/gpt-5.1,ku_Cyrl_grader,"{""script_name_local"":""Кириллица"",""language_in_script"":""Курди""}",0.00661072,
+2025-12-02T02:24:20.961Z,openai/gpt-5.1,chr_Latn_grader,"{""script_name_local"":""Latin digoweli"",""language_in_script"":""Tsalagi""}",0.01198643,
+2025-12-02T02:24:21.924Z,openai/gpt-5.1,ff_Arab_grader,"{""script_name_local"":""عربي"",""language_in_script"":""فُلْفُلْدِ""}",0.00616894,
+2025-12-02T02:24:26.689Z,anthropic/claude-opus-4.5,oj_Cans,"{""script_name_local"":""ᓀᐦᐃᔭᐤ ᒐᐦᑭᐯᐦᐃᑲᓇ"",""language_in_script"":""ᐊᓂᔑᓈᐯᒧᐎᓐ""}",0.00378180,
+2025-12-02T02:24:26.860Z,openai/gpt-5.1,mni_Beng_grader,"{""script_name_local"":""বাংলা লিপি"",""language_in_script"":""মৈতৈলোন""}",0.01384391,
+2025-12-02T02:24:29.926Z,google/gemini-3-pro-preview,tk_Cyrl,{},0.03580830,
+2025-12-02T02:24:30.598Z,openai/gpt-5.1,rhg_Arab_grader,"{""script_name_local"":""عربی"",""language_in_script"":""روهينڠيا""}",0.00697579,
+2025-12-02T02:24:30.743Z,openai/gpt-5.1,ff_Adlm,{},0.02988191,
+2025-12-02T02:24:30.775Z,openai/gpt-5.1,cr_Latn_grader,"{""script_name_local"":""Latin"",""language_in_script"":""Nēhiyawēwin""}",0.01019576,
+2025-12-02T02:24:31.281Z,openai/gpt-5.1,tk_Arab_grader,"{""script_name_local"":""عرب"",""language_in_script"":""تورکمنچه""}",0.00876150,
+2025-12-02T02:24:31.933Z,openai/gpt-5.1,ha_Arab_grader,"{""script_name_local"":""عَجَمِي"",""language_in_script"":""هَوْسَ""}",0.01820115,
+2025-12-02T02:24:34.810Z,anthropic/claude-opus-4.5,ff_Adlm,"{""script_name_local"":""𞤀𞤣𞤤𞤢𞤥"",""language_in_script"":""𞤆𞤵𞤤𞤢𞤪""}",0.00304425,
+2025-12-02T02:24:37.049Z,google/gemini-3-pro-preview,rhg_Rohg,{},0.03580038,
+2025-12-02T02:24:43.524Z,openai/gpt-5.1,tk_Cyrl_grader,"{""script_name_local"":""Кирил элипбийи"",""language_in_script"":""Түркменче""}",0.00722329,
+2025-12-02T02:24:46.701Z,google/gemini-3-pro-preview,ff_Adlm,"{
+  ""script_name_local"": ""𞤀𞤣𞤤𞤢𞤥"",
+  ""language_in_script"": ""𞤊𞤵𞤤𞤬𞤵𞤤𞤣𞤫""
+}",0.01143846,
+2025-12-02T02:24:47.172Z,openai/gpt-5.1,cr_Cans_grader,"{""script_name_local"":""ᒐᐦᑭᐯᐦᐃᑲᐣ"",""language_in_script"":""ᓀᐦᐃᔭᐍᐏᐣ""}",0.01752424,
+2025-12-02T02:24:50.442Z,openai/gpt-5.1,uz_Arab,"{""script_name_local"":""عرب"",""language_in_script"":""اوزبیک""}",0.02940053,
+2025-12-02T02:24:51.358Z,openai/gpt-5.1,so_Arab_grader,"{""script_name_local"":""فر عربي"",""language_in_script"":""أف صومالي""}",0.01466561,
+2025-12-02T02:24:54.659Z,anthropic/claude-opus-4.5,uz_Arab,"{""script_name_local"":""عربی"",""language_in_script"":""ئۆزبېک""}",0.00227700,
+2025-12-02T02:24:56.595Z,openai/gpt-5.1,rhg_Rohg_grader,"{""script_name_local"":""𐴌𐴟𐴇𐴥𐴝𐴚𐴒𐴙𐴝"",""language_in_script"":""𐴌𐴟𐴇𐴥𐴝𐴚𐴒𐴙𐴝""}",0.01311750,
+2025-12-02T02:24:58.925Z,openai/gpt-5.1,ff_Adlm_grader,"{""script_name_local"":""𞤀𞤣𞤤𞤢𞤥"",""language_in_script"":""𞤊𞤵𞤤𞤬𞤵𞤤𞤣𞤫""}",0.00755122,
+2025-12-02T02:25:02.651Z,google/gemini-3-pro-preview,oj_Cans,{},0.00019602,
+2025-12-02T02:25:23.534Z,openai/gpt-5.1,oj_Cans_grader,"{""script_name_local"":""ᓂᓯᐱᐦᐃᑲᓐ"",""language_in_script"":""ᐊᓂᔑᓈᐯᒧᐎᓐ""}",0.00953741,
+2025-12-02T02:25:26.564Z,google/gemini-3-pro-preview,uz_Arab,"{
+  ""script_name_local"": ""عرب"",
+  ""language_in_script"": ""اوزبیک""
+}",0.03237894,
+2025-12-02T02:25:48.198Z,openai/gpt-5.1,uz_Arab_grader,"{""script_name_local"":""عربی"",""language_in_script"":""ئۆزبېک""}",0.00990866,

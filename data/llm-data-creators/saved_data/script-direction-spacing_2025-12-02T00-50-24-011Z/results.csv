@@ -1,0 +1,421 @@
+name,code,default_direction,spaces_separate_individual_words
+"Assamese","as","ltr",true
+"Bashkir","ba","ltr",true
+"Akan","ak","ltr",true
+"Afrihili","afh","ltr",true
+"Azerbaijani","az","ltr",true
+"Southern Altai","alt","ltr",true
+"Catalan","ca","ltr",true
+"Arabic","ar","rtl",true
+"English","en","ltr",true
+"Bini","bin","ltr",true
+"Braj","bra","ltr",true
+"Dakota","dak","ltr",true
+"Mari (Russia)","chm","ltr",true
+"Afrikaans","af","ltr",true
+"Acoli","ach","ltr",true
+"Dinka","din","ltr",true
+"Bulgarian","bg","ltr",true
+"French","fr","ltr",true
+"Aleut","ale","ltr",true
+"Angika","anp","ltr",true
+"Basa (Cameroon)","bas","ltr",true
+"Arapaho","arp","ltr",true
+"Achinese","ace","ltr",true
+"Spanish","es","ltr",true
+"Belarusian","be","ltr",true
+"Awadhi","awa","ltr",true
+"Bengali","bn","ltr",true
+"Chechen","ce","ltr",true
+"Asturian","ast","ltr",true
+"Lower Sorbian","dsb","ltr",true
+"Bislama","bi","ltr",true
+"Aymara","ay","ltr",true
+"German","de","ltr",true
+"Ga","gaa","ltr",true
+"Corsican","co","ltr",true
+"Amharic","am","ltr",true
+"Adangme","ada","ltr",true
+"Danish","da","ltr",true
+"Cebuano","ceb","ltr",true
+"Iban","iba","ltr",true
+"Siksika","bla","ltr",true
+"Buriat","bua","ltr",true
+"Breton","br","ltr",true
+"Avaric","av","ltr",true
+"Bemba (Zambia)","bem","ltr",true
+"Baluchi","bal","rtl",true
+"Aragonese","an","ltr",true
+"Czech","cs","ltr",true
+"Beja","bej","rtl",true
+"Bambara","bm","ltr",true
+"Abkhazian","ab","ltr",true
+"Adyghe","ady","ltr",true
+"Bosnian","bs","ltr",true
+"Arawak","arw","ltr",true
+"Old English (ca. 450-1100)","ang","ltr",true
+"Fon","fon","ltr",true
+"Crimean Tatar","crh","ltr",true
+"Western Frisian","fy","ltr",true
+"Basque","eu","ltr",true
+"Bhojpuri","bho","ltr",true
+"Guarani","gn","ltr",true
+"Welsh","cy","ltr",true
+"Kashubian","csb","ltr",true
+"Galibi Carib","car","ltr",true
+"Mapudungun","arn","ltr",true
+"Fanti","fat","ltr",true
+"Caddo","cad","ltr",true
+"Chagatai","chg","rtl",true
+"Northern Frisian","frr","ltr",true
+"Middle Dutch (ca. 1050-1350)","dum","ltr",true
+"Cheyenne","chy","ltr",true
+"Choctaw","cho","ltr",true
+"Bilin","byn","ltr",true
+"Latin","la","ltr",true
+"Chuvash","cv","ltr",true
+"Chipewyan","chp","ltr",true
+"Finnish","fi","ltr",true
+"Fang (Equatorial Guinea)","fan","ltr",true
+"Duala","dua","ltr",true
+"Judeo-Persian","jpr","rtl",true
+"Modern Greek (1453-)","el","ltr",true
+"Friulian","fur","ltr",true
+"Bikol","bik","ltr",true
+"Fijian","fj","ltr",true
+"Esperanto","eo","ltr",true
+"Estonian","et","ltr",true
+"Italian","it","ltr",true
+"Coptic","cop","ltr",true
+"Scottish Gaelic","gd","ltr",true
+"Herero","hz","ltr",true
+"Hawaiian","haw","ltr",true
+"Afar","aa","ltr",true
+"Middle French (ca. 1400-1600)","frm","ltr",true
+"Galician","gl","ltr",true
+"Dargwa","dar","ltr",true
+"Church Slavic","cu","ltr",true
+"Ekajuk","eka","ltr",true
+"Lithuanian","lt","ltr",true
+"Dogri (macrolanguage)","doi","ltr",true
+"Filipino","fil","ltr",true
+"Middle High German (ca. 1050-1500)","gmh","ltr",true
+"Luxembourgish","lb","ltr",true
+"Gothic","got","ltr",true
+"Hausa","ha","ltr",true
+"Irish","ga","ltr",true
+"Gwichʼin","gwi","ltr",true
+"Delaware","del","ltr",true
+"Haitian","ht","ltr",true
+"Faroese","fo","ltr",true
+"Ewondo","ewo","ltr",true
+"Middle English (1100-1500)","enm","ltr",true
+"Hebrew","he","rtl",true
+"Swiss German","gsw","ltr",true
+"Montenegrin","cnr","ltr",true
+"Ewe","ee","ltr",true
+"Dhivehi","dv","rtl",true
+"Lezghian","lez","ltr",true
+"Chamorro","ch","ltr",true
+"Norwegian","no","ltr",true
+"Hupa","hup","ltr",true
+"Hindi","hi","ltr",true
+"Kirghiz","ky","ltr",true
+"Indonesian","id","ltr",true
+"Chibcha","chb","ltr",true
+"Akkadian","akk","ltr",false
+"Chinook jargon","chn","ltr",true
+"Kuanyama","kj","ltr",true
+"Persian","fa","rtl",true
+"Kurukh","kru","ltr",true
+"Hungarian","hu","ltr",true
+"Interlingue","ie","ltr",true
+"Chuukese","chk","ltr",true
+"Ido","io","ltr",true
+"Manx","gv","ltr",true
+"Kikuyu","ki","ltr",true
+"Kabardian","kbd","ltr",true
+"Geez","gez","ltr",true
+"Interlingua (International Auxiliary Language Association)","ia","ltr",true
+"Hiri Motu","ho","ltr",true
+"Kamba (Kenya)","kam","ltr",true
+"Gbaya (Central African Republic)","gba","ltr",true
+"Japanese","ja","ltr",false
+"Igbo","ig","ltr",true
+"Armenian","hy","ltr",true
+"Icelandic","is","ltr",true
+"Upper Sorbian","hsb","ltr",true
+"Nyankole","nyn","ltr",true
+"Hmong","hmn","ltr",true
+"Balinese","ban","ltr",true
+"Official Aramaic (700-300 BCE)","arc","rtl",true
+"Ingush","inh","ltr",true
+"Cornish","kw","ltr",true
+"Croatian","hr","ltr",true
+"Marwari","mwr","ltr",true
+"Kannada","kn","ltr",true
+"Lao","lo","ltr",false
+"Inupiaq","ik","ltr",true
+"Efik","efi","ltr",true
+"Polish","pl","ltr",true
+"Limburgan","li","ltr",true
+"Old French (842-ca. 1400)","fro","ltr",true
+"Gayo","gay","ltr",true
+"Gorontalo","gor","ltr",true
+"Tibetan","bo","ltr",false
+"Iloko","ilo","ltr",true
+"Lojban","jbo","ltr",true
+"Georgian","ka","ltr",true
+"Dyula","dyu","ltr",true
+"Tlicho","dgr","ltr",true
+"Avestan","ae","rtl",true
+"Kutenai","kut","ltr",true
+"Kongo","kg","ltr",true
+"Hiligaynon","hil","ltr",true
+"Gujarati","gu","ltr",true
+"Haida","hai","ltr",true
+"Fulah","ff","ltr",true
+"Komi","kv","ltr",true
+"Kosraean","kos","ltr",true
+"Latvian","lv","ltr",true
+"Gilbertese","gil","ltr",true
+"Karelian","krl","ltr",true
+"Eastern Frisian","frs","ltr",true
+"Old High German (ca. 750-1050)","goh","ltr",true
+"Kimbundu","kmb","ltr",true
+"Elamite","elx","ltr",false
+"Malagasy","mg","ltr",true
+"Khmer","km","ltr",false
+"Ganda","lg","ltr",true
+"Lunda","lun","ltr",true
+"Mongo","lol","ltr",true
+"Cree","cr","ltr",true
+"South Ndebele","nr","ltr",true
+"Cherokee","chr","ltr",true
+"Egyptian (Ancient)","egy","rtl",false
+"Judeo-Arabic","jrb","rtl",true
+"Kara-Kalpak","kaa","ltr",true
+"Minangkabau","min","ltr",true
+"Gondi","gon","ltr",true
+"Marathi","mr","ltr",true
+"Lozi","loz","ltr",true
+"Luo (Kenya and Tanzania)","luo","ltr",true
+"Classical Newari","nwc","ltr",true
+"N'Ko","nqo","rtl",true
+"Nyoro","nyo","ltr",true
+"Samoan","sm","ltr",true
+"Marshallese","mh","ltr",true
+"Kazakh","kk","ltr",true
+"Norwegian Bokmål","nb","ltr",true
+"Karachay-Balkar","krc","ltr",true
+"Javanese","jv","ltr",true
+"Luiseno","lui","ltr",true
+"Ladino","lad","ltr",true
+"Khasi","kha","ltr",true
+"Luba-Lulua","lua","ltr",true
+"Tiv","tiv","ltr",true
+"Masai","mas","ltr",true
+"Ancient Greek (to 1453)","grc","ltr",true
+"Pampanga","pam","ltr",true
+"Niuean","niu","ltr",true
+"Kurdish","ku","rtl",true
+"Malayalam","ml","ltr",true
+"Creek","mus","ltr",true
+"Luba-Katanga","lu","ltr",true
+"Maithili","mai","ltr",true
+"Old Provençal (to 1500)","pro","ltr",true
+"Ainu (Japan)","ain","ltr",true
+"Nepali (macrolanguage)","ne","ltr",true
+"Kalaallisut","kl","ltr",true
+"Maori","mi","ltr",true
+"Kumyk","kum","ltr",true
+"Grebo","grb","ltr",true
+"Maltese","mt","ltr",true
+"Sichuan Yi","ii","ltr",false
+"Mossi","mos","ltr",true
+"Kachin","kac","ltr",true
+"Kashmiri","ks","rtl",true
+"Rarotongan","rar","ltr",true
+"Mi'kmaq","mic","ltr",true
+"Norwegian Nynorsk","nn","ltr",true
+"Selkup","sel","ltr",true
+"Burmese","my","ltr",false
+"Nyanja","ny","ltr",true
+"Nias","nia","ltr",true
+"Ossetian","os","ltr",true
+"Inuktitut","iu","ltr",true
+"Macedonian","mk","ltr",true
+"Mende (Sierra Leone)","men","ltr",true
+"Slave (Athapascan)","den","ltr",true
+"Tok Pisin","tpi","ltr",true
+"Rundi","rn","ltr",true
+"Sango","sg","ltr",true
+"Nzima","nzi","ltr",true
+"Nauru","na","ltr",true
+"Korean","ko","ltr",true
+"Slovak","sk","ltr",true
+"Portuguese","pt","ltr",true
+"Magahi","mag","ltr",true
+"Lahnda","lah","rtl",true
+"Lamba","lam","ltr",true
+"Neapolitan","nap","ltr",true
+"Madurese","mad","ltr",true
+"Vietnamese","vi","ltr",false
+"Romansh","rm","ltr",true
+"Kpelle","kpe","ltr",true
+"Scots","sco","ltr",true
+"Malay (macrolanguage)","ms","ltr",true
+"Konkani (macrolanguage)","kok","ltr",true
+"Mirandese","mwl","ltr",true
+"Northern Sami","se","ltr",true
+"Osage","osa","ltr",true
+"Pohnpeian","pon","ltr",true
+"Navajo","nv","ltr",true
+"Shona","sn","ltr",true
+"Low German","nds","ltr",true
+"Pahlavi","pal","rtl",false
+"Dutch","nl","ltr",true
+"Papiamento","pap","ltr",true
+"Ukrainian","uk","ltr",true
+"Dzongkha","dz","ltr",false
+"Slovenian","sl","ltr",true
+"Nogai","nog","ltr",true
+"Ndonga","ng","ltr",true
+"Ottoman Turkish (1500-1928)","ota","rtl",true
+"Romanian","ro","ltr",true
+"Susu","sus","ltr",true
+"Tereno","ter","ltr",true
+"Mohawk","moh","ltr",true
+"North Ndebele","nd","ltr",true
+"Santali","sat","ltr",true
+"Oromo","om","ltr",true
+"Erzya","myv","ltr",true
+"Inari Sami","smn","ltr",true
+"Phoenician","phn","rtl",false
+"Kabyle","kab","ltr",true
+"Russian","ru","ltr",true
+"Sepedi","nso","ltr",true
+"Tagalog","tl","ltr",true
+"Mandar","mdr","ltr",true
+"Manipuri","mni","ltr",true
+"Yakut","sah","ltr",true
+"Skolt Sami","sms","ltr",true
+"Rapanui","rap","ltr",true
+"Kawi","kaw","ltr",false
+"Moksha","mdf","ltr",true
+"Old Norse","non","ltr",true
+"Pangasinan","pag","ltr",true
+"Southern Sami","sma","ltr",true
+"Lingala","ln","ltr",true
+"Rajasthani","raj","ltr",true
+"Panjabi","pa","ltr",true
+"Occitan (post 1500)","oc","ltr",true
+"Telugu","te","ltr",true
+"Albanian","sq","ltr",true
+"Tumbuka","tum","ltr",true
+"Swahili (macrolanguage)","sw","ltr",true
+"Southern Sotho","st","ltr",true
+"Sardinian","sc","ltr",true
+"Yiddish","yi","rtl",true
+"Lule Sami","smj","ltr",true
+"Pushto","ps","rtl",true
+"Syriac","syr","rtl",true
+"Lushai","lus","ltr",true
+"Sicilian","scn","ltr",true
+"Classical Syriac","syc","rtl",true
+"Tsonga","ts","ltr",true
+"Tamil","ta","ltr",true
+"Tajik","tg","ltr",true
+"Serbian","sr","ltr",true
+"Shan","shn","ltr",false
+"Kinyarwanda","rw","ltr",true
+"Quechua","qu","ltr",true
+"Romany","rom","ltr",true
+"Tsimshian","tsi","ltr",true
+"Tigrinya","ti","ltr",true
+"Macedo-Romanian","rup","ltr",true
+"Yapese","yap","ltr",true
+"Swedish","sv","ltr",true
+"Tuvinian","tyv","ltr",true
+"Xhosa","xh","ltr",true
+"Old Irish (to 900)","sga","ltr",true
+"Palauan","pau","ltr",true
+"Thai","th","ltr",false
+"Sandawe","sad","ltr",true
+"Urdu","ur","rtl",true
+"Sranan Tongo","srn","ltr",true
+"Newari","new","ltr",true
+"Sindhi","sd","rtl",true
+"Khotanese","kho","ltr",false
+"Samaritan Aramaic","sam","rtl",true
+"Tlingit","tli","ltr",true
+"Oriya (macrolanguage)","or","ltr",true
+"Old Persian (ca. 600-400 B.C.)","peo","ltr",false
+"Middle Irish (900-1200)","mga","ltr",true
+"Tuvalu","tvl","ltr",true
+"Sukuma","suk","ltr",true
+"Zuni","zun","ltr",true
+"Sasak","sas","ltr",true
+"Tokelau","tkl","ltr",true
+"Ojibwa","oj","ltr",true
+"Nyamwezi","nym","ltr",true
+"Serer","srr","ltr",true
+"Uzbek","uz","ltr",true
+"Multiple languages","mul","ltr",true
+"Yoruba","yo","ltr",true
+"Somali","so","ltr",true
+"Waray (Philippines)","war","ltr",true
+"Uighur","ug","rtl",true
+"Kanuri","kr","ltr",true
+"Zaza","zza","ltr",true
+"Sumerian","sux","ltr",false
+"Tonga (Nyasa)","tog","ltr",true
+"Manchu","mnc","ttb",true
+"Tetum","tet","ltr",true
+"Timne","tem","ltr",true
+"Klingon","tlh","ltr",true
+"Sundanese","su","ltr",true
+"Soninke","snk","ltr",true
+"Udmurt","udm","ltr",true
+"Tonga (Tonga Islands)","to","ltr",true
+"Chinese","zh","ltr",false
+"Turkish","tr","ltr",true
+"Zulu","zu","ltr",true
+"Tigre","tig","ltr",true
+"Swati","ss","ltr",true
+"Volapük","vo","ltr",true
+"Venda","ve","ltr",true
+"Tahitian","ty","ltr",true
+"Turkmen","tk","ltr",true
+"Wolaytta","wal","ltr",true
+"Sidamo","sid","ltr",true
+"Walloon","wa","ltr",true
+"Hittite","hit","ltr",true
+"Standard Moroccan Tamazight","zgh","ltr",true
+"Votic","vot","ltr",true
+"Tatar","tt","ltr",true
+"Twi","tw","ltr",true
+"Vai","vai","ltr",true
+"Yao","yao","ltr",true
+"Wolof","wo","ltr",true
+"Sanskrit","sa","ltr",true
+"Zapotec","zap","ltr",true
+"Tswana","tn","ltr",true
+"Sinhala","si","ltr",true
+"Kalmyk","xal","ltr",true
+"Pali","pi","ltr",true
+"Mongolian","mn","ltr",true
+"Umbundu","umb","ltr",true
+"Washo","was","ltr",true
+"Zenaga","zen","rtl",true
+"Ugaritic","uga","ltr",false
+"Sogdian","sog","rtl",true
+"Buginese","bug","ltr",true
+"Uncoded languages","mis","ltr",true
+"Mandingo","man","ltr",true
+"Blissymbols","zbl","ltr",true
+"Tamashek","tmh","ltr",true
+"Undetermined","und","ltr",true
+"No linguistic content","zxx","ltr",true
+"Makasar","mak","ltr",true
+"Zhuang","za","ltr",true

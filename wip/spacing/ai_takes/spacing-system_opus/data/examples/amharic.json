@@ -1,0 +1,45 @@
+{
+  "language_code": "am",
+  "script_code": "Ethi",
+  "spacing_type": "SEPARATOR_DELIMITED",
+  "primary_attributes": {
+    "boundary_marking": "EXPLICIT_SEPARATOR",
+    "segmentation_unit": "WORD",
+    "segmentation_predictability": "DETERMINISTIC",
+    "space_semantics": "WORD_DELIMITER",
+    "internal_separators": false
+  },
+  "secondary_attributes": {
+    "script_mixing_cues": false,
+    "cursive_joining": false,
+    "vowel_representation": "INHERENT",
+    "pedagogical_spacing": false,
+    "line_break_rules": "SPACE_ONLY"
+  },
+  "separator_character": {
+    "codepoint": "U+1361",
+    "name": "ETHIOPIC WORDSPACE",
+    "glyph": "፡",
+    "function": "WORD_SEPARATOR"
+  },
+  "computational": {
+    "tokenization_difficulty": 1,
+    "recommended_approach": "SEPARATOR_SPLIT",
+    "common_tokenizers": ["HornMorpho", "Amharic NLP tools"],
+    "ambiguity_notes": "Modern Amharic increasingly uses standard spaces (U+0020) alongside or instead of traditional wordspace (፡). Tokenizers should handle both."
+  },
+  "notes": "Traditional Ethiopic uses ፡ (wordspace, U+1361) between words and ። (full stop, U+1362) at sentence end. Modern digital text often substitutes regular spaces. Full stop ። is distinct from double dots used in some punctuation.",
+  "examples": [
+    {
+      "text": "አማርኛ፡ቋንቋ፡ነው።",
+      "segmented": "አማርኛ|ቋንቋ|ነው",
+      "translation": "Amharic is a language"
+    },
+    {
+      "text": "ሰላም እንዴት ነህ",
+      "segmented": "ሰላም|እንዴት|ነህ",
+      "translation": "Hello, how are you (using modern spaces)"
+    }
+  ]
+}
+

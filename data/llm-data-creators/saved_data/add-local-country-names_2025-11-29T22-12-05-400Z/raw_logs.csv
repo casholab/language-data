@@ -1,0 +1,1727 @@
+timestamp,model,response,cost,generation_id
+"2025-11-29T22:12:09.659Z","anthropic/claude-opus-4.5","{'english_country_name':'Uruguay','local_country_name':'Uruguay'}",0.0018315,"gen-1764454325-3ES80qWhwQyoJJpE0j5k"
+"2025-11-29T22:12:15.552Z","google/gemini-3-pro-preview","{
+  'english_country_name': 'Uruguay',
+  'local_country_name': 'Uruguay'
+}",0.00248094,"gen-1764454329-9T1mLR867AFMwZCLLikZ"
+"2025-11-29T22:12:19.671Z","openai/gpt-5.1","{'english_country_name':'Uruguay','local_country_name':'Uruguay'}",0.0010654875,"gen-1764454335-vGr6mhaf6yYbUSBZB7Ie"
+"2025-11-29T22:12:24.644Z","openai/gpt-5.1","{'local_country_name':'Uruguay'}",0.000670725,"gen-1764454339-XD2WhJAnRmaYNfVJtpY1"
+"2025-11-29T22:12:34.153Z","anthropic/claude-opus-4.5","{'english_country_name':'Azerbaijan','local_country_name':'Azərbaycan'}",0.0019503,"gen-1764454351-LoQG4wiLmiLGyDxIex0V"
+"2025-11-29T22:12:34.723Z","anthropic/claude-opus-4.5","{'english_country_name':'Bulgaria','local_country_name':'България'}",0.00182655,"gen-1764454352-HCm4Gm3s3m0f2Ak3YBMK"
+"2025-11-29T22:12:35.372Z","anthropic/claude-opus-4.5","{'english_country_name':'Ecuador','local_country_name':'Ecuador'}",0.00182655,"gen-1764454352-HHk91SJZDPxhLvZGba3j"
+"2025-11-29T22:12:35.499Z","anthropic/claude-opus-4.5","{'english_country_name':'Andorra','local_country_name':'Andorra'}",0.00193545,"gen-1764454351-hRh7VbRmzj8j1AXW19Yj"
+"2025-11-29T22:12:35.540Z","anthropic/claude-opus-4.5","{'english_country_name':'Congo','local_country_name':'Congo'}",0.0018315,"gen-1764454352-y6MAifVK28PWKiolKWlY"
+"2025-11-29T22:12:35.648Z","anthropic/claude-opus-4.5","{'english_country_name':'Canada','local_country_name':'Canada'}",0.00182655,"gen-1764454352-BXWfLLHokZp4vlzzFFDE"
+"2025-11-29T22:12:35.687Z","anthropic/claude-opus-4.5","{'english_country_name':'Australia','local_country_name':'Australia'}",0.00182655,"gen-1764454351-b7x24h8kBXvzwJGySYY8"
+"2025-11-29T22:12:35.697Z","anthropic/claude-opus-4.5","{'english_country_name':'Afghanistan','local_country_name':'افغانستان'}",0.00192555,"gen-1764454351-p8ZNPydS34Z1LRQPw7Tt"
+"2025-11-29T22:12:35.738Z","anthropic/claude-opus-4.5","{'english_country_name':'Argentina','local_country_name':'Argentina'}",0.00182655,"gen-1764454351-Xtlu5HgzLAQgSDqbb6jm"
+"2025-11-29T22:12:35.768Z","anthropic/claude-opus-4.5","{'english_country_name':'Algeria','local_country_name':'الجزائر'}",0.0019305,"gen-1764454351-jgIVJAxI7QKnFrIIDYZl"
+"2025-11-29T22:12:35.776Z","anthropic/claude-opus-4.5","{'english_country_name':'Bangladesh','local_country_name':'বাংলাদেশ'}",0.00202455,"gen-1764454351-8z3lNmpMjRCzw6jXPj1h"
+"2025-11-29T22:12:35.848Z","anthropic/claude-opus-4.5","{'english_country_name':'Belgium','local_country_name':'België'}",0.00182655,"gen-1764454352-I3DzR909CQFFsv0a8gKC"
+"2025-11-29T22:12:35.894Z","anthropic/claude-opus-4.5","{'english_country_name':'Bosnia and Herzegovina','local_country_name':'Bosna i Hercegovina'}",0.00203445,"gen-1764454352-4s4Qh3iQubOoyOsxCQWn"
+"2025-11-29T22:12:35.912Z","anthropic/claude-opus-4.5","{'english_country_name':'Cayman Islands','local_country_name':'Cayman Islands'}",0.00199485,"gen-1764454352-bXR2CqbRA4nYmNG8O4Qk"
+"2025-11-29T22:12:35.957Z","anthropic/claude-opus-4.5","{'english_country_name':'Bahamas','local_country_name':'Bahamas'}",0.00193545,"gen-1764454351-SNT6Rjdqg2RdB97aaul0"
+"2025-11-29T22:12:36.037Z","anthropic/claude-opus-4.5","{'english_country_name':'British Indian Ocean Territory','local_country_name':'British Indian Ocean Territory'}",0.0019899,"gen-1764454352-gQn96BgeN4G35WJ0pZkT"
+"2025-11-29T22:12:36.116Z","anthropic/claude-opus-4.5","{'english_country_name':'Chile','local_country_name':'Chile'}",0.00182655,"gen-1764454352-sfADe4kMJwFFpDeMaRgR"
+"2025-11-29T22:12:36.148Z","anthropic/claude-opus-4.5","{'english_country_name':'Antigua and Barbuda','local_country_name':'Antigua and Barbuda'}",0.0020988,"gen-1764454351-Ju1ZQC1cfITTX0MGmBmx"
+"2025-11-29T22:12:36.174Z","anthropic/claude-opus-4.5","{'english_country_name':'Belarus','local_country_name':'Беларусь'}",0.00192555,"gen-1764454352-o8ot1LC7CxmCoirVFh2R"
+"2025-11-29T22:12:36.205Z","anthropic/claude-opus-4.5","{'english_country_name':'Albania','local_country_name':'Shqipëria'}",0.0019503,"gen-1764454351-jvuFtBSMLHncr54jraE1"
+"2025-11-29T22:12:36.214Z","anthropic/claude-opus-4.5","{'english_country_name':'Barbados','local_country_name':'Barbados'}",0.00193545,"gen-1764454351-VBgmOY6mU5tRMv8TOZWx"
+"2025-11-29T22:12:36.226Z","anthropic/claude-opus-4.5","{'english_country_name':'Virgin Islands (British)','local_country_name':'British Virgin Islands'}",0.00199485,"gen-1764454352-qtBm1YNPGAG1UNKMzpZZ"
+"2025-11-29T22:12:36.273Z","anthropic/claude-opus-4.5","{'english_country_name':'Antarctica','local_country_name':'Antarctica'}",0.0018315,"gen-1764454351-Y2H9yVLuDhEz4DaEs4Fz"
+"2025-11-29T22:12:36.389Z","anthropic/claude-opus-4.5","{'english_country_name':'France','local_country_name':'France'}",0.00182655,"gen-1764454353-TgMRw0Jpoj3wdFHcIaIU"
+"2025-11-29T22:12:36.398Z","anthropic/claude-opus-4.5","{'english_country_name':'French Polynesia','local_country_name':'Polynésie française'}",0.0020196,"gen-1764454353-BjajlyPyQRVl1IR0V4vQ"
+"2025-11-29T22:12:36.469Z","anthropic/claude-opus-4.5","{'english_country_name':'Kyrgyzstan','local_country_name':'Кыргызстан'}",0.00209385,"gen-1764454354-Pq8NQ6rjDnpvgdRLJBRY"
+"2025-11-29T22:12:36.476Z","anthropic/claude-opus-4.5","{'english_country_name':'Cyprus','local_country_name':'Κύπρος'}",0.0019503,"gen-1764454352-t9c8fD0U4zbe9heEMq2H"
+"2025-11-29T22:12:36.550Z","anthropic/claude-opus-4.5","{'english_country_name':'Myanmar','local_country_name':'မြန်မာ'}",0.00197505,"gen-1764454352-q8vTNmoAIG3Fn5a0ETsL"
+"2025-11-29T22:12:36.585Z","anthropic/claude-opus-4.5","{'english_country_name':'Faroe Islands','local_country_name':'Føroyar'}",0.0019899,"gen-1764454353-fc6k9L8KLQgiQ6Vehod5"
+"2025-11-29T22:12:36.591Z","anthropic/claude-opus-4.5","{'english_country_name':'Bermuda','local_country_name':'Bermuda'}",0.0019404,"gen-1764454352-zxICswBjbFEDPnJBKVOB"
+"2025-11-29T22:12:36.719Z","anthropic/claude-opus-4.5","{'english_country_name':'Cook Islands','local_country_name':'Kūki 'Āirani'}",0.00208395,"gen-1764454352-2R4XS4Fdq52BibpflS1N"
+"2025-11-29T22:12:36.720Z","anthropic/claude-opus-4.5","{'english_country_name':'Czechia','local_country_name':'Česko'}",0.0019404,"gen-1764454352-pCxgkMoEJbxxL8uuavXu"
+"2025-11-29T22:12:36.733Z","anthropic/claude-opus-4.5","{'english_country_name':'Guadeloupe','local_country_name':'Guadeloupe'}",0.0020493,"gen-1764454353-vN6NKddc3SS8yGFTU5Na"
+"2025-11-29T22:12:36.736Z","anthropic/claude-opus-4.5","{'english_country_name':'Jordan','local_country_name':'الأردن'}",0.0019008,"gen-1764454354-q60bMmM9WN0UGFnKNRq3"
+"2025-11-29T22:12:36.746Z","anthropic/claude-opus-4.5","{'english_country_name':'Cabo Verde','local_country_name':'Cabo Verde'}",0.00193545,"gen-1764454352-7pGHhmkFNwXDo8QElk9z"
+"2025-11-29T22:12:36.757Z","anthropic/claude-opus-4.5","{'english_country_name':'Sri Lanka','local_country_name':'ශ්‍රී ලංකාව'}",0.00218295,"gen-1764454352-cBWYxrPmtcvdyl674SFN"
+"2025-11-29T22:12:36.781Z","anthropic/claude-opus-4.5","{'english_country_name':'Croatia','local_country_name':'Hrvatska'}",0.0018513,"gen-1764454352-7z9PUjOqzHcriovD1ktZ"
+"2025-11-29T22:12:36.782Z","anthropic/claude-opus-4.5","{'english_country_name':'China','local_country_name':'中国'}",0.0018513,"gen-1764454352-snVAZWad5NWTdVLoBZzZ"
+"2025-11-29T22:12:36.790Z","anthropic/claude-opus-4.5","{'english_country_name':'Falkland Islands (Malvinas)','local_country_name':'Falkland Islands'}",0.00222255,"gen-1764454353-XVJe1PElKq6XQkodhQih"
+"2025-11-29T22:12:36.899Z","anthropic/claude-opus-4.5","{'english_country_name':'Dominica','local_country_name':'Dominica'}",0.00193545,"gen-1764454352-3V5lpBiIltPANuACIMZ4"
+"2025-11-29T22:12:36.901Z","anthropic/claude-opus-4.5","{'english_country_name':'Bouvet Island','local_country_name':'Bouvetøya'}",0.0020196,"gen-1764454352-vWvxbtFVedaR9BgEqCl4"
+"2025-11-29T22:12:36.919Z","anthropic/claude-opus-4.5","{'english_country_name':'Dominican Republic','local_country_name':'República Dominicana'}",0.00195525,"gen-1764454352-m3Si4H9S3ZTbimSw4Avy"
+"2025-11-29T22:12:36.960Z","anthropic/claude-opus-4.5","{'english_country_name':'Ghana','local_country_name':'Ghana'}",0.00182655,"gen-1764454353-xClYm7ifY0h5GjI6KX2b"
+"2025-11-29T22:12:36.976Z","anthropic/claude-opus-4.5","{'english_country_name':'Bolivia','local_country_name':'Bolivia'}",0.0018612,"gen-1764454352-bwJdEyE1asv28Rcg6Z29"
+"2025-11-29T22:12:37.022Z","anthropic/claude-opus-4.5","{'english_country_name':'Greenland','local_country_name':'Kalaallit Nunaat'}",0.00203445,"gen-1764454353-6jbtFgLfW8Kx329C4J5s"
+"2025-11-29T22:12:37.098Z","anthropic/claude-opus-4.5","{'english_country_name':'Guinea','local_country_name':'Guinée'}",0.001881,"gen-1764454353-GoiH4JPaeoACl2v6yOdl"
+"2025-11-29T22:12:37.139Z","anthropic/claude-opus-4.5","{'english_country_name':'Brunei Darussalam','local_country_name':'Brunei Darussalam'}",0.00215325,"gen-1764454352-yyTo5mjAMk2JVwMb9nHA"
+"2025-11-29T22:12:37.147Z","anthropic/claude-opus-4.5","{'english_country_name':'Botswana','local_country_name':'Botswana'}",0.00199485,"gen-1764454352-iamhhLNPdho6IN87Uo66"
+"2025-11-29T22:12:37.180Z","anthropic/claude-opus-4.5","{'english_country_name':'Mayotte','local_country_name':'Mayotte'}",0.0019404,"gen-1764454352-2MKp4lRp9IYiI8JrK2vG"
+"2025-11-29T22:12:37.191Z","anthropic/claude-opus-4.5","{'english_country_name':'Congo, Democratic Republic of the','local_country_name':'République démocratique du Congo'}",0.00212355,"gen-1764454352-8sCjentbiAcujpbq7jEl"
+"2025-11-29T22:12:37.210Z","anthropic/claude-opus-4.5","{'english_country_name':'Bahrain','local_country_name':'البحرين'}",0.00196515,"gen-1764454351-sENwSgkpjgoEHvzpcEjf"
+"2025-11-29T22:12:37.213Z","anthropic/claude-opus-4.5","{'english_country_name':'Bhutan','local_country_name':'འབྲུག་ཡུལ'}",0.00218295,"gen-1764454352-gwGTyu1Z1dwMBmsx56CJ"
+"2025-11-29T22:12:37.220Z","anthropic/claude-opus-4.5","{'english_country_name':'Benin','local_country_name':'Bénin'}",0.00196515,"gen-1764454352-KUKp7dBuOvkK9UIvnqIV"
+"2025-11-29T22:12:37.307Z","anthropic/claude-opus-4.5","{'english_country_name':'India','local_country_name':'भारत'}",0.00187605,"gen-1764454353-AnaKWm3XScZbo7LzWCCI"
+"2025-11-29T22:12:37.323Z","anthropic/claude-opus-4.5","{'english_country_name':'Brazil','local_country_name':'Brasil'}",0.00182655,"gen-1764454352-JtFjemsttzap24YwbuGQ"
+"2025-11-29T22:12:37.330Z","anthropic/claude-opus-4.5","{'english_country_name':'Angola','local_country_name':'Angola'}",0.00182655,"gen-1764454351-fNlAuhHkbgCCrCE9iqsm"
+"2025-11-29T22:12:37.356Z","anthropic/claude-opus-4.5","{'english_country_name':'Cocos (Keeling) Islands','local_country_name':'Cocos (Keeling) Islands'}",0.00226215,"gen-1764454352-lEzWiSQ6yyqJJei1DHLn"
+"2025-11-29T22:12:37.373Z","anthropic/claude-opus-4.5","{'english_country_name':'Central African Republic','local_country_name':'République centrafricaine'}",0.00198495,"gen-1764454352-1PcI2MhpXV7AQLSfdRHA"
+"2025-11-29T22:12:37.407Z","anthropic/claude-opus-4.5","{'english_country_name':'Italy','local_country_name':'Italia'}",0.00182655,"gen-1764454353-e0VzC3jVvVKMT38da86w"
+"2025-11-29T22:12:37.451Z","anthropic/claude-opus-4.5","{'english_country_name':'Gabon','local_country_name':'Gabon'}",0.00193545,"gen-1764454353-9zhrdwKbURonQLlwAJCr"
+"2025-11-29T22:12:37.460Z","anthropic/claude-opus-4.5","{'english_country_name':'Macao','local_country_name':'澳門'}",0.00193545,"gen-1764454354-en3PCZLn9IvW1ehQ81jG"
+"2025-11-29T22:12:37.490Z","anthropic/claude-opus-4.5","{'english_country_name':'Malta','local_country_name':'Malta'}",0.00182655,"gen-1764454354-sYG80qrIepkL79JCyzvs"
+"2025-11-29T22:12:37.497Z","anthropic/claude-opus-4.5","{'english_country_name':'Fiji','local_country_name':'Viti'}",0.0019107,"gen-1764454353-Slu86NgtFVYiym1MIUCn"
+"2025-11-29T22:12:37.502Z","anthropic/claude-opus-4.5","{'english_country_name':'Kiribati','local_country_name':'Kiribati'}",0.0019899,"gen-1764454353-BTkPsapp2x3lpIEP2jOR"
+"2025-11-29T22:12:37.536Z","anthropic/claude-opus-4.5","{'english_country_name':'Indonesia','local_country_name':'Indonesia'}",0.00182655,"gen-1764454353-yD5c7O5hEu1ueIzxc73s"
+"2025-11-29T22:12:37.542Z","anthropic/claude-opus-4.5","{'english_country_name':'Solomon Islands','local_country_name':'Solomon Islands'}",0.001881,"gen-1764454352-oh5h542RLIxiunXzitlX"
+"2025-11-29T22:12:37.545Z","anthropic/claude-opus-4.5","{'english_country_name':'Colombia','local_country_name':'Colombia'}",0.00182655,"gen-1764454352-G2g7JyrbDqCykjGwThnH"
+"2025-11-29T22:12:37.611Z","anthropic/claude-opus-4.5","{'english_country_name':'Cameroon','local_country_name':'Cameroun'}",0.00193545,"gen-1764454352-UWkk12d2wgxTZuHCjvOC"
+"2025-11-29T22:12:37.673Z","anthropic/claude-opus-4.5","{'english_country_name':'Eritrea','local_country_name':'ኤርትራ'}",0.00203445,"gen-1764454353-5C2UHNUtYuJZwcpIs6Yc"
+"2025-11-29T22:12:37.676Z","anthropic/claude-opus-4.5","{'english_country_name':'Burundi','local_country_name':'Burundi'}",0.00193545,"gen-1764454352-ETVqqNdQEOQNJaXgk6y2"
+"2025-11-29T22:12:37.734Z","anthropic/claude-opus-4.5","{'english_country_name':'Chad','local_country_name':'Tchad'}",0.00187605,"gen-1764454352-aaWU2yc9WsK7iZmhA1KH"
+"2025-11-29T22:12:37.746Z","anthropic/claude-opus-4.5","{'english_country_name':'Armenia','local_country_name':'Հայաստdelays'}",0.0019503,"gen-1764454351-8WDa72Off8Ab4Vh5MMZ7"
+"2025-11-29T22:12:37.770Z","anthropic/claude-opus-4.5","{'english_country_name':'Austria','local_country_name':'Österreich'}",0.00187605,"gen-1764454351-4xDEn4nBAmvpXpQnXlM6"
+"2025-11-29T22:12:37.786Z","anthropic/claude-opus-4.5","{'english_country_name':'Hungary','local_country_name':'Magyarország'}",0.00187605,"gen-1764454353-oHI5fWsUXJhi6pfVCgk9"
+"2025-11-29T22:12:37.854Z","anthropic/claude-opus-4.5","{'english_country_name':'Heard Island and McDonald Islands','local_country_name':'Heard Island and McDonald Islands'}",0.00210375,"gen-1764454353-xuyjemEkfKxiK81YF4lJ"
+"2025-11-29T22:12:37.861Z","anthropic/claude-opus-4.5","{'english_country_name':'Liberia','local_country_name':'Liberia'}",0.00193545,"gen-1764454354-ryQXO4hWTRiEFbTxkz0f"
+"2025-11-29T22:12:37.887Z","anthropic/claude-opus-4.5","{'english_country_name':'El Salvador','local_country_name':'El Salvador'}",0.001881,"gen-1764454353-0BQdzarM9gZ3Ti7JTOUA"
+"2025-11-29T22:12:37.972Z","anthropic/claude-opus-4.5","{'english_country_name':'Cuba','local_country_name':'Cuba'}",0.00182655,"gen-1764454352-NdQU7yuqsnKAa9WwMkYg"
+"2025-11-29T22:12:38.000Z","anthropic/claude-opus-4.5","{'english_country_name':'Oman','local_country_name':'عُمان'}",0.0019602,"gen-1764454354-gFJm9Ic9xhHzDBVGmkCI"
+"2025-11-29T22:12:38.009Z","anthropic/claude-opus-4.5","{'english_country_name':'Djibouti','local_country_name':'Djibouti'}",0.0020493,"gen-1764454353-q5gxIrsKvjArTreA4Kgk"
+"2025-11-29T22:12:38.031Z","anthropic/claude-opus-4.5","{'english_country_name':'Kenya','local_country_name':'Kenya'}",0.00182655,"gen-1764454354-HWeEwSTFP4lR6kv5UyCv"
+"2025-11-29T22:12:38.097Z","anthropic/claude-opus-4.5","{'english_country_name':'Kuwait','local_country_name':'الكويت'}",0.00190575,"gen-1764454354-3yZGgvtout4PNWChKBW2"
+"2025-11-29T22:12:38.162Z","anthropic/claude-opus-4.5","{'english_country_name':'Korea, Republic of','local_country_name':'대한민국'}",0.0019899,"gen-1764454354-HVH6AOx7QXHOWRbRrr5u"
+"2025-11-29T22:12:38.200Z","anthropic/claude-opus-4.5","{'english_country_name':'Costa Rica','local_country_name':'Costa Rica'}",0.001881,"gen-1764454352-u60RAClGQFy9ZvQLjtgd"
+"2025-11-29T22:12:38.261Z","anthropic/claude-opus-4.5","{'english_country_name':'Gibraltar','local_country_name':'Gibraltar'}",0.00182655,"gen-1764454353-8R8tt7a4Z5tRsbsl9yaY"
+"2025-11-29T22:12:38.277Z","anthropic/claude-opus-4.5","{'english_country_name':'Kazakhstan','local_country_name':'Қазақстан'}",0.00195525,"gen-1764454354-hyA4IXcXZXFDkObkCDRm"
+"2025-11-29T22:12:38.299Z","anthropic/claude-opus-4.5","{'english_country_name':'Guatemala','local_country_name':'Guatemala'}",0.00182655,"gen-1764454353-sZU5pVCCxkCEYmuo00An"
+"2025-11-29T22:12:38.327Z","anthropic/claude-opus-4.5","{'english_country_name':'Jamaica','local_country_name':'Jamaica'}",0.0018315,"gen-1764454354-IXo0nhRDNsJLrcehBooU"
+"2025-11-29T22:12:38.349Z","anthropic/claude-opus-4.5","{'english_country_name':'Estonia','local_country_name':'Eesti'}",0.00187605,"gen-1764454353-GIVHmamAdZfX7zN41zU7"
+"2025-11-29T22:12:38.394Z","anthropic/claude-opus-4.5","{'english_country_name':'Sint Maarten (Dutch part)','local_country_name':'Sint Maarten'}",0.00210375,"gen-1764454354-uv52lRiPpGJhyER7fiZ3"
+"2025-11-29T22:12:38.476Z","anthropic/claude-opus-4.5","{'english_country_name':'Morocco','local_country_name':'المغرب'}",0.0019008,"gen-1764454354-iO4bjmhszoF44PIoWPEp"
+"2025-11-29T22:12:38.501Z","anthropic/claude-opus-4.5","{'english_country_name':'Nauru','local_country_name':'Naoero'}",0.0019602,"gen-1764454354-p56x4zRsWdCBhVhlWzqo"
+"2025-11-29T22:12:38.514Z","anthropic/claude-opus-4.5","{'english_country_name':'Hong Kong','local_country_name':'香港'}",0.00188595,"gen-1764454353-mx0DQdlu9Ck421Xe52r9"
+"2025-11-29T22:12:38.554Z","anthropic/claude-opus-4.5","{'english_country_name':'New Zealand','local_country_name':'New Zealand'}",0.00188595,"gen-1764454355-3iFjDPlKZ4Gn4Nq0F0BJ"
+"2025-11-29T22:12:38.611Z","anthropic/claude-opus-4.5","{'english_country_name':'Cambodia','local_country_name':'កម្ពុជា'}",0.00200475,"gen-1764454352-vAhAhpFpMx8BJmMSsfcO"
+"2025-11-29T22:12:38.646Z","anthropic/claude-opus-4.5","{'english_country_name':'Panama','local_country_name':'Panamá'}",0.0019008,"gen-1764454355-1qm9IM77wKJgZynVTx5T"
+"2025-11-29T22:12:38.659Z","anthropic/claude-opus-4.5","{'english_country_name':'Malaysia','local_country_name':'Malaysia'}",0.00182655,"gen-1764454354-8djtYpcHRet26J49VG1m"
+"2025-11-29T22:12:38.745Z","anthropic/claude-opus-4.5","{'english_country_name':'Latvia','local_country_name':'Latvija'}",0.001881,"gen-1764454354-ZKjodWAVkRuz2WS3O2XC"
+"2025-11-29T22:12:38.767Z","anthropic/claude-opus-4.5","{'english_country_name':'Ireland','local_country_name':'Éire'}",0.00187605,"gen-1764454353-hNKT8kX9l4PxKxoA0iHy"
+"2025-11-29T22:12:38.831Z","anthropic/claude-opus-4.5","{'english_country_name':'Martinique','local_country_name':'Martinique'}",0.0019404,"gen-1764454354-bXAoQ5CAYJuPDKbxtN1M"
+"2025-11-29T22:12:38.876Z","anthropic/claude-opus-4.5","{'english_country_name':'Réunion','local_country_name':'La Réunion'}",0.00201465,"gen-1764454355-Ar7cIjNYeGfV3cviXvUp"
+"2025-11-29T22:12:38.893Z","anthropic/claude-opus-4.5","{'english_country_name':'Montenegro','local_country_name':'Crna Gora'}",0.0019503,"gen-1764454354-xPMqNesQLE9WZr46oDCo"
+"2025-11-29T22:12:38.925Z","anthropic/claude-opus-4.5","{'english_country_name':'Greece','local_country_name':'Ελλάδα'}",0.00197505,"gen-1764454353-8edsknC0nP4lPc3ZO48x"
+"2025-11-29T22:12:38.983Z","anthropic/claude-opus-4.5","{'english_country_name':'Tanzania, United Republic of','local_country_name':'Tanzania'}",0.0019503,"gen-1764454356-F7OM2E2aSHCqldPyEmSU"
+"2025-11-29T22:12:39.007Z","anthropic/claude-opus-4.5","{'english_country_name':'Iraq','local_country_name':'العراق'}",0.001881,"gen-1764454353-1G3Y1GH0JpNuW41S9F2S"
+"2025-11-29T22:12:39.039Z","anthropic/claude-opus-4.5","{'english_country_name':'Curaçao','local_country_name':'Kòrsou'}",0.0020493,"gen-1764454354-6ASL1Cv5cpShYxZnML5z"
+"2025-11-29T22:12:39.058Z","anthropic/claude-opus-4.5","{'english_country_name':'Comoros','local_country_name':'Komori'}",0.00193545,"gen-1764454352-B7dkMtKcUM9Qk1nHeAZe"
+"2025-11-29T22:12:39.065Z","anthropic/claude-opus-4.5","{'english_country_name':'Luxembourg','local_country_name':'Lëtzebuerg'}",0.00197505,"gen-1764454354-MQDIUUBQkjZrYsjnjeMv"
+"2025-11-29T22:12:39.081Z","anthropic/claude-opus-4.5","{'english_country_name':'Nepal','local_country_name':'नेपाल'}",0.00192555,"gen-1764454354-dcyJYJHj66BALf9X0rH7"
+"2025-11-29T22:12:39.102Z","anthropic/claude-opus-4.5","{'english_country_name':'Mongolia','local_country_name':'Монгол Улс'}",0.00197505,"gen-1764454354-9Uz7nrr9rsOUUDeBwPqw"
+"2025-11-29T22:12:39.123Z","anthropic/claude-opus-4.5","{'english_country_name':'Grenada','local_country_name':'Grenada'}",0.0019404,"gen-1764454353-wBPmGh62RP3SVerYYjMK"
+"2025-11-29T22:12:39.192Z","anthropic/claude-opus-4.5","{'english_country_name':'Lebanon','local_country_name':'لبنان'}",0.0019008,"gen-1764454354-k0dOleBghMOU7D9SIDl7"
+"2025-11-29T22:12:39.239Z","anthropic/claude-opus-4.5","{'english_country_name':'Maldives','local_country_name':'ދިވެހިރާއްޖެ'}",0.00226215,"gen-1764454354-xGlNTFdx0ik0ueWLv7dT"
+"2025-11-29T22:12:39.318Z","anthropic/claude-opus-4.5","{'english_country_name':'Aruba','local_country_name':'Aruba'}",0.0019404,"gen-1764454354-OK7VUj5FGeGGSXrYefdX"
+"2025-11-29T22:12:39.329Z","anthropic/claude-opus-4.5","{'english_country_name':'Pitcairn','local_country_name':'Pitcairn'}",0.0020493,"gen-1764454355-MhYhmOs0o77qOW9g92F6"
+"2025-11-29T22:12:39.354Z","anthropic/claude-opus-4.5","{'english_country_name':'Northern Mariana Islands','local_country_name':'Northern Mariana Islands'}",0.00204435,"gen-1764454355-imdNESBljtNQCYVTvJGP"
+"2025-11-29T22:12:39.420Z","anthropic/claude-opus-4.5","{'english_country_name':'Côte d'Ivoire','local_country_name':'Côte d'Ivoire'}",0.0022077,"gen-1764454354-DXW1GbTkpd9jGPSb5jFj"
+"2025-11-29T22:12:39.438Z","anthropic/claude-opus-4.5","{'english_country_name':'Niger','local_country_name':'Niger'}",0.00182655,"gen-1764454355-GaIsYuDYI7mfy0Uz8KNp"
+"2025-11-29T22:12:39.451Z","anthropic/claude-opus-4.5","{'english_country_name':'Portugal','local_country_name':'Portugal'}",0.00182655,"gen-1764454355-AAou1UxJuLQKZ4w7dAa6"
+"2025-11-29T22:12:39.463Z","anthropic/claude-opus-4.5","{'english_country_name':'Montserrat','local_country_name':'Montserrat'}",0.0019899,"gen-1764454354-6iMyq0Ol6aJyxqdtzqqI"
+"2025-11-29T22:12:39.505Z","anthropic/claude-opus-4.5","{'english_country_name':'Norfolk Island','local_country_name':'Norfolk Island'}",0.00188595,"gen-1764454355-gz486LHtoj9SNcOZP38e"
+"2025-11-29T22:12:39.550Z","anthropic/claude-opus-4.5","{'english_country_name':'Qatar','local_country_name':'قطر'}",0.00187605,"gen-1764454355-ApbUNyQ7Y1MiLr93GzbS"
+"2025-11-29T22:12:39.561Z","anthropic/claude-opus-4.5","{'english_country_name':'Palau','local_country_name':'Belau'}",0.00193545,"gen-1764454355-bf63usvhocYCKdIbFXr5"
+"2025-11-29T22:12:39.567Z","anthropic/claude-opus-4.5","{'english_country_name':'Norway','local_country_name':'Norge'}",0.00182655,"gen-1764454355-WodU3b2saGWofhi437xp"
+"2025-11-29T22:12:39.572Z","anthropic/claude-opus-4.5","{'english_country_name':'Lithuania','local_country_name':'Lietuva'}",0.0019008,"gen-1764454354-2KdmnXb2nueLWOWdGsq5"
+"2025-11-29T22:12:39.576Z","anthropic/claude-opus-4.5","{'english_country_name':'Vanuatu','local_country_name':'Vanuatu'}",0.00199485,"gen-1764454354-tSoEQsbpU9ibnh75UNT3"
+"2025-11-29T22:12:39.594Z","anthropic/claude-opus-4.5","{'english_country_name':'Romania','local_country_name':'România'}",0.00182655,"gen-1764454355-AsLrTAlcuAVyDFH1FfYh"
+"2025-11-29T22:12:39.607Z","anthropic/claude-opus-4.5","{'english_country_name':'Uruguay','local_country_name':'Uruguay'}",0.0018315,"gen-1764454356-NXUg1Ia66xE6VVVgzTb9"
+"2025-11-29T22:12:39.678Z","google/gemini-3-pro-preview","{
+  'english_country_name': 'Argentina',
+  'local_country_name': 'Argentina'
+}",0.00145332,"gen-1764454355-OW8l1ru1CRfUFTY5FOBo"
+"2025-11-29T22:12:39.712Z","anthropic/claude-opus-4.5","{'english_country_name':'Peru','local_country_name':'Perú'}",0.00187605,"gen-1764454355-Vzrwh0TRxIncmnCC1q9M"
+"2025-11-29T22:12:39.743Z","anthropic/claude-opus-4.5","{'english_country_name':'Bonaire, Sint Eustatius and Saba','local_country_name':'Bonaire Sint Eustatius en Saba'}",0.00246015,"gen-1764454354-arZssIiX9u2Y5BON93Pv"
+"2025-11-29T22:12:39.753Z","anthropic/claude-opus-4.5","{'english_country_name':'Puerto Rico','local_country_name':'Puerto Rico'}",0.001881,"gen-1764454355-NfAZS9jhcmYfCIV4k002"
+"2025-11-29T22:12:39.766Z","anthropic/claude-opus-4.5","{'english_country_name':'Poland','local_country_name':'Polska'}",0.0018513,"gen-1764454355-sCF3ADZMRbnpQw2jDpPX"
+"2025-11-29T22:12:39.786Z","anthropic/claude-opus-4.5","{'english_country_name':'Holy See','local_country_name':'Sancta Sedes'}",0.00198,"gen-1764454353-4KtRTj6kjNFEV9LD4ObV"
+"2025-11-29T22:12:39.806Z","google/gemini-3-pro-preview","{
+  'english_country_name': 'Azerbaijan',
+  'local_country_name': 'Azərbaycan'
+}",0.00422136,"gen-1764454354-B3VTEaVITkC8sv4hCMuG"
+"2025-11-29T22:12:39.861Z","anthropic/claude-opus-4.5","{'english_country_name':'Germany','local_country_name':'Deutschland'}",0.00182655,"gen-1764454353-YCpR9IbVRDbX7dIyf51t"
+"2025-11-29T22:12:39.879Z","anthropic/claude-opus-4.5","{'english_country_name':'Wallis and Futuna','local_country_name':'Wallis-et-Futuna'}",0.0022077,"gen-1764454356-JjLnMi4fGnxaBYmdYb5s"
+"2025-11-29T22:12:39.899Z","anthropic/claude-opus-4.5","{'english_country_name':'United States Minor Outlying Islands','local_country_name':'United States Minor Outlying Islands'}",0.00215325,"gen-1764454355-83FvKyQndMWhI1JIoQxY"
+"2025-11-29T22:12:39.963Z","anthropic/claude-opus-4.5","{'english_country_name':'Togo','local_country_name':'Togo'}",0.0019404,"gen-1764454356-nF3RANqDFD8UPz73Sceq"
+"2025-11-29T22:12:39.998Z","anthropic/claude-opus-4.5","{'english_country_name':'Anguilla','local_country_name':'Anguilla'}",0.0019899,"gen-1764454355-a4CbEjLgBUUtSVr3Sa6Y"
+"2025-11-29T22:12:40.010Z","anthropic/claude-opus-4.5","{'english_country_name':'South Africa','local_country_name':'South Africa'}",0.001881,"gen-1764454356-DiCUmbXchPgOvpsd2sNk"
+"2025-11-29T22:12:40.013Z","anthropic/claude-opus-4.5","{'english_country_name':'Saint Vincent and the Grenadines','local_country_name':'Saint Vincent and the Grenadines'}",0.00221265,"gen-1764454355-erxOErnruaR9sKoEXjVT"
+"2025-11-29T22:12:40.016Z","anthropic/claude-opus-4.5","{'english_country_name':'Libya','local_country_name':'ليبيا'}",0.00192555,"gen-1764454354-iO2RWdRtwmz0kDC9x3gU"
+"2025-11-29T22:12:40.024Z","anthropic/claude-opus-4.5","{'english_country_name':'Zimbabwe','local_country_name':'Zimbabwe'}",0.0018315,"gen-1764454356-Id8xH3jalpRw0WalXo7I"
+"2025-11-29T22:12:40.035Z","anthropic/claude-opus-4.5","{'english_country_name':'New Caledonia','local_country_name':'Nouvelle-Calédonie'}",0.00209385,"gen-1764454354-yqWMglGDYFht7W7l3yVf"
+"2025-11-29T22:12:40.041Z","anthropic/claude-opus-4.5","{'english_country_name':'Saudi Arabia','local_country_name':'المملكة العربية السعودية'}",0.00210375,"gen-1764454355-HvjG9voKajYijgYcKHan"
+"2025-11-29T22:12:40.057Z","anthropic/claude-opus-4.5","{'english_country_name':'Saint Martin (French part)','local_country_name':'Saint-Martin'}",0.00202455,"gen-1764454355-JIbAUAXBFNg0jLQbdc2A"
+"2025-11-29T22:12:40.061Z","anthropic/claude-opus-4.5","{'english_country_name':'Svalbard and Jan Mayen','local_country_name':'Svalbard og Jan Mayen'}",0.0022671,"gen-1764454356-CIyIUerQAeAS8cBpXc8S"
+"2025-11-29T22:12:40.062Z","anthropic/claude-opus-4.5","{'english_country_name':'Trinidad and Tobago','local_country_name':'Trinidad and Tobago'}",0.00204435,"gen-1764454356-gQMgUEwPZKCrV4QvpVRs"
+"2025-11-29T22:12:40.076Z","anthropic/claude-opus-4.5","{'english_country_name':'Iran','local_country_name':'ایران'}",0.00189585,"gen-1764454353-eHXGMLTMnM3P1DKDbk10"
+"2025-11-29T22:12:40.082Z","anthropic/claude-opus-4.5","{'english_country_name':'Saint Helena, Ascension and Tristan da Cunha','local_country_name':'Saint Helena, Ascension and Tristan da Cunha'}",0.0025344,"gen-1764454355-SxOZWiTAn6OoPApwaxba"
+"2025-11-29T22:12:40.141Z","anthropic/claude-opus-4.5","{'english_country_name':'Marshall Islands','local_country_name':'Aolepān Aorōkin M̧ajeļ'}",0.00223245,"gen-1764454355-skbEDHIGPTKeHsi5R8rI"
+"2025-11-29T22:12:40.151Z","anthropic/claude-opus-4.5","{'english_country_name':'Western Sahara','local_country_name':'الصحراء الغربية'}",0.00211365,"gen-1764454356-ShdqY7XvqwmVGQa7vXJe"
+"2025-11-29T22:12:40.163Z","anthropic/claude-opus-4.5","{'english_country_name':'Denmark','local_country_name':'Danmark'}",0.00182655,"gen-1764454352-hhnWpnIEotXngysrsiuN"
+"2025-11-29T22:12:40.201Z","google/gemini-3-pro-preview","{
+  'english_country_name': 'Cayman Islands',
+  'local_country_name': 'Cayman Islands'
+}",0.001386,"gen-1764454355-QEiPATe4kDYG5fhvlGBe"
+"2025-11-29T22:12:40.205Z","anthropic/claude-opus-4.5","{'english_country_name':'French Guiana','local_country_name':'Guyane'}",0.00199485,"gen-1764454353-jyrWf7Sz3T7hm3mIpkVc"
+"2025-11-29T22:12:40.210Z","anthropic/claude-opus-4.5","{'english_country_name':'Sweden','local_country_name':'Sverige'}",0.00182655,"gen-1764454356-YzvCm6PNux842AOPcdl0"
+"2025-11-29T22:12:40.220Z","anthropic/claude-opus-4.5","{'english_country_name':'Ethiopia','local_country_name':'ኢትዮጵያ'}",0.0020493,"gen-1764454353-Ub5nucXhPMSRLhaY2Hgs"
+"2025-11-29T22:12:40.264Z","anthropic/claude-opus-4.5","{'english_country_name':'Samoa','local_country_name':'Sāmoa'}",0.00195525,"gen-1764454356-1o7nUnLpxZqLdsDsiDNs"
+"2025-11-29T22:12:40.269Z","anthropic/claude-opus-4.5","{'english_country_name':'United States of America','local_country_name':'United States of America'}",0.0019899,"gen-1764454356-dgULNnKbMhtlHuRpuzFs"
+"2025-11-29T22:12:40.273Z","anthropic/claude-opus-4.5","{'english_country_name':'Israel','local_country_name':'ישראל'}",0.0019008,"gen-1764454353-y4Jbj6vk3ffgqRt5Hser"
+"2025-11-29T22:12:40.321Z","anthropic/claude-opus-4.5","{'english_country_name':'Venezuela','local_country_name':'Venezuela'}",0.00185625,"gen-1764454356-KebiWJ1hkJINgvEUvlnl"
+"2025-11-29T22:12:40.391Z","anthropic/claude-opus-4.5","{'english_country_name':'Palestine, State of','local_country_name':'فلسطين'}",0.00201465,"gen-1764454353-emHH9BSSHveygUlK5HJd"
+"2025-11-29T22:12:40.428Z","anthropic/claude-opus-4.5","{'english_country_name':'Saint Kitts and Nevis','local_country_name':'Saint Kitts and Nevis'}",0.00221265,"gen-1764454355-xzUwwcb1YGCtz5XAduN7"
+"2025-11-29T22:12:40.448Z","anthropic/claude-opus-4.5","{'english_country_name':'French Southern Territories','local_country_name':'Terres australes françaises'}",0.0020394,"gen-1764454353-eipuH0EmjHYPiV5RqMi7"
+"2025-11-29T22:12:40.552Z","anthropic/claude-opus-4.5","{'english_country_name':'Jersey','local_country_name':'Jersey'}",0.00182655,"gen-1764454356-00onnQJBJ7zwe7iGwXXF"
+"2025-11-29T22:12:40.583Z","google/gemini-3-pro-preview","{
+  'english_country_name': 'Chile',
+  'local_country_name': 'Chile'
+}",0.00184536,"gen-1764454356-7bEugMMwUKYKzQJOo6Wb"
+"2025-11-29T22:12:40.597Z","anthropic/claude-opus-4.5","{'english_country_name':'United Arab Emirates','local_country_name':'الإمارات العربية المتحدة'}",0.00218295,"gen-1764454356-0RNL7cWncBz99oEtO3bS"
+"2025-11-29T22:12:40.613Z","google/gemini-3-pro-preview","{
+  'english_country_name': 'Canada',
+  'local_country_name': 'Canada'
+}",0.00208494,"gen-1764454355-tuf3XcZfbT9wErHAyPwi"
+"2025-11-29T22:12:40.621Z","anthropic/claude-opus-4.5","{'english_country_name':'Tonga','local_country_name':'Tonga'}",0.00193545,"gen-1764454356-U8E4nOXLlOIycZS2JsRd"
+"2025-11-29T22:12:40.637Z","anthropic/claude-opus-4.5","{'english_country_name':'Turkmenistan','local_country_name':'Türkmenistan'}",0.00201465,"gen-1764454356-gsBdUFSr9lkn5fLuJmXl"
+"2025-11-29T22:12:40.639Z","anthropic/claude-opus-4.5","{'english_country_name':'Nicaragua','local_country_name':'Nicaragua'}",0.00182655,"gen-1764454355-PsaWNApHdpy218XqZE6G"
+"2025-11-29T22:12:40.707Z","anthropic/claude-opus-4.5","{'english_country_name':'Uganda','local_country_name':'Uganda'}",0.0018315,"gen-1764454356-1ehnhuSlgCqo72RBN91Y"
+"2025-11-29T22:12:40.787Z","anthropic/claude-opus-4.5","{'english_country_name':'Isle of Man','local_country_name':'Isle of Man'}",0.00193545,"gen-1764454356-eF6CYxo1TLpGjtTzHWA5"
+"2025-11-29T22:12:40.788Z","google/gemini-3-pro-preview","{
+  'english_country_name': 'Algeria',
+  'local_country_name': 'الجزائر'
+}",0.00198,"gen-1764454355-YneAY6EX4E8Cn3yKWjye"
+"2025-11-29T22:12:40.798Z","anthropic/claude-opus-4.5","{'english_country_name':'Serbia','local_country_name':'Србија'}",0.00187605,"gen-1764454355-ZVMmiusOcOEDwAEJRRzX"
+"2025-11-29T22:12:40.828Z","anthropic/claude-opus-4.5","{'english_country_name':'Syrian Arab Republic','local_country_name':'سوريا'}",0.0019602,"gen-1764454356-wxsL8uyfkKlfPm6vH5SU"
+"2025-11-29T22:12:40.839Z","anthropic/claude-opus-4.5","{'english_country_name':'Slovakia','local_country_name':'Slovensko'}",0.00187605,"gen-1764454355-h7TxOV1aXILBmYB6Lwj0"
+"2025-11-29T22:12:40.866Z","google/gemini-3-pro-preview","{
+  'english_country_name': 'Bulgaria',
+  'local_country_name': 'България'
+}",0.00442332,"gen-1764454354-y2GnYDPMQmKAMpEEFu37"
+"2025-11-29T22:12:40.944Z","anthropic/claude-opus-4.5","{'english_country_name':'Eswatini','local_country_name':'eSwatini'}",0.0020196,"gen-1764454356-TFLM5GTwhyI8aj9o4usw"
+"2025-11-29T22:12:41.002Z","anthropic/claude-opus-4.5","{'english_country_name':'Sao Tome and Principe','local_country_name':'São Tomé e Príncipe'}",0.00223245,"gen-1764454355-LfdGTaY3basM3btaf1ad"
+"2025-11-29T22:12:41.014Z","anthropic/claude-opus-4.5","{'english_country_name':'Burkina Faso','local_country_name':'Burkina Faso'}",0.0020988,"gen-1764454356-53owAGopR2zyMIFbqChJ"
+"2025-11-29T22:12:41.019Z","anthropic/claude-opus-4.5","{'english_country_name':'Rwanda','local_country_name':'Rwanda'}",0.0018315,"gen-1764454355-KAbU2hs8WOEnxVeY4oXn"
+"2025-11-29T22:12:41.021Z","anthropic/claude-opus-4.5","{'english_country_name':'Turks and Caicos Islands','local_country_name':'Turks and Caicos Islands'}",0.0022077,"gen-1764454356-hARFGG1iTy1EscYD49zQ"
+"2025-11-29T22:12:41.023Z","anthropic/claude-opus-4.5","{'english_country_name':'Suriname','local_country_name':'Suriname'}",0.00193545,"gen-1764454356-qMeiw9UKeYvXALRYX3qe"
+"2025-11-29T22:12:41.050Z","anthropic/claude-opus-4.5","{'english_country_name':'Sierra Leone','local_country_name':'Sierra Leone'}",0.001881,"gen-1764454355-rxXsglYHO1g8GcCraPv2"
+"2025-11-29T22:12:41.063Z","google/gemini-3-pro-preview","{
+  'english_country_name': 'Angola',
+  'local_country_name': 'Angola'
+}",0.00169092,"gen-1764454357-VLYwKAzd7afw3vEQn8Ud"
+"2025-11-29T22:12:41.066Z","anthropic/claude-opus-4.5","{'english_country_name':'Finland','local_country_name':'Suomi'}",0.00187605,"gen-1764454353-K1Z6BM83UH3ww4ytsty7"
+"2025-11-29T22:12:41.075Z","anthropic/claude-opus-4.5","{'english_country_name':'Belize','local_country_name':'Belize'}",0.0019404,"gen-1764454352-ZKPz66HUBg1QRqqwgPRv"
+"2025-11-29T22:12:41.093Z","anthropic/claude-opus-4.5","{'english_country_name':'Tunisia','local_country_name':'تونس'}",0.001881,"gen-1764454356-wVgOfvqsNYvwPprEv5oq"
+"2025-11-29T22:12:41.115Z","anthropic/claude-opus-4.5","{'english_country_name':'Saint Barthélemy','local_country_name':'Saint-Barthélemy'}",0.0020691,"gen-1764454355-qVTwXev4ZuAMSTcvPCBi"
+"2025-11-29T22:12:41.128Z","anthropic/claude-opus-4.5","{'english_country_name':'Seychelles','local_country_name':'Seychelles'}",0.0019899,"gen-1764454355-vsh9o8k04drFlkYooLKW"
+"2025-11-29T22:12:41.129Z","anthropic/claude-opus-4.5","{'english_country_name':'United Kingdom of Great Britain and Northern Ireland','local_country_name':'United Kingdom of Great Britain and Northern Ireland'}",0.0022077,"gen-1764454356-eKiLz7aRUDVAQSi0hItm"
+"2025-11-29T22:12:41.129Z","anthropic/claude-opus-4.5","{'english_country_name':'Paraguay','local_country_name':'Paraguay'}",0.00182655,"gen-1764454355-kV9AydRHHIFD6SQGBiKx"
+"2025-11-29T22:12:41.183Z","google/gemini-3-pro-preview","{
+  'english_country_name': 'Andorra',
+  'local_country_name': 'Andorra'
+}",0.00167112,"gen-1764454355-KQbwuMdkyQVKIXTTAROb"
+"2025-11-29T22:12:41.186Z","google/gemini-3-pro-preview","{
+  'english_country_name': 'Antigua and Barbuda',
+  'local_country_name': 'Antigua and Barbuda'
+}",0.00166518,"gen-1764454356-L7shex91nA9wuy5BZogW"
+"2025-11-29T22:12:41.187Z","anthropic/claude-opus-4.5","{'english_country_name':'Egypt','local_country_name':'مصر'}",0.00187605,"gen-1764454356-ItgcIQgt6CBFWZfjvV0m"
+"2025-11-29T22:12:41.189Z","google/gemini-3-pro-preview","{
+  'english_country_name': 'Ecuador',
+  'local_country_name': 'Ecuador'
+}",0.00423324,"gen-1764454355-r1B4g21QS0bX0ic0CMiW"
+"2025-11-29T22:12:41.203Z","anthropic/claude-opus-4.5","{'english_country_name':'Tajikistan','local_country_name':'Тоҷикистон'}",0.0020889,"gen-1764454356-lbcOE7DJDxDL4zX5c5Jc"
+"2025-11-29T22:12:41.222Z","anthropic/claude-opus-4.5","{'english_country_name':'Guam','local_country_name':'Guåhan'}",0.00196515,"gen-1764454353-swAmI9DchILyowOo6nZV"
+"2025-11-29T22:12:41.254Z","anthropic/claude-opus-4.5","{'english_country_name':'Korea, Democratic People's Republic of','local_country_name':'조선민주주의인민공화국'}",0.0022572,"gen-1764454354-ISNDJUWGi2cekG5KGieT"
+"2025-11-29T22:12:41.257Z","google/gemini-3-pro-preview","{
+  'english_country_name': 'Cyprus',
+  'local_country_name': 'Κύπρος'
+}",0.002277,"gen-1764454356-OLzJvDslNWNREapScr8Z"
+"2025-11-29T22:12:41.276Z","anthropic/claude-opus-4.5","{'english_country_name':'Singapore','local_country_name':'新加坡'}",0.0019008,"gen-1764454355-dY7f9QtRVCcKNpNlg5oC"
+"2025-11-29T22:12:41.305Z","anthropic/claude-opus-4.5","{'english_country_name':'Sudan','local_country_name':'السودان'}",0.00187605,"gen-1764454356-3T1pNZfYXauAYyAFUIPZ"
+"2025-11-29T22:12:41.306Z","anthropic/claude-opus-4.5","{'english_country_name':'Ukraine','local_country_name':'Україна'}",0.00187605,"gen-1764454356-mRrQh2XumLU2tJ4vNY21"
+"2025-11-29T22:12:41.310Z","anthropic/claude-opus-4.5","{'english_country_name':'Zambia','local_country_name':'Zambia'}",0.00193545,"gen-1764454356-O1zlK60sdFeMUpiaJnkm"
+"2025-11-29T22:12:41.327Z","google/gemini-3-pro-preview","{
+  'english_country_name': 'Bangladesh',
+  'local_country_name': 'বাংলাদেশ'
+}",0.00237006,"gen-1764454355-cxMPDBZfX483RX4Vt5M4"
+"2025-11-29T22:12:41.334Z","anthropic/claude-opus-4.5","{'english_country_name':'Malawi','local_country_name':'Malaŵi'}",0.00201465,"gen-1764454354-eS5cF5qDceoVfxCOsoWf"
+"2025-11-29T22:12:41.339Z","anthropic/claude-opus-4.5","{'english_country_name':'Mexico','local_country_name':'México'}",0.00182655,"gen-1764454354-kQpPFQiKp3v2Y019qzTx"
+"2025-11-29T22:12:41.365Z","google/gemini-3-pro-preview","{
+  'english_country_name': 'Faroe Islands',
+  'local_country_name': 'Føroyar'
+}",0.00164934,"gen-1764454356-hOvvzn19jjLTkVboO6ye"
+"2025-11-29T22:12:41.380Z","google/gemini-3-pro-preview","{
+  'english_country_name': 'French Polynesia',
+  'local_country_name': 'Polynésie française'
+}",0.0025839,"gen-1764454356-Rpj9ham37njT9GwcMtde"
+"2025-11-29T22:12:41.384Z","anthropic/claude-opus-4.5","{'english_country_name':'North Macedonia','local_country_name':'Северна Македонија'}",0.00198,"gen-1764454356-41Zj9RB4FXnr6vpmTVzA"
+"2025-11-29T22:12:41.397Z","anthropic/claude-opus-4.5","{'english_country_name':'Spain','local_country_name':'España'}",0.00182655,"gen-1764454356-vL32U5Und4Hxe7vr0PK3"
+"2025-11-29T22:12:41.434Z","anthropic/claude-opus-4.5","{'english_country_name':'Guyana','local_country_name':'Guyana'}",0.0019404,"gen-1764454353-VYzBHbk0KiG96mPE3t7Y"
+"2025-11-29T22:12:41.446Z","anthropic/claude-opus-4.5","{'english_country_name':'Virgin Islands (U.S.)','local_country_name':'Virgin Islands'}",0.0020295,"gen-1764454356-hAiAzoeCVgfvOgl5BO8Q"
+"2025-11-29T22:12:41.470Z","anthropic/claude-opus-4.5","{'english_country_name':'Turkey','local_country_name':'Türkiye'}",0.00191565,"gen-1764454356-f2h0Bvdo5rWPuZZF54Tq"
+"2025-11-29T22:12:41.503Z","anthropic/claude-opus-4.5","{'english_country_name':'Namibia','local_country_name':'Namibia'}",0.00193545,"gen-1764454354-4Ebe3fbmRUoHJ7dIKre3"
+"2025-11-29T22:12:41.547Z","google/gemini-3-pro-preview","{
+  'english_country_name': 'Ghana',
+  'local_country_name': 'Ghana'
+}",0.00200178,"gen-1764454356-QM5XVZvXVOwJv278ivWq"
+"2025-11-29T22:12:41.563Z","google/gemini-3-pro-preview","{
+  'english_country_name': 'Afghanistan',
+  'local_country_name': 'افغانستان'
+}",0.00239382,"gen-1764454355-C2nhYxEw152FLWEiLtGk"
+"2025-11-29T22:12:41.590Z","google/gemini-3-pro-preview","{
+  'english_country_name': 'Belgium',
+  'local_country_name': 'België'
+}",0.00266706,"gen-1764454355-xd3l0fHyrfReni08GXkX"
+"2025-11-29T22:12:41.622Z","anthropic/claude-opus-4.5","{'english_country_name':'Senegal','local_country_name':'Sénégal'}",0.0019899,"gen-1764454355-gt50PFXT6P0QZbXenO8o"
+"2025-11-29T22:12:41.633Z","anthropic/claude-opus-4.5","{'english_country_name':'Saint Lucia','local_country_name':'Saint Lucia'}",0.0019404,"gen-1764454355-eAtRwhGgXDsH7vdWIaof"
+"2025-11-29T22:12:41.656Z","anthropic/claude-opus-4.5","{'english_country_name':'Federated States of Micronesia','local_country_name':'Federated States of Micronesia'}",0.0022671,"gen-1764454355-gXcxY9645WDm4QJ5nOLt"
+"2025-11-29T22:12:41.658Z","anthropic/claude-opus-4.5","{'english_country_name':'South Sudan','local_country_name':'South Sudan'}",0.001881,"gen-1764454356-NhZHvDwJh65itV5VnPlk"
+"2025-11-29T22:12:41.677Z","anthropic/claude-opus-4.5","{'english_country_name':'Saint Pierre and Miquelon','local_country_name':'Saint-Pierre-et-Miquelon'}",0.0022275,"gen-1764454355-woozMf20R3JKPSRfGhmW"
+"2025-11-29T22:12:41.680Z","anthropic/claude-opus-4.5","{'english_country_name':'Timor-Leste','local_country_name':'Timor-Leste'}",0.0021582,"gen-1764454355-N2nEUjkflqHPGoPhJw1B"
+"2025-11-29T22:12:41.736Z","google/gemini-3-pro-preview","{
+  'english_country_name': 'Guatemala',
+  'local_country_name': 'Guatemala'
+}",0.00141768,"gen-1764454358-35p9tNUWorZFLuBYrWTY"
+"2025-11-29T22:12:41.742Z","anthropic/claude-opus-4.5","{'english_country_name':'Tokelau','local_country_name':'Tokelau'}",0.0019899,"gen-1764454356-4q3QQ0ANhR5RWnERaHnM"
+"2025-11-29T22:12:41.789Z","google/gemini-3-pro-preview","{
+  'english_country_name': 'Bosnia and Herzegovina',
+  'local_country_name': 'Bosna i Hercegovina'
+}",0.00320562,"gen-1764454355-2Uh6czP23vxLIUT0u2Xx"
+"2025-11-29T22:12:41.791Z","anthropic/claude-opus-4.5","{'english_country_name':'Georgia','local_country_name':'საქართველო'}",0.00192555,"gen-1764454353-9PojC4lcE6TUHxaKpFE9"
+"2025-11-29T22:12:41.796Z","google/gemini-3-pro-preview","{
+  'english_country_name': 'Bouvet Island',
+  'local_country_name': 'Bouvetøya'
+}",0.00161172,"gen-1764454356-FhW2K6KTreDDtXsKeSZo"
+"2025-11-29T22:12:41.829Z","anthropic/claude-opus-4.5","{'english_country_name':'Yemen','local_country_name':'اليمن'}",0.0019008,"gen-1764454356-gvyWi8s2qvNRn2zZJamv"
+"2025-11-29T22:12:41.900Z","anthropic/claude-opus-4.5","{'english_country_name':'Niue','local_country_name':'Niuē'}",0.0019602,"gen-1764454355-ITVLooFYSbpO2pllCttZ"
+"2025-11-29T22:12:41.993Z","anthropic/claude-opus-4.5","{'english_country_name':'Pakistan','local_country_name':'پاکستان'}",0.00192555,"gen-1764454355-W0sxUBYEKvod40Ix5CgK"
+"2025-11-29T22:12:42.018Z","anthropic/claude-opus-4.5","{'english_country_name':'Guernsey','local_country_name':'Guernsey'}",0.00199485,"gen-1764454356-RZsICqxP6Txnv5NbtCMF"
+"2025-11-29T22:12:42.025Z","google/gemini-3-pro-preview","{
+  'english_country_name': 'Australia',
+  'local_country_name': 'Australia'
+}",0.0038412,"gen-1764454355-QuGCls5lpVWU3PLe5sqS"
+"2025-11-29T22:12:42.082Z","anthropic/claude-opus-4.5","{'english_country_name':'Vietnam','local_country_name':'Việt Nam'}",0.0019206,"gen-1764454356-H5rBLU3ofhTfgusZaQv2"
+"2025-11-29T22:12:42.095Z","anthropic/claude-opus-4.5","{'english_country_name':'Honduras','local_country_name':'Honduras'}",0.0018315,"gen-1764454353-Tg5u43uRJBAQnJsxpPrz"
+"2025-11-29T22:12:42.108Z","anthropic/claude-opus-4.5","{'english_country_name':'Equatorial Guinea','local_country_name':'Guinea Ecuatorial'}",0.00199485,"gen-1764454353-3bcsJGCH6dnMEPm2xJYh"
+"2025-11-29T22:12:42.135Z","google/gemini-3-pro-preview","{
+  'english_country_name': 'Cuba',
+  'local_country_name': 'Cuba'
+}",0.00172656,"gen-1764454357-ui4vkLjBnUvSDCn9wCtR"
+"2025-11-29T22:12:42.174Z","google/gemini-3-pro-preview","{
+  'english_country_name': 'Croatia',
+  'local_country_name': 'Hrvatska'
+}",0.00375804,"gen-1764454356-mrBT71sfbLckCbUexTYt"
+"2025-11-29T22:12:42.193Z","google/gemini-3-pro-preview","{
+'english_country_name': 'Bahrain',
+'local_country_name': 'البحرين'
+}",0.00277596,"gen-1764454357-W1FLWvU76OiZXTQhHvJJ"
+"2025-11-29T22:12:42.264Z","google/gemini-3-pro-preview","{
+  'english_country_name': 'Malta',
+  'local_country_name': 'Malta'
+}",0.00212256,"gen-1764454357-T3tM5zO8pHm5lPx8OcJ9"
+"2025-11-29T22:12:42.270Z","anthropic/claude-opus-4.5","{'english_country_name':'Liechtenstein','local_country_name':'Liechtenstein'}",0.0019899,"gen-1764454354-80uoQhY5OLOW8VR5OJXp"
+"2025-11-29T22:12:42.300Z","google/gemini-3-pro-preview","{
+  'english_country_name': 'Albania',
+  'local_country_name': 'Shqipëria'
+}",0.00365508,"gen-1764454356-Ec8Ho2KjzMTkQFvoIqSY"
+"2025-11-29T22:12:42.350Z","anthropic/claude-opus-4.5","{'english_country_name':'Gambia','local_country_name':'Gambia'}",0.0019404,"gen-1764454353-wyJREOONCM4l3Q3AB1Da"
+"2025-11-29T22:12:42.394Z","google/gemini-3-pro-preview","{
+  'english_country_name': 'Kyrgyzstan',
+  'local_country_name': 'Кыргызстан'
+}",0.00336006,"gen-1764454356-aBrBrS3ivn81G5BmWVqM"
+"2025-11-29T22:12:42.402Z","google/gemini-3-pro-preview","{
+  'english_country_name': 'Dominican Republic',
+  'local_country_name': 'República Dominicana'
+}",0.00269478,"gen-1764454356-9aSkKrmqDtTwxXmDQ24R"
+"2025-11-29T22:12:42.406Z","google/gemini-3-pro-preview","{
+  'english_country_name': 'Greenland',
+  'local_country_name': 'Kalaallit Nunaat'
+}",0.00234828,"gen-1764454357-ehTh9a7zqp2SnXcTFoUm"
+"2025-11-29T22:12:42.415Z","google/gemini-3-pro-preview","{
+  'english_country_name': 'El Salvador',
+  'local_country_name': 'El Salvador'
+}",0.00188298,"gen-1764454357-mphf1wwjFte69mmN39cx"
+"2025-11-29T22:12:42.444Z","anthropic/claude-opus-4.5","{'english_country_name':'Philippines','local_country_name':'Pilipinas'}",0.0019008,"gen-1764454355-ZioCpfg14xYGAd4MWwQD"
+"2025-11-29T22:12:42.500Z","anthropic/claude-opus-4.5","{'english_country_name':'Taiwan, Province of China','local_country_name':'臺灣'}",0.0020196,"gen-1764454352-hHKQUgh3NRoH8ZPxBFWc"
+"2025-11-29T22:12:42.570Z","google/gemini-3-pro-preview","{
+  'english_country_name': 'Sri Lanka',
+  'local_country_name': 'ශ්‍රී ලංකා'
+}",0.00314622,"gen-1764454356-YqIndIP8r57eFOpMMdwQ"
+"2025-11-29T22:12:42.577Z","google/gemini-3-pro-preview","{
+  'english_country_name': 'Armenia',
+  'local_country_name': 'Հայաստան'
+}",0.00164736,"gen-1764454357-38Yy4RAiShanSGYvEZdV"
+"2025-11-29T22:12:42.639Z","google/gemini-3-pro-preview","{
+  'english_country_name': 'Czechia',
+  'local_country_name': 'Česko'
+}",0.0037026,"gen-1764454356-06moQZH3kR9iMICo0Njh"
+"2025-11-29T22:12:42.643Z","anthropic/claude-opus-4.5","{'english_country_name':'Haiti','local_country_name':'Ayiti'}",0.001881,"gen-1764454353-54apbOxreLkTRLDsOxkJ"
+"2025-11-29T22:12:42.650Z","google/gemini-3-pro-preview","{
+  'english_country_name': 'Botswana',
+  'local_country_name': 'Botswana'
+}",0.00211068,"gen-1764454357-fB8Mwumnu7gU0eXPnZyF"
+"2025-11-29T22:12:42.781Z","anthropic/claude-opus-4.5","{'english_country_name':'Japan','local_country_name':'日本'}",0.0018513,"gen-1764454354-UP8ZKcZ5ihyhXGVGsgTM"
+"2025-11-29T22:12:42.903Z","anthropic/claude-opus-4.5","{'english_country_name':'Monaco','local_country_name':'Monaco'}",0.00182655,"gen-1764454354-fAiUIbQt98qFcJKgKHh7"
+"2025-11-29T22:12:42.908Z","anthropic/claude-opus-4.5","{'english_country_name':'Lao People's Democratic Republic','local_country_name':'ສາທາລະນະລັດ ປະຊາທິປະໄຕ ປະຊາຊົນລາວ'}",0.0030195,"gen-1764454354-zFNdfFg8BomgM0mgu0o0"
+"2025-11-29T22:12:42.916Z","openai/gpt-5.1","{'english_country_name':'Chile','local_country_name':'Chile'}",0.00060885,"gen-1764454360-35WPBuUYNXWlqqoK6h1U"
+"2025-11-29T22:12:42.918Z","google/gemini-3-pro-preview","{
+  'english_country_name': 'Barbados',
+  'local_country_name': 'Barbados'
+}",0.00475596,"gen-1764454356-UW886NS6LoTUcBHOb2xV"
+"2025-11-29T22:12:42.919Z","anthropic/claude-opus-4.5","{'english_country_name':'Iceland','local_country_name':'Ísland'}",0.0019008,"gen-1764454353-eJP6QvZ9eQpRqfkluPG9"
+"2025-11-29T22:12:42.939Z","anthropic/claude-opus-4.5","{'english_country_name':'Christmas Island','local_country_name':'Christmas Island'}",0.001881,"gen-1764454352-QrJCq6sVrU2eTPgTFMbl"
+"2025-11-29T22:12:42.941Z","google/gemini-3-pro-preview","{
+  'english_country_name': 'Kuwait',
+  'local_country_name': 'الكويت'
+}",0.00135036,"gen-1764454358-tEdeGpSgGbi9lNv747gU"
+"2025-11-29T22:12:42.943Z","google/gemini-3-pro-preview","{
+  'english_country_name': 'Gabon',
+  'local_country_name': 'Gabon'
+}",0.00301158,"gen-1764454357-O4jMrURjt02yra62ceI2"
+"2025-11-29T22:12:42.944Z","google/gemini-3-pro-preview","{
+  'english_country_name': 'Italy',
+  'local_country_name': 'Italia'
+}",0.00275022,"gen-1764454357-TC3ZAjggUrlDR2MF6Pvu"
+"2025-11-29T22:12:42.982Z","anthropic/claude-opus-4.5","{'english_country_name':'Uzbekistan','local_country_name':'Oʻzbekiston'}",0.00203445,"gen-1764454356-ZHXkH731f7skCstXfDfz"
+"2025-11-29T22:12:42.986Z","google/gemini-3-pro-preview","{
+  'english_country_name': 'Malaysia',
+  'local_country_name': 'Malaysia'
+}",0.0012771,"gen-1764454358-N6Dqf1L4dblXkA8l8U1z"
+"2025-11-29T22:12:42.989Z","google/gemini-3-pro-preview","{
+  'english_country_name': 'Latvia',
+  'local_country_name': 'Latvija'
+}",0.00165528,"gen-1764454358-YCx7a7QFPy5MJ3TxQFhi"
+"2025-11-29T22:12:43.001Z","google/gemini-3-pro-preview","{
+  'english_country_name': 'Korea, Republic of',
+  'local_country_name': '대한민국'
+}",0.00181566,"gen-1764454358-mFslmXGjhVOclM63zO5E"
+"2025-11-29T22:12:43.003Z","google/gemini-3-pro-preview","{
+  'english_country_name': 'British Indian Ocean Territory',
+  'local_country_name': 'British Indian Ocean Territory'
+}",0.00420354,"gen-1764454356-8LtskobBaGOLKc00Q6r5"
+"2025-11-29T22:12:43.004Z","google/gemini-3-pro-preview","{
+  'english_country_name': 'British Virgin Islands',
+  'local_country_name': 'British Virgin Islands'
+}",0.00414612,"gen-1764454356-ZSQyBd6LFx5EE9TfA6k8"
+"2025-11-29T22:12:43.024Z","anthropic/claude-opus-4.5","{'english_country_name':'Netherlands','local_country_name':'Nederland'}",0.00182655,"gen-1764454354-5GuNrxXxKNN33zdgSKzH"
+"2025-11-29T22:12:43.033Z","anthropic/claude-opus-4.5","{'english_country_name':'Thailand','local_country_name':'ประเทศไทย'}",0.0019998,"gen-1764454356-O6DquRBfinZuJugowKmY"
+"2025-11-29T22:12:43.040Z","anthropic/claude-opus-4.5","{'english_country_name':'Madagascar','local_country_name':'Madagasikara'}",0.00192555,"gen-1764454354-rC9zI38CARuLSHB1mxfN"
+"2025-11-29T22:12:43.073Z","anthropic/claude-opus-4.5","{'english_country_name':'Moldova, Republic of','local_country_name':'Moldova'}",0.00191565,"gen-1764454354-sNrMMSfNwO2U7g8BAnSG"
+"2025-11-29T22:12:43.118Z","google/gemini-3-pro-preview","{
+  'english_country_name': 'Panama',
+  'local_country_name': 'Panamá'
+}",0.00130284,"gen-1764454358-yKzl4iMeuCvdRD3szp7o"
+"2025-11-29T22:12:43.121Z","google/gemini-3-pro-preview","{
+  'english_country_name': 'Benin',
+  'local_country_name': 'Bénin'
+}",0.00270468,"gen-1764454357-0ZOxnaXtAKKBAo2JZZqG"
+"2025-11-29T22:12:43.146Z","google/gemini-3-pro-preview","{
+  'english_country_name': 'Liberia',
+  'local_country_name': 'Liberia'
+}",0.00272646,"gen-1764454357-a1O3AS5PYq71wyrKFMmb"
+"2025-11-29T22:12:43.173Z","anthropic/claude-opus-4.5","{'english_country_name':'Tuvalu','local_country_name':'Tuvalu'}",0.0019899,"gen-1764454356-SEY3JdDLCSN0fbsAbvxW"
+"2025-11-29T22:12:43.197Z","google/gemini-3-pro-preview","{
+  'english_country_name': 'Austria',
+  'local_country_name': 'Österreich'
+}",0.0036531,"gen-1764454357-xTAhPUnxQ7DfWoP6lLoX"
+"2025-11-29T22:12:43.210Z","google/gemini-3-pro-preview","{
+  'english_country_name': 'Indonesia',
+  'local_country_name': 'Indonesia'
+}",0.00417384,"gen-1764454357-2eE3T6aw2maCJ61dOCdU"
+"2025-11-29T22:12:43.217Z","google/gemini-3-pro-preview","{
+  'english_country_name': 'Martinique',
+  'local_country_name': 'Martinique'
+}",0.00244134,"gen-1764454358-Pudkp5V9yVM6dbc0ltaP"
+"2025-11-29T22:12:43.254Z","google/gemini-3-pro-preview","{
+  'english_country_name': 'Antarctica',
+  'local_country_name': 'Antarctica'
+}",0.00336996,"gen-1764454356-XHHriSNd3y1AYnKzwN97"
+"2025-11-29T22:12:43.259Z","anthropic/claude-opus-4.5","{'english_country_name':'South Georgia and the South Sandwich Islands','local_country_name':'South Georgia and the South Sandwich Islands'}",0.0022077,"gen-1764454353-xhJ6yuXq67a6yictgeto"
+"2025-11-29T22:12:43.282Z","anthropic/claude-opus-4.5","{'english_country_name':'Mali','local_country_name':'Mali'}",0.00182655,"gen-1764454354-6cKUDBlHhtCqQZmDi08s"
+"2025-11-29T22:12:43.303Z","google/gemini-3-pro-preview","{
+  'english_country_name': 'Brazil',
+  'local_country_name': 'Brasil'
+}",0.0043659,"gen-1764454357-FeG81LHBkN5DJlULqvJ8"
+"2025-11-29T22:12:43.316Z","anthropic/claude-opus-4.5","{'english_country_name':'Mauritius','local_country_name':'Mauritius'}",0.00193545,"gen-1764454354-UoCwHvf9wLrqixXQCzEh"
+"2025-11-29T22:12:43.325Z","google/gemini-3-pro-preview","{
+  'english_country_name': 'Bermuda',
+  'local_country_name': 'Bermuda'
+}",0.0045837,"gen-1764454356-84y9fWAwelKHlayjcBs7"
+"2025-11-29T22:12:43.329Z","anthropic/claude-opus-4.5","{'english_country_name':'American Samoa','local_country_name':'Amerika Sāmoa'}",0.0020097,"gen-1764454351-GX4UHEFDbkfBrV50th29"
+"2025-11-29T22:12:43.355Z","google/gemini-3-pro-preview","{
+  'english_country_name': 'Eritrea',
+  'local_country_name': 'ኤርትራ'
+}",0.00278982,"gen-1764454357-lMLZJAwNuiHwTLCuEI8X"
+"2025-11-29T22:12:43.377Z","openai/gpt-5.1","{'english_country_name':'Azerbaijan','local_country_name':'Azərbaycan'}",0.0007808625,"gen-1764454359-w9xrtvZd0ODGDgG2s63f"
+"2025-11-29T22:12:43.441Z","anthropic/claude-opus-4.5","{'english_country_name':'Mozambique','local_country_name':'Moçambique'}",0.0019899,"gen-1764454354-SxQzcNxo12lWqKSryJGv"
+"2025-11-29T22:12:43.487Z","google/gemini-3-pro-preview","{
+  'english_country_name': 'France',
+  'local_country_name': 'France'
+}",0.00468468,"gen-1764454356-xZOiXzQ6SjsfnTfeiWqT"
+"2025-11-29T22:12:43.495Z","google/gemini-3-pro-preview","{
+  'english_country_name': 'Guinea',
+  'local_country_name': 'Guinée'
+}",0.00374616,"gen-1764454357-d5wgJcB4a3pgJfapFmT3"
+"2025-11-29T22:12:43.499Z","anthropic/claude-opus-4.5","{'english_country_name':'Russian Federation','local_country_name':'Россия'}",0.00190575,"gen-1764454355-l7JataAhq6jpsdcaVn4P"
+"2025-11-29T22:12:43.505Z","google/gemini-3-pro-preview","{
+  'english_country_name': 'Macao',
+  'local_country_name': '澳門'
+}",0.0032274,"gen-1764454357-xXNyLFuaBTA1heVuxU7x"
+"2025-11-29T22:12:43.520Z","anthropic/claude-opus-4.5","{'english_country_name':'Guinea-Bissau','local_country_name':'Guiné-Bissau'}",0.0020988,"gen-1764454355-dsd9Jp53Re2XKefhtbI0"
+"2025-11-29T22:12:43.532Z","openai/gpt-5.1","{'english_country_name':'Bangladesh','local_country_name':'বাংলাদেশ'}",0.0006397875,"gen-1764454361-nKBjzqrAtpLcHCim1R8G"
+"2025-11-29T22:12:43.581Z","google/gemini-3-pro-preview","{
+  'english_country_name': 'India',
+  'local_country_name': 'भारत'
+}",0.00552816,"gen-1764454357-Cuki722Ts7ZGMDoGnsNT"
+"2025-11-29T22:12:43.604Z","anthropic/claude-opus-4.5","{'english_country_name':'Somalia','local_country_name':'Soomaaliya'}",0.00192555,"gen-1764454356-ZRHFXjhaXXoz2kqMjGKP"
+"2025-11-29T22:12:43.619Z","google/gemini-3-pro-preview","{
+  'english_country_name': 'Romania',
+  'local_country_name': 'România'
+}",0.00135828,"gen-1764454359-v5fCprfWQmp6dV6EVSrS"
+"2025-11-29T22:12:43.621Z","google/gemini-3-pro-preview","{
+  'english_country_name': 'Burundi',
+  'local_country_name': 'Uburundi'
+}",0.0032868,"gen-1764454357-cKala08hcRO6yJX4h8ba"
+"2025-11-29T22:12:43.655Z","google/gemini-3-pro-preview","{
+  'english_country_name': 'Montserrat',
+  'local_country_name': 'Montserrat'
+}",0.00138204,"gen-1764454359-9bWPgNfhzbjU6fGUwL5R"
+"2025-11-29T22:12:43.673Z","google/gemini-3-pro-preview","{
+  'english_country_name': 'Bhutan',
+  'local_country_name': 'འབྲུག་ཡུལ་'
+}",0.00457974,"gen-1764454357-6zFMumpDd0bIbO549Hgi"
+"2025-11-29T22:12:43.707Z","anthropic/claude-opus-4.5","{'english_country_name':'Nigeria','local_country_name':'Nigeria'}",0.00182655,"gen-1764454355-pe5mNnowBP6WQsWFeOcW"
+"2025-11-29T22:12:43.797Z","google/gemini-3-pro-preview","{
+  'english_country_name': 'Uruguay',
+  'local_country_name': 'Uruguay'
+}",0.00144144,"gen-1764454359-54PZQPPl0ZjfUkDagCdB"
+"2025-11-29T22:12:43.801Z","google/gemini-3-pro-preview","{
+  'english_country_name': 'China',
+  'local_country_name': '中国'
+}",0.00498366,"gen-1764454356-q0aqZGoW765i5hjL1PfF"
+"2025-11-29T22:12:43.834Z","google/gemini-3-pro-preview","{
+  'english_country_name': 'Estonia',
+  'local_country_name': 'Eesti'
+}",0.00216018,"gen-1764454358-EW91S0fBVCppZq20drLM"
+"2025-11-29T22:12:43.874Z","anthropic/claude-opus-4.5","{'english_country_name':'Switzerland','local_country_name':'Schweiz'}",0.00187605,"gen-1764454356-Oz76dj7dSw5ERChUfWXU"
+"2025-11-29T22:12:43.877Z","google/gemini-3-pro-preview","{
+  'english_country_name': 'Saint Vincent and the Grenadines',
+  'local_country_name': 'Saint Vincent and the Grenadines'
+}",0.00251064,"gen-1764454360-GaC8XOoiYBnOOT9slMF9"
+"2025-11-29T22:12:43.900Z","google/gemini-3-pro-preview","{
+  'english_country_name': 'Kenya',
+  'local_country_name': 'Kenya'
+}",0.00429264,"gen-1764454358-BW4kvb4aSH1rw0dP61NE"
+"2025-11-29T22:12:43.905Z","google/gemini-3-pro-preview","{
+  'english_country_name': 'Oman',
+  'local_country_name': 'عُمان'
+}",0.0026334,"gen-1764454358-7h2Ueu9eGrT8GNW3ED1U"
+"2025-11-29T22:12:43.923Z","anthropic/claude-opus-4.5","{'english_country_name':'Papua New Guinea','local_country_name':'Papua New Guinea'}",0.00193545,"gen-1764454355-lOrJnqwh9zhq15DSJZwo"
+"2025-11-29T22:12:43.927Z","anthropic/claude-opus-4.5","{'english_country_name':'Slovenia','local_country_name':'Slovenija'}",0.00187605,"gen-1764454355-PZinuvlrEPCmemxZQ4hV"
+"2025-11-29T22:12:43.934Z","google/gemini-3-pro-preview","{
+  'english_country_name': 'Colombia',
+  'local_country_name': 'Colombia'
+}",0.0043659,"gen-1764454357-x4P6SrRXgAl0U0kQ4Wz4"
+"2025-11-29T22:12:43.957Z","google/gemini-3-pro-preview","{
+  'english_country_name': 'Hungary',
+  'local_country_name': 'Magyarország'
+}",0.0036531,"gen-1764454357-RmWVLu0xyA22xcS5cl2f"
+"2025-11-29T22:12:43.959Z","google/gemini-3-pro-preview","{
+  'english_country_name': 'Cameroon',
+  'local_country_name': 'Cameroun'
+}",0.00275418,"gen-1764454357-6rmOoiAF8ElsojTM8lrA"
+"2025-11-29T22:12:44.009Z","google/gemini-3-pro-preview","{
+  'english_country_name': 'Jordan',
+  'local_country_name': 'الأردن'
+}",0.00476982,"gen-1764454356-s98CfXL3R5bMl2m3nGpL"
+"2025-11-29T22:12:44.012Z","google/gemini-3-pro-preview","{
+  'english_country_name': 'Nauru',
+  'local_country_name': 'Naoero'
+}",0.00246708,"gen-1764454358-nub95Uffhasq8NnX12SZ"
+"2025-11-29T22:12:44.152Z","google/gemini-3-pro-preview","{
+  'english_country_name': 'Comoros',
+  'local_country_name': 'Komori'
+}",0.00248886,"gen-1764454359-QXMHg06XsmX4r2WZqCmg"
+"2025-11-29T22:12:44.203Z","google/gemini-3-pro-preview","{
+  'english_country_name': 'Congo, Democratic Republic of the',
+  'local_country_name': 'République démocratique du Congo'
+}",0.00450846,"gen-1764454357-Zykl5RyZf8UknWRywKfI"
+"2025-11-29T22:12:44.233Z","google/gemini-3-pro-preview","{
+  'english_country_name': 'Lebanon',
+  'local_country_name': 'لبنان'
+}",0.0021186,"gen-1764454359-sLWTnwyeixg93w39BI3e"
+"2025-11-29T22:12:44.243Z","google/gemini-3-pro-preview","{
+  'english_country_name': 'Hong Kong',
+  'local_country_name': '香港'
+}",0.0028116,"gen-1764454358-pTinVMYNIEl50rwPMK6L"
+"2025-11-29T22:12:44.282Z","anthropic/claude-opus-4.5","{'english_country_name':'Lesotho','local_country_name':'Lesotho'}",0.0019899,"gen-1764454354-DlWSV9Ihetu3gvwrogrZ"
+"2025-11-29T22:12:44.356Z","openai/gpt-5.1","{'english_country_name':'Argentina','local_country_name':'Argentina'}",0.00064845,"gen-1764454359-RR8IzbgdhxInoRqupXSs"
+"2025-11-29T22:12:44.447Z","google/gemini-3-pro-preview","{
+  'english_country_name': 'Libya',
+  'local_country_name': 'ليبيا'
+}",0.00198792,"gen-1764454360-s5X2ZczDjkY0PBDZEiaw"
+"2025-11-29T22:12:44.472Z","google/gemini-3-pro-preview","{
+  'english_country_name': 'Kiribati',
+  'local_country_name': 'Kiribati'
+}",0.00471042,"gen-1764454357-kg8AZbMrIxHAz6v2WrUi"
+"2025-11-29T22:12:44.495Z","google/gemini-3-pro-preview","{
+  'english_country_name': 'Iraq',
+  'local_country_name': 'العراق'
+}",0.00276408,"gen-1764454359-uJqKT57hXCg7aOJA74TC"
+"2025-11-29T22:12:44.520Z","openai/gpt-5.1","{'english_country_name':'Algeria','local_country_name':'الجزائر'}",0.000829125,"gen-1764454360-RBt3oxV8MWopGjNMEXuy"
+"2025-11-29T22:12:44.538Z","google/gemini-3-pro-preview","{
+  'english_country_name': 'Costa Rica',
+  'local_country_name': 'Costa Rica'
+}",0.0038808,"gen-1764454358-F4tCM3SiuPL85kehxfmC"
+"2025-11-29T22:12:44.550Z","anthropic/claude-opus-4.5","{'english_country_name':'Mauritania','local_country_name':'موريتانيا'}",0.0020097,"gen-1764454354-4w4Dm9BsfOJRO8mEh8Eb"
+"2025-11-29T22:12:44.552Z","openai/gpt-5.1","{'english_country_name':'Cayman Islands','local_country_name':'Cayman Islands'}",0.0007808625,"gen-1764454360-kE6guO1fphpK3mKV6BVs"
+"2025-11-29T22:12:44.566Z","google/gemini-3-pro-preview","{
+  'english_country_name': 'Anguilla',
+  'local_country_name': 'Anguilla'
+}",0.00202554,"gen-1764454360-Pj3bBANVzMdItuWamDTl"
+"2025-11-29T22:12:44.583Z","google/gemini-3-pro-preview","{
+  'english_country_name': 'Dominica',
+  'local_country_name': 'Dominica'
+}",0.00480744,"gen-1764454356-EXnlazoRRNvQFrmvm0R6"
+"2025-11-29T22:12:44.595Z","google/gemini-3-pro-preview","{
+  'english_country_name': 'Myanmar',
+  'local_country_name': 'မြန်မာ'
+}",0.0066231,"gen-1764454356-VfO1uPNdUyJUrVvN6YY7"
+"2025-11-29T22:12:44.604Z","google/gemini-3-pro-preview","{
+  'english_country_name': 'Gibraltar',
+  'local_country_name': 'Gibraltar'
+}",0.00434214,"gen-1764454358-ibi0rhXxr4rPuk6ZVnqe"
+"2025-11-29T22:12:44.625Z","openai/gpt-5.1","{'english_country_name':'Czechia','local_country_name':'Česko'}",0.000690525,"gen-1764454362-1dvde9msa2zj4JzJeZWF"
+"2025-11-29T22:12:44.670Z","google/gemini-3-pro-preview","{
+  'english_country_name': 'Peru',
+  'local_country_name': 'Perú'
+}",0.00192852,"gen-1764454359-ahdVS5fXV0NKrHXlUje8"
+"2025-11-29T22:12:44.711Z","google/gemini-3-pro-preview","{
+  'english_country_name': 'Palau',
+  'local_country_name': 'Belau'
+}",0.00183744,"gen-1764454359-6vvtSj0ib728thbKITld"
+"2025-11-29T22:12:44.719Z","google/gemini-3-pro-preview","{
+  'english_country_name': 'Falkland Islands',
+  'local_country_name': 'Falkland Islands'
+}",0.00616176,"gen-1764454356-psO4CA9QElcqgVZeJvim"
+"2025-11-29T22:12:44.744Z","google/gemini-3-pro-preview","{
+  'english_country_name': 'Nepal',
+  'local_country_name': 'नेपाल'
+}",0.00396,"gen-1764454359-mFM0qpzpOHgFbkLHYe15"
+"2025-11-29T22:12:44.755Z","google/gemini-3-pro-preview","{
+  'english_country_name': 'Trinidad and Tobago',
+  'local_country_name': 'Trinidad and Tobago'
+}",0.00163944,"gen-1764454360-ezj2IYtihLBc47gVAdfL"
+"2025-11-29T22:12:44.764Z","google/gemini-3-pro-preview","{
+  'english_country_name': 'Nicaragua',
+  'local_country_name': 'Nicaragua'
+}",0.00138204,"gen-1764454360-Mei15Ivj2mjrVNkPDyfv"
+"2025-11-29T22:12:44.804Z","openai/gpt-5.1","{'local_country_name':'Chile'}",0.0006026625,"gen-1764454362-5PCwZITuZR0KMTexqSRQ"
+"2025-11-29T22:12:44.859Z","google/gemini-3-pro-preview","{
+  'english_country_name': 'Greece',
+  'local_country_name': 'Ελλάδα'
+}",0.0040194,"gen-1764454358-I09YJIztn3tVg2MsH2Kb"
+"2025-11-29T22:12:44.922Z","google/gemini-3-pro-preview","{
+  'english_country_name': 'Cambodia',
+  'local_country_name': 'កម្ពុជា'
+}",0.00331056,"gen-1764454358-kGDGd5VuUenYcfb1nzp1"
+"2025-11-29T22:12:44.930Z","google/gemini-3-pro-preview","{
+  'english_country_name': 'Sao Tome and Principe',
+  'local_country_name': 'São Tomé e Príncipe'
+}",0.00187506,"gen-1764454361-hp6lJNpq2vRcocVFg7Uk"
+"2025-11-29T22:12:45.003Z","google/gemini-3-pro-preview","{
+  'english_country_name': 'United Arab Emirates',
+  'local_country_name': 'الإمارات العربية المتحدة'
+}",0.00172062,"gen-1764454360-UK7xHapPvuscxcutx4RF"
+"2025-11-29T22:12:45.078Z","google/gemini-3-pro-preview","{
+  'english_country_name': 'Puerto Rico',
+  'local_country_name': 'Puerto Rico'
+}",0.00201564,"gen-1764454359-H1YHlUOK2IcH5TOsBT71"
+"2025-11-29T22:12:45.091Z","google/gemini-3-pro-preview","{
+  'english_country_name': 'Turkmenistan',
+  'local_country_name': 'Türkmenistan'
+}",0.00226314,"gen-1764454360-wMuExqtlgtF1dz18OWa6"
+"2025-11-29T22:12:45.097Z","openai/gpt-5.1","{'english_country_name':'Canada','local_country_name':'Canada'}",0.00096525,"gen-1764454360-MMyVTHVe7NYx2HPITVHa"
+"2025-11-29T22:12:45.120Z","google/gemini-3-pro-preview","{
+  'english_country_name': 'Samoa',
+  'local_country_name': 'Sāmoa'
+}",0.0020592,"gen-1764454360-PtianGqh34aOY6fbHbXI"
+"2025-11-29T22:12:45.167Z","google/gemini-3-pro-preview","{
+  'english_country_name': 'Tunisia',
+  'local_country_name': 'تونس'
+}",0.00165528,"gen-1764454361-vgM8Kx9nHwKnwgvfJfkm"
+"2025-11-29T22:12:45.193Z","google/gemini-3-pro-preview","{
+  'english_country_name': 'Saint Barthélemy',
+  'local_country_name': 'Saint-Barthélemy'
+}",0.00180576,"gen-1764454361-7HVImwKKIIyUvoIb8jyX"
+"2025-11-29T22:12:45.209Z","google/gemini-3-pro-preview","{
+  'english_country_name': 'Grenada',
+  'local_country_name': 'Grenada'
+}",0.00404712,"gen-1764454359-1sarfpEkaakcSZ891FBz"
+"2025-11-29T22:12:45.223Z","openai/gpt-5.1","{'english_country_name':'Ecuador','local_country_name':'Ecuador'}",0.0009169875,"gen-1764454361-sfJeXp3lVixdEPAGCkIY"
+"2025-11-29T22:12:45.225Z","google/gemini-3-pro-preview","{
+  'english_country_name': 'Svalbard and Jan Mayen',
+  'local_country_name': 'Svalbard og Jan Mayen'
+}",0.00267498,"gen-1764454360-I8nYT7oK2IdsB1u1wRfV"
+"2025-11-29T22:12:45.272Z","google/gemini-3-pro-preview","{
+  'english_country_name': 'Sint Maarten',
+  'local_country_name': 'Sint Maarten'
+}",0.00337788,"gen-1764454358-GQoqBh4RWWhQR2jCOOeb"
+"2025-11-29T22:12:45.274Z","google/gemini-3-pro-preview","{
+  'english_country_name': 'Norway',
+  'local_country_name': 'Norge'
+}",0.00405504,"gen-1764454359-nbIhVbqS7RUcMeu2LGMP"
+"2025-11-29T22:12:45.286Z","openai/gpt-5.1","{'english_country_name':'Andorra','local_country_name':'Andorra'}",0.0010456875,"gen-1764454361-7Opd3lVeEkJyd8USqtCE"
+"2025-11-29T22:12:45.309Z","google/gemini-3-pro-preview","{
+  'english_country_name': 'Togo',
+  'local_country_name': 'Togo'
+}",0.00222948,"gen-1764454359-Qs8YtSvHzr6xesKw8q3U"
+"2025-11-29T22:12:45.396Z","google/gemini-3-pro-preview","{
+  'english_country_name': 'Qatar',
+  'local_country_name': 'قطر'
+}",0.00430452,"gen-1764454359-eEZKoLhZXJZJFOvzh9cC"
+"2025-11-29T22:12:45.412Z","google/gemini-3-pro-preview","{
+  'english_country_name': 'Belarus',
+  'local_country_name': 'Беларусь'
+}",0.00766656,"gen-1764454356-4IwZceo3ZbcyxSVdQI9B"
+"2025-11-29T22:12:45.445Z","openai/gpt-5.1","{'local_country_name':'Azərbaycan'}",0.0006274125,"gen-1764454363-zWgwzEScTKNhPeSn1sap"
+"2025-11-29T22:12:45.464Z","google/gemini-3-pro-preview","{
+  'english_country_name': 'Zimbabwe',
+  'local_country_name': 'Zimbabwe'
+}",0.00332046,"gen-1764454360-5wiPCzRna5BiZUMbBUVG"
+"2025-11-29T22:12:45.474Z","openai/gpt-5.1","{'english_country_name':'Belgium','local_country_name':'België'}",0.0009268875,"gen-1764454361-fvrTaSjgRUzAfEAfovKC"
+"2025-11-29T22:12:45.486Z","openai/gpt-5.1","{'english_country_name':'Afghanistan','local_country_name':'افغانستان'}",0.0009565875,"gen-1764454361-leGOYNV6hBU9qa5CNnKP"
+"2025-11-29T22:12:45.536Z","google/gemini-3-pro-preview","{
+  'english_country_name': 'Curaçao',
+  'local_country_name': 'Kòrsou'
+}",0.00528462,"gen-1764454359-DLTMpuJjVJPQXYxNqpOn"
+"2025-11-29T22:12:45.543Z","openai/gpt-5.1","{'english_country_name':'Bahrain','local_country_name':'البحرين'}",0.000720225,"gen-1764454362-sZGkrNP5LHaEj1XjdIhd"
+"2025-11-29T22:12:45.560Z","openai/gpt-5.1","{'english_country_name':'Angola','local_country_name':'Angola'}",0.0008971875,"gen-1764454361-zbavB4wcf0hpl5Kt7I8K"
+"2025-11-29T22:12:45.635Z","google/gemini-3-pro-preview","{
+  'english_country_name': 'Vanuatu',
+  'local_country_name': 'Vanuatu'
+}",0.00326106,"gen-1764454359-5IC2ASKSlU5DbM0fS2fL"
+"2025-11-29T22:12:45.702Z","google/gemini-3-pro-preview","{
+  'english_country_name': 'Heard Island and McDonald Islands',
+  'local_country_name': 'Heard Island and McDonald Islands'
+}",0.00630828,"gen-1764454357-XobNUirtxmcAQLSk84Q1"
+"2025-11-29T22:12:45.727Z","google/gemini-3-pro-preview","{
+  'english_country_name': 'Seychelles',
+  'local_country_name': 'Sesel'
+}",0.00194436,"gen-1764454361-zgCZeVVNC5oYh0yL3HM3"
+"2025-11-29T22:12:45.757Z","google/gemini-3-pro-preview","{
+  'english_country_name': 'Lithuania',
+  'local_country_name': 'Lietuva'
+}",0.00406692,"gen-1764454359-huE4KFU8tgOlL2Pti0oz"
+"2025-11-29T22:12:45.759Z","openai/gpt-5.1","{'english_country_name':'Bulgaria','local_country_name':'България'}",0.000809325,"gen-1764454360-NcRUk7NyREAhcNzfvqRI"
+"2025-11-29T22:12:45.795Z","openai/gpt-5.1","{'english_country_name':'Dominican Republic','local_country_name':'República Dominicana'}",0.000660825,"gen-1764454362-AQod6YmaMZXawIfU8dU2"
+"2025-11-29T22:12:45.822Z","openai/gpt-5.1","{'english_country_name':'Brazil','local_country_name':'Brasil'}",0.00056925,"gen-1764454363-oexYYdCqtG2BqqVnwUYm"
+"2025-11-29T22:12:45.836Z","google/gemini-3-pro-preview","{
+  'english_country_name': 'French Guiana',
+  'local_country_name': 'Guyane'
+}",0.00320166,"gen-1764454360-dG4cEjWzMOoSAemqXe5F"
+"2025-11-29T22:12:45.850Z","google/gemini-3-pro-preview","{
+  'english_country_name': 'Poland',
+  'local_country_name': 'Polska'
+}",0.00337788,"gen-1764454359-wMeG3HrADYn44MkhjkIO"
+"2025-11-29T22:12:45.894Z","google/gemini-3-pro-preview","{
+  'english_country_name': 'Turks and Caicos Islands',
+  'local_country_name': 'Turks and Caicos Islands'
+}",0.001881,"gen-1764454361-O0pXBpQZ0hlvhsmc3LRh"
+"2025-11-29T22:12:45.897Z","google/gemini-3-pro-preview","{
+  'english_country_name': 'Yemen',
+  'local_country_name': 'اليمن'
+}",0.00196416,"gen-1764454361-ikzIkFNOpkHxWPjaPIjO"
+"2025-11-29T22:12:45.928Z","google/gemini-3-pro-preview","{
+  'english_country_name': 'United States',
+  'local_country_name': 'United States'
+}",0.0029205,"gen-1764454360-3ivp2T1e8ECOL9BJK5Cj"
+"2025-11-29T22:12:45.993Z","openai/gpt-5.1","{'english_country_name':'Greenland','local_country_name':'Kalaallit Nunaat'}",0.0008080875,"gen-1764454362-KiM9Ydl7owBbbf6Lixre"
+"2025-11-29T22:12:46.019Z","openai/gpt-5.1","{'english_country_name':'Cuba','local_country_name':'Cuba'}",0.0008278875,"gen-1764454362-oiRJ8xjU7KLndH9aQm5T"
+"2025-11-29T22:12:46.022Z","google/gemini-3-pro-preview","{
+  'english_country_name': 'Portugal',
+  'local_country_name': 'Portugal'
+}",0.00403326,"gen-1764454359-uX4Rhg2ACEEC7fS3ftGe"
+"2025-11-29T22:12:46.025Z","anthropic/claude-opus-4.5","{'english_country_name':'San Marino','local_country_name':'San Marino'}",0.00193545,"gen-1764454355-pvVxIYl4N0zKu8F6kdRq"
+"2025-11-29T22:12:46.036Z","anthropic/claude-opus-4.5","{'english_country_name':'Åland Islands','local_country_name':'Åland'}",0.00196515,"gen-1764454353-OXN0F3WbIjcjdGuUTf6A"
+"2025-11-29T22:12:46.065Z","google/gemini-3-pro-preview","{
+  'english_country_name': 'Saint Kitts and Nevis',
+  'local_country_name': 'Saint Kitts and Nevis'
+}",0.00281358,"gen-1764454360-D7kYjeJDZIOwDPwIfg0k"
+"2025-11-29T22:12:46.137Z","google/gemini-3-pro-preview","{
+  'english_country_name': 'Bolivia',
+  'local_country_name': 'Bolivia'
+}",0.00757548,"gen-1764454356-qjSZs3T1kmYPhoAGsEVU"
+"2025-11-29T22:12:46.155Z","google/gemini-3-pro-preview","{
+  'english_country_name': 'Maldives',
+  'local_country_name': 'ދިވެހިރާއްޖެ'
+}",0.00439164,"gen-1764454359-gzjt0A7zkIWSUsULdx5Z"
+"2025-11-29T22:12:46.162Z","google/gemini-3-pro-preview","{
+  'english_country_name': 'Guyana',
+  'local_country_name': 'Guyana'
+}",0.0020988,"gen-1764454361-lBxP57vHaJDrWOGZGj2v"
+"2025-11-29T22:12:46.193Z","google/gemini-3-pro-preview","{
+  'english_country_name': 'Aruba',
+  'local_country_name': 'Aruba'
+}",0.00600534,"gen-1764454359-4h0CYps1UEBh21DHKpcj"
+"2025-11-29T22:12:46.223Z","openai/gpt-5.1","{'english_country_name':'El Salvador','local_country_name':'El Salvador'}",0.0007189875,"gen-1764454362-pWVecCIgOYoBtWs0ux6U"
+"2025-11-29T22:12:46.227Z","google/gemini-3-pro-preview","{
+  'english_country_name': 'Germany',
+  'local_country_name': 'Deutschland'
+}",0.00428076,"gen-1764454359-Oq3U18WSRqFVm61XanUg"
+"2025-11-29T22:12:46.229Z","openai/gpt-5.1","{'english_country_name':'Kyrgyzstan','local_country_name':'Кыргызстан'}",0.0009491625,"gen-1764454362-NmyJbOldbELkcucxd6NI"
+"2025-11-29T22:12:46.262Z","google/gemini-3-pro-preview","{
+  'english_country_name': 'Zambia',
+  'local_country_name': 'Zambia'
+}",0.00198792,"gen-1764454361-wmjCzgC0e4D0JyUm2LKM"
+"2025-11-29T22:12:46.315Z","openai/gpt-5.1","{'english_country_name':'Guatemala','local_country_name':'Guatemala'}",0.0008080875,"gen-1764454361-y6AlpJ2sQwjmqhKhRjSj"
+"2025-11-29T22:12:46.317Z","openai/gpt-5.1","{'english_country_name':'Malta','local_country_name':'Malta'}",0.0009268875,"gen-1764454362-xkPzthbGTuzbjS2oylBI"
+"2025-11-29T22:12:46.328Z","google/gemini-3-pro-preview","{
+  'english_country_name': 'Iran',
+  'local_country_name': 'ایران'
+}",0.00378972,"gen-1764454360-aZykHY1NQ1xD5j40CB0j"
+"2025-11-29T22:12:46.332Z","openai/gpt-5.1","{'english_country_name':'French Polynesia','local_country_name':'Polynésie française'}",0.001076625,"gen-1764454361-cB2an3qMImVouwZybpkF"
+"2025-11-29T22:12:46.362Z","google/gemini-3-pro-preview","{
+  'english_country_name': 'New Caledonia',
+  'local_country_name': 'Nouvelle-Calédonie'
+}",0.00474606,"gen-1764454360-2tJBUTvnsCYYedjwjQ86"
+"2025-11-29T22:12:46.367Z","openai/gpt-5.1","{'english_country_name':'Latvia','local_country_name':'Latvija'}",0.0007189875,"gen-1764454363-zo2RHTp3btJb5rLZ0rvA"
+"2025-11-29T22:12:46.405Z","google/gemini-3-pro-preview","{
+  'english_country_name': 'Kazakhstan',
+  'local_country_name': 'Қазақстан'
+}",0.0068706,"gen-1764454358-BnxGtseqrkUrYROXNaqR"
+"2025-11-29T22:12:46.531Z","google/gemini-3-pro-preview","{
+  'english_country_name': 'Saint Martin',
+  'local_country_name': 'Saint-Martin'
+}",0.00316206,"gen-1764454360-7qMMFTTPi50LBOVHycqn"
+"2025-11-29T22:12:46.572Z","google/gemini-3-pro-preview","{
+  'english_country_name': 'Luxembourg',
+  'local_country_name': 'Lëtzebuerg'
+}",0.00660924,"gen-1764454359-qfB18jgKY6rqVZcj09y7"
+"2025-11-29T22:12:46.616Z","google/gemini-3-pro-preview","{
+  'english_country_name': 'Liechtenstein',
+  'local_country_name': 'Liechtenstein'
+}",0.00170478,"gen-1764454362-fS8QWhCKBO85UGz5VgCT"
+"2025-11-29T22:12:46.685Z","openai/gpt-5.1","{'english_country_name':'Sri Lanka','local_country_name':'ශ්‍රී ලංකාව'}",0.0008674875,"gen-1764454362-Bzkk8CQYPExuWV0SYTpq"
+"2025-11-29T22:12:46.701Z","openai/gpt-5.1","{'english_country_name':'Barbados','local_country_name':'Barbados'}",0.000809325,"gen-1764454362-AaT9qwfZ1DC7GQukEchH"
+"2025-11-29T22:12:46.705Z","openai/gpt-5.1","{'english_country_name':'Panama','local_country_name':'Panamá'}",0.0007090875,"gen-1764454363-XYILEfwAwnA47k5y04OL"
+"2025-11-29T22:12:46.707Z","google/gemini-3-pro-preview","{
+  'english_country_name': 'French Southern Territories',
+  'local_country_name': 'Terres australes et antarctiques françaises'
+}",0.00413028,"gen-1764454360-TJAcGPCkytoNZ6hDvMUD"
+"2025-11-29T22:12:46.724Z","openai/gpt-5.1","{'english_country_name':'Australia','local_country_name':'Australia'}",0.00114345,"gen-1764454362-6B5932E9gGNvuUwAo6jc"
+"2025-11-29T22:12:46.742Z","google/gemini-3-pro-preview","{
+'english_country_name': 'Denmark',
+'local_country_name': 'Danmark'
+}",0.00449658,"gen-1764454360-yF4bSqrJ4UYoMSocHbmL"
+"2025-11-29T22:12:46.759Z","openai/gpt-5.1","{'english_country_name':'Malaysia','local_country_name':'Malaysia'}",0.00135135,"gen-1764454363-8ihcwE45Ts5w4bVxap1n"
+"2025-11-29T22:12:46.779Z","google/gemini-3-pro-preview","{
+  'english_country_name': 'Fiji',
+  'local_country_name': 'Viti'
+}",0.00727848,"gen-1764454357-CN75k1PektdvvTxcj5SV"
+"2025-11-29T22:12:46.786Z","openai/gpt-5.1","{'english_country_name':'Cyprus','local_country_name':'Κύπρος'}",0.0017980875,"gen-1764454361-L4IS2hhrBaKHZSeUIKfF"
+"2025-11-29T22:12:46.787Z","google/gemini-3-pro-preview","{
+  'english_country_name': 'Ethiopia',
+  'local_country_name': 'ኢትዮጵያ'
+}",0.00523512,"gen-1764454360-gcZa9uwGzgaJ7xBZqGH9"
+"2025-11-29T22:12:46.790Z","openai/gpt-5.1","{'local_country_name':'Česko'}",0.0006001875,"gen-1764454364-dzzpdi2UR7d6wgdZUgWn"
+"2025-11-29T22:12:46.832Z","google/gemini-3-pro-preview","{
+  'english_country_name': 'United States Minor Outlying Islands',
+  'local_country_name': 'United States Minor Outlying Islands'
+}",0.00447084,"gen-1764454359-c7oFjaZqU3uKNCtUWGxy"
+"2025-11-29T22:12:46.858Z","google/gemini-3-pro-preview","{
+  'english_country_name': 'Slovakia',
+  'local_country_name': 'Slovensko'
+}",0.0023364,"gen-1764454360-4sK4Y0gwqiovovMrHUAy"
+"2025-11-29T22:12:46.860Z","google/gemini-3-pro-preview","{
+  'english_country_name': 'Western Sahara',
+  'local_country_name': 'الصحراء الغربية'
+}",0.00358182,"gen-1764454360-10mTQ2TnpBJWHuvbzqT7"
+"2025-11-29T22:12:46.927Z","openai/gpt-5.1","{'local_country_name':'Cayman Islands'}",0.00067815,"gen-1764454364-IzVZcjygdHqqzoH2Shus"
+"2025-11-29T22:12:46.929Z","google/gemini-3-pro-preview","{
+  'english_country_name': 'Ukraine',
+  'local_country_name': 'Україна'
+}",0.00373428,"gen-1764454361-sZw8RUHvscDAYQdqncBj"
+"2025-11-29T22:12:46.939Z","openai/gpt-5.1","{'english_country_name':'Antarctica','local_country_name':'Antarctica'}",0.002046825,"gen-1764454363-bD2X9cLNCiehfIPvczJ3"
+"2025-11-29T22:12:46.959Z","openai/gpt-5.1","{'english_country_name':'Croatia','local_country_name':'Hrvatska'}",0.0006199875,"gen-1764454362-FISpXuedTDsm4vwSsINW"
+"2025-11-29T22:12:46.984Z","google/gemini-3-pro-preview","{
+  'english_country_name': 'Burkina Faso',
+  'local_country_name': 'Burkina Faso'
+}",0.00284922,"gen-1764454361-QVnewE2wE5s9KvlK6MFm"
+"2025-11-29T22:12:47.008Z","openai/gpt-5.1","{'english_country_name':'Faroe Islands','local_country_name':'Føroyar'}",0.000759825,"gen-1764454361-rWjF1XY2IQtdKpiU49GV"
+"2025-11-29T22:12:47.025Z","google/gemini-3-pro-preview","{
+  'english_country_name': 'Tajikistan',
+  'local_country_name': 'Тоҷикистон'
+}",0.0050193,"gen-1764454361-5YCnGbJZW7eie9R1YPOJ"
+"2025-11-29T22:12:47.097Z","openai/gpt-5.1","{'english_country_name':'Botswana','local_country_name':'Botswana'}",0.0012337875,"gen-1764454362-Uk3qGLZXkx8iRFbBfOZ6"
+"2025-11-29T22:12:47.101Z","google/gemini-3-pro-preview","{
+  'english_country_name': 'Suriname',
+  'local_country_name': 'Suriname'
+}",0.00399762,"gen-1764454361-Vyyf2FlRXtTdijnDTJSB"
+"2025-11-29T22:12:47.123Z","openai/gpt-5.1","{'english_country_name':'Antigua and Barbuda','local_country_name':'Antigua and Barbuda'}",0.0009108,"gen-1764454361-Hgr52t9BxDK5K9udhzGZ"
+"2025-11-29T22:12:47.125Z","google/gemini-3-pro-preview","{
+  'english_country_name': 'Japan',
+  'local_country_name': '日本'
+}",0.00174042,"gen-1764454362-laOqNFotIk9n212uZuDW"
+"2025-11-29T22:12:47.165Z","google/gemini-3-pro-preview","{
+  'english_country_name': 'Madagascar',
+  'local_country_name': 'Madagasikara'
+}",0.00165528,"gen-1764454363-Uigq4smW7QXYrI3Jhx2B"
+"2025-11-29T22:12:47.214Z","openai/gpt-5.1","{'local_country_name':'বাংলাদেশ'}",0.000730125,"gen-1764454363-kR71QIvD7VQewD5FnRDp"
+"2025-11-29T22:12:47.283Z","openai/gpt-5.1","{'local_country_name':'الجزائر'}",0.0006496875,"gen-1764454364-USt4FF5UsHm9SUOcRtHT"
+"2025-11-29T22:12:47.330Z","google/gemini-3-pro-preview","{
+  'english_country_name': 'Cocos (Keeling) Islands',
+  'local_country_name': 'Cocos (Keeling) Islands'
+}",0.00850014,"gen-1764454357-HVUTUneMu4BEr7WBLixx"
+"2025-11-29T22:12:47.344Z","openai/gpt-5.1","{'english_country_name':'Liberia','local_country_name':'Liberia'}",0.0012634875,"gen-1764454363-iUT60bZpDSxnk1XsPKgI"
+"2025-11-29T22:12:47.383Z","openai/gpt-5.1","{'english_country_name':'Romania','local_country_name':'România'}",0.0006199875,"gen-1764454363-ZwBH7j7szuUhJitdPyBu"
+"2025-11-29T22:12:47.478Z","openai/gpt-5.1","{'english_country_name':'Bouvet Island','local_country_name':'Bouvetøya'}",0.001442925,"gen-1764454361-gJcENumSazqxac6xH3sO"
+"2025-11-29T22:12:47.528Z","openai/gpt-5.1","{'english_country_name':'Gabon','local_country_name':'Gabon'}",0.0013525875,"gen-1764454362-Zt1R4lKWYLDxKbGBBpo5"
+"2025-11-29T22:12:47.557Z","google/gemini-3-pro-preview","{
+  'english_country_name': 'North Macedonia',
+  'local_country_name': 'Северна Македонија'
+}",0.0033561,"gen-1764454361-w7HafWtMqYGvsEUazS4o"
+"2025-11-29T22:12:47.580Z","openai/gpt-5.1","{'local_country_name':'افغانستان'}",0.000730125,"gen-1764454365-AXqUuFMzJtdbSVd3uG6F"
+"2025-11-29T22:12:47.591Z","openai/gpt-5.1","{'english_country_name':'Benin','local_country_name':'Bénin'}",0.0017683875,"gen-1764454363-Ow0JKDPMwykp5NeJlsMp"
+"2025-11-29T22:12:47.624Z","openai/gpt-5.1","{'english_country_name':'Virgin Islands (British)','local_country_name':'British Virgin Islands'}",0.0022361625,"gen-1764454363-ukB5hw0MDR3ieS2dV7Wn"
+"2025-11-29T22:12:47.625Z","google/gemini-3-pro-preview","{
+  'english_country_name': 'Equatorial Guinea',
+  'local_country_name': 'Guinea Ecuatorial'
+}",0.00215028,"gen-1764454362-gNknOHiT4kNCPnoRBNGQ"
+"2025-11-29T22:12:47.628Z","openai/gpt-5.1","{'english_country_name':'Italy','local_country_name':'Italia'}",0.00066825,"gen-1764454362-ceQ6XasMybeEmU3TVcuk"
+"2025-11-29T22:12:47.659Z","google/gemini-3-pro-preview","{
+  'english_country_name': 'Réunion',
+  'local_country_name': 'La Réunion'
+}",0.00796554,"gen-1764454358-PkAFbjePGIXwoCQlq8Gm"
+"2025-11-29T22:12:47.711Z","google/gemini-3-pro-preview","{
+  'english_country_name': 'Tuvalu',
+  'local_country_name': 'Tuvalu'
+}",0.00212256,"gen-1764454363-Sod5iYI1eXjMxMbHEJtY"
+"2025-11-29T22:12:47.753Z","openai/gpt-5.1","{'english_country_name':'Montserrat','local_country_name':'Montserrat'}",0.00077715,"gen-1764454363-6TQAoUwba4mft2TQzWtA"
+"2025-11-29T22:12:47.755Z","google/gemini-3-pro-preview","{
+  'english_country_name': 'Saint Pierre and Miquelon',
+  'local_country_name': 'Saint-Pierre-et-Miquelon'
+}",0.00417384,"gen-1764454361-tiTQYkFQyeEzhwg0liqv"
+"2025-11-29T22:12:47.758Z","openai/gpt-5.1","{'english_country_name':'Bermuda','local_country_name':'Bermuda'}",0.001155825,"gen-1764454363-HTtxxaa7pHcBavatQGwD"
+"2025-11-29T22:12:47.790Z","google/gemini-3-pro-preview","{
+  'english_country_name': 'Finland',
+  'local_country_name': 'Suomi'
+}",0.00322542,"gen-1764454361-VDkAwrvzudWnkL5gZse9"
+"2025-11-29T22:12:47.793Z","openai/gpt-5.1","{'english_country_name':'Cameroon','local_country_name':'Cameroun'}",0.0009565875,"gen-1764454363-X2t2MMyxD6aNmrOGRaxP"
+"2025-11-29T22:12:47.816Z","openai/gpt-5.1","{'english_country_name':'Colombia','local_country_name':'Colombia'}",0.0008476875,"gen-1764454363-M0JmUbe8BiIyIdlx2kI8"
+"2025-11-29T22:12:47.817Z","openai/gpt-5.1","{'english_country_name':'Austria','local_country_name':'Österreich'}",0.0009070875,"gen-1764454363-Wc67t6v0XXGSY05QcBfJ"
+"2025-11-29T22:12:47.855Z","openai/gpt-5.1","{'english_country_name':'Estonia','local_country_name':'Eesti'}",0.0006199875,"gen-1764454363-LvDEDegJEBc8Syq4rr1K"
+"2025-11-29T22:12:47.857Z","openai/gpt-5.1","{'english_country_name':'Martinique','local_country_name':'Martinique'}",0.0008179875,"gen-1764454363-rhGXxWDUrLfJWnxZVfd0"
+"2025-11-29T22:12:47.937Z","google/gemini-3-pro-preview","{
+  'english_country_name': 'Viet Nam',
+  'local_country_name': 'Việt Nam'
+}",0.0033462,"gen-1764454362-lJ0Oq3I2kNcGJxskgnII"
+"2025-11-29T22:12:47.939Z","openai/gpt-5.1","{'local_country_name':'البحرين'}",0.0006274125,"gen-1764454365-FgfB4pmz70pXaQYnAaim"
+"2025-11-29T22:12:47.941Z","google/gemini-3-pro-preview","{
+  'english_country_name': 'Somalia',
+  'local_country_name': 'Soomaaliya'
+}",0.00163152,"gen-1764454363-yDngoe6386BrxWlzonMK"
+"2025-11-29T22:12:47.943Z","openai/gpt-5.1","{'english_country_name':'Hungary','local_country_name':'Magyarország'}",0.0006694875,"gen-1764454363-GoII9HdGU142xcoHoER7"
+"2025-11-29T22:12:47.945Z","openai/gpt-5.1","{'english_country_name':'Kuwait','local_country_name':'الكويت'}",0.001046925,"gen-1764454362-0QU7svuEcmHZcfcm3Cjc"
+"2025-11-29T22:12:47.963Z","openai/gpt-5.1","{'english_country_name':'Korea, Republic of','local_country_name':'대한민국'}",0.0012375,"gen-1764454363-btp0Xu4dclN12878ne9c"
+"2025-11-29T22:12:47.964Z","google/gemini-3-pro-preview","{
+  'english_country_name': 'Haiti',
+  'local_country_name': 'Ayiti'
+}",0.00321552,"gen-1764454362-h1aXBBcFMDoAq5P3BYuw"
+"2025-11-29T22:12:47.978Z","openai/gpt-5.1","{'local_country_name':'Canada'}",0.0009293625,"gen-1764454365-W7pRzbfmRDbJIiIyVT0k"
+"2025-11-29T22:12:47.993Z","google/gemini-3-pro-preview","{
+  'english_country_name': 'Mexico',
+  'local_country_name': 'México'
+}",0.00393624,"gen-1764454361-HlGb1m36JsVkHQXMmh02"
+"2025-11-29T22:12:47.996Z","google/gemini-3-pro-preview","{
+  'english_country_name': 'Honduras',
+  'local_country_name': 'Honduras'
+}",0.0036036,"gen-1764454362-6mO7utFDTQAUHBDo6NDv"
+"2025-11-29T22:12:48.015Z","openai/gpt-5.1","{'english_country_name':'Albania','local_country_name':'Shqipëria'}",0.002601225,"gen-1764454362-r0GiehoZqQ944Ju310cO"
+"2025-11-29T22:12:48.046Z","openai/gpt-5.1","{'local_country_name':'Brasil'}",0.0006125625,"gen-1764454365-4VGPOlJALZAHiGJKAtYh"
+"2025-11-29T22:12:48.076Z","google/gemini-3-pro-preview","{
+'english_country_name': 'Israel',
+'local_country_name': 'ישראל'
+}",0.00473418,"gen-1764454360-Y7Vyk1pYur5BOsuEkoBk"
+"2025-11-29T22:12:48.092Z","openai/gpt-5.1","{'english_country_name':'Eritrea','local_country_name':'ኤርትራ'}",0.001274625,"gen-1764454363-gffjG4vYnvOpODBctcqw"
+"2025-11-29T22:12:48.099Z","google/gemini-3-pro-preview","{
+  'english_country_name': 'Egypt',
+  'local_country_name': 'مصر'
+}",0.00468468,"gen-1764454361-aepA2Ohe605J2OEGzV0Y"
+"2025-11-29T22:12:48.108Z","google/gemini-3-pro-preview","{
+  'english_country_name': 'Belize',
+  'local_country_name': 'Belize'
+}",0.00504702,"gen-1764454361-Gib6bPTGrdvGxWuIXRxQ"
+"2025-11-29T22:12:48.122Z","google/gemini-3-pro-preview","{
+  'english_country_name': 'American Samoa',
+  'local_country_name': 'Amerika Sāmoa'
+}",0.0021582,"gen-1764454363-YKJIFD2WZwZ5SJgPQlFC"
+"2025-11-29T22:12:48.193Z","openai/gpt-5.1","{'local_country_name':'Andorra'}",0.000680625,"gen-1764454365-ZsLqlG9802rmMpYcpxbg"
+"2025-11-29T22:12:48.198Z","openai/gpt-5.1","{'english_country_name':'France','local_country_name':'France'}",0.00109395,"gen-1764454363-lHcuH2VjztNuvmDM77ca"
+"2025-11-29T22:12:48.199Z","google/gemini-3-pro-preview","{
+  'english_country_name': 'Spain',
+  'local_country_name': 'España'
+}",0.005148,"gen-1764454361-cKUMwHLWBfmxboezmDri"
+"2025-11-29T22:12:48.201Z","google/gemini-3-pro-preview","{
+'english_country_name': 'Sweden',
+'local_country_name': 'Sverige'
+}",0.0049005,"gen-1764454360-wIuBkoPJ56LJGCKR5M4R"
+"2025-11-29T22:12:48.203Z","openai/gpt-5.1","{'english_country_name':'Guinea','local_country_name':'Guinée'}",0.0008080875,"gen-1764454363-FucAlTAzjkPXLMbl1eNn"
+"2025-11-29T22:12:48.205Z","openai/gpt-5.1","{'english_country_name':'Armenia','local_country_name':'Հայաստան'}",0.001037025,"gen-1764454362-vsIwDP2rorIoAXyFdKhF"
+"2025-11-29T22:12:48.206Z","openai/gpt-5.1","{'english_country_name':'China','local_country_name':'中国'}",0.00064845,"gen-1764454363-WcKAiTKVSNr8pNAqPCTK"
+"2025-11-29T22:12:48.232Z","openai/gpt-5.1","{'english_country_name':'Jordan','local_country_name':'الأردن'}",0.00070785,"gen-1764454364-RaoGwIiX35p3oFC41d8N"
+"2025-11-29T22:12:48.234Z","openai/gpt-5.1","{'english_country_name':'Gibraltar','local_country_name':'Gibraltar'}",0.0014812875,"gen-1764454364-13lOtpT84xc2Zizs06kg"
+"2025-11-29T22:12:48.249Z","google/gemini-3-pro-preview","{
+  'english_country_name': 'Georgia',
+  'local_country_name': 'საქართველო'
+}",0.00327294,"gen-1764454361-l92A1x1xH1w73iuLLxOe"
+"2025-11-29T22:12:48.362Z","openai/gpt-5.1","{'local_country_name':'El Salvador'}",0.000740025,"gen-1764454366-W7iMTSkrhM6rNhmhP0VD"
+"2025-11-29T22:12:48.363Z","google/gemini-3-pro-preview","{
+  'english_country_name': 'Saint Lucia',
+  'local_country_name': 'Saint Lucia'
+}",0.00312048,"gen-1764454361-0pxWznzPj7o25euzEp8y"
+"2025-11-29T22:12:48.364Z","google/gemini-3-pro-preview","{
+  'english_country_name': 'Papua New Guinea',
+  'local_country_name': 'Papua Niugini'
+}",0.00230472,"gen-1764454363-PXELPk8VrY1ncaMg7bpz"
+"2025-11-29T22:12:48.365Z","openai/gpt-5.1","{'english_country_name':'British Indian Ocean Territory','local_country_name':'British Indian Ocean Territory'}",0.0013253625,"gen-1764454363-4G0RyPtHriYHA5L0wD6k"
+"2025-11-29T22:12:48.365Z","google/gemini-3-pro-preview","{
+  'english_country_name': 'Pakistan',
+  'local_country_name': 'پاکستان'
+}",0.00392436,"gen-1764454362-z2446c5rlfwgYPA8dJvL"
+"2025-11-29T22:12:48.366Z","openai/gpt-5.1","{'local_country_name':'Cuba'}",0.000650925,"gen-1764454366-5sZFXDSJGZMRwBjOD6fX"
+"2025-11-29T22:12:48.366Z","google/gemini-3-pro-preview","{
+  'english_country_name': 'Jamaica',
+  'local_country_name': 'Jamaica'
+}",0.00830808,"gen-1764454358-OSTutL3OKS8fY3VhtAVM"
+"2025-11-29T22:12:48.367Z","openai/gpt-5.1","{'english_country_name':'Libya','local_country_name':'ليبيا'}",0.0007981875,"gen-1764454364-US4p2u6XI5TEXzB22vC1"
+"2025-11-29T22:12:48.476Z","google/gemini-3-pro-preview","{
+  'english_country_name': 'Serbia',
+  'local_country_name': 'Србија'
+}",0.00588456,"gen-1764454360-RKCbxTEcNeYZjwJIGKva"
+"2025-11-29T22:12:48.479Z","openai/gpt-5.1","{'english_country_name':'Lebanon','local_country_name':'لبنان'}",0.0008278875,"gen-1764454364-QON59J9GigujrjRrAd7q"
+"2025-11-29T22:12:48.482Z","google/gemini-3-pro-preview","{
+  'english_country_name': 'Sierra Leone',
+  'local_country_name': 'Sierra Leone'
+}",0.00505494,"gen-1764454361-KGmGRT5uKEFGQclYjeX6"
+"2025-11-29T22:12:48.483Z","openai/gpt-5.1","{'english_country_name':'Indonesia','local_country_name':'Indonesia'}",0.00138105,"gen-1764454363-jdWv95itKigHCEcqoTkt"
+"2025-11-29T22:12:48.483Z","google/gemini-3-pro-preview"," {
+  'english_country_name': 'Wallis and Futuna',
+  'local_country_name': 'Wallis-et-Futuna'
+}",0.00599742,"gen-1764454359-yxmRvMw2IUoSzlxhqePL"
+"2025-11-29T22:12:48.490Z","openai/gpt-5.1","{'english_country_name':'Costa Rica','local_country_name':'Costa Rica'}",0.0006694875,"gen-1764454364-4BTBss7R1gyjjokePyHH"
+"2025-11-29T22:12:48.490Z","openai/gpt-5.1","{'english_country_name':'Oman','local_country_name':'عُمان'}",0.0009565875,"gen-1764454363-a4rCp1KDNp3xxe2EYwA1"
+"2025-11-29T22:12:48.535Z","google/gemini-3-pro-preview","{
+  'english_country_name': 'Congo',
+  'local_country_name': 'Congo'
+}",0.01074348,"gen-1764454355-6utoaZFuJjXgzQSBw3dq"
+"2025-11-29T22:12:48.537Z","google/gemini-3-pro-preview","{
+  'english_country_name': 'Palestine',
+  'local_country_name': 'فلسطين'
+}",0.00744678,"gen-1764454360-aiUcDyvEHvfkBeUUbKQN"
+"2025-11-29T22:12:48.539Z","openai/gpt-5.1","{'local_country_name':'Argentina'}",0.0007709625,"gen-1764454364-YxI6MUswRVXByNiGutpT"
+"2025-11-29T22:12:48.677Z","google/gemini-3-pro-preview","{
+  'english_country_name': 'Iceland',
+  'local_country_name': 'Ísland'
+}",0.0044946,"gen-1764454362-tdWa3KhUHIbAlyBXMCWG"
+"2025-11-29T22:12:48.680Z","openai/gpt-5.1","{'english_country_name':'Nepal','local_country_name':'नेपाल'}",0.0007684875,"gen-1764454364-xoXEtW9GMvglEripttrZ"
+"2025-11-29T22:12:48.681Z","openai/gpt-5.1","{'local_country_name':'Latvija'}",0.0006249375,"gen-1764454366-xuS4pNjsXm4IoSYWeK8v"
+"2025-11-29T22:12:48.681Z","openai/gpt-5.1","{'english_country_name':'Iraq','local_country_name':'العراق'}",0.0007783875,"gen-1764454364-WmkZApicdIxaurFZcoc8"
+"2025-11-29T22:12:48.682Z","google/gemini-3-pro-preview","{
+  'english_country_name': 'Sudan',
+  'local_country_name': 'السودان'
+}",0.0048906,"gen-1764454361-Q9hIX78qlV6qq0McFnGT"
+"2025-11-29T22:12:48.860Z","google/gemini-3-pro-preview","{
+  'english_country_name': 'Netherlands',
+  'local_country_name': 'Nederland'
+}",0.00456588,"gen-1764454363-E8aHy3kQHrQdKBsmxANE"
+"2025-11-29T22:12:48.861Z","openai/gpt-5.1","{'english_country_name':'Falkland Islands (Malvinas)','local_country_name':'Falkland Islands'}",0.0014194125,"gen-1764454364-qSjDeYWmJSxVwI2tv80X"
+"2025-11-29T22:12:48.862Z","google/gemini-3-pro-preview","{
+  'english_country_name': 'Mali',
+  'local_country_name': 'Mali'
+}",0.00256212,"gen-1764454363-s7xMoJmZfkqIzcckfCQ2"
+"2025-11-29T22:12:48.863Z","openai/gpt-5.1","{'local_country_name':'Ecuador'}",0.000710325,"gen-1764454365-TxBhXZbu0jTGkCA61eYy"
+"2025-11-29T22:12:48.863Z","openai/gpt-5.1","{'english_country_name':'India','local_country_name':'भारत'}",0.00092565,"gen-1764454363-pFilQzmwvE9ylOt6tYCk"
+"2025-11-29T22:12:48.863Z","openai/gpt-5.1","{'english_country_name':'Trinidad and Tobago','local_country_name':'Trinidad and Tobago'}",0.0008699625,"gen-1764454364-U4DhKO084GXAnoXzj9BW"
+"2025-11-29T22:12:48.864Z","openai/gpt-5.1","{'english_country_name':'Slovakia','local_country_name':'Slovensko'}",0.000680625,"gen-1764454366-MjXP09cBmZoSvcBMPmze"
+"2025-11-29T22:12:48.865Z","openai/gpt-5.1","{'english_country_name':'Yemen','local_country_name':'اليمن'}",0.0009367875,"gen-1764454365-hlUN50eA9MWGHlHRkVwp"
+"2025-11-29T22:12:48.866Z","openai/gpt-5.1","{'english_country_name':'Nicaragua','local_country_name':'Nicaragua'}",0.0006298875,"gen-1764454364-ddHe4UIVOHCOlsK2F9kx"
+"2025-11-29T22:12:48.983Z","openai/gpt-5.1","{'english_country_name':'Anguilla','local_country_name':'Anguilla'}",0.000829125,"gen-1764454364-AvyPJoTYEkhjv4uiRNNA"
+"2025-11-29T22:12:48.992Z","openai/gpt-5.1","{'english_country_name':'Qatar','local_country_name':'قطر'}",0.0007189875,"gen-1764454365-NBqYCvab5KgLvPcUGsWe"
+"2025-11-29T22:12:48.993Z","openai/gpt-5.1","{'english_country_name':'Togo','local_country_name':'Togo'}",0.0016396875,"gen-1764454365-D1Rt9cRBG9i63q7zxrNa"
+"2025-11-29T22:12:48.994Z","openai/gpt-5.1","{'local_country_name':'Κύπρος'}",0.00068805,"gen-1764454366-j9hNuZRrKqy4ShCqZJKU"
+"2025-11-29T22:12:48.995Z","openai/gpt-5.1","{'english_country_name':'Cambodia','local_country_name':'កម្ពុជា'}",0.0009367875,"gen-1764454364-OCVV2XgfwQpWXDmsMOYx"
+"2025-11-29T22:12:48.996Z","google/gemini-3-pro-preview","{
+  'english_country_name': 'Tokelau',
+  'local_country_name': 'Tokelau'
+}",0.00484506,"gen-1764454361-jtvFiApyyQo8zu0UUJGW"
+"2025-11-29T22:12:49.171Z","openai/gpt-5.1","{'local_country_name':'Hrvatska'}",0.0005655375,"gen-1764454366-QbgBdQb9gjXi3miDnUT3"
+"2025-11-29T22:12:49.172Z","openai/gpt-5.1","{'english_country_name':'Uruguay','local_country_name':'Uruguay'}",0.0010654875,"gen-1764454363-1neub9zQKphbzVM6VydB"
+"2025-11-29T22:12:49.172Z","openai/gpt-5.1","{'english_country_name':'Dominica','local_country_name':'Dominica'}",0.0009268875,"gen-1764454364-VFN64zabc54Dyp4IZ8ck"
+"2025-11-29T22:12:49.173Z","openai/gpt-5.1","{'english_country_name':'Saint Vincent and the Grenadines','local_country_name':'Saint Vincent and the Grenadines'}",0.001081575,"gen-1764454363-BBKtz7ebPxhpU8nDzez4"
+"2025-11-29T22:12:49.174Z","openai/gpt-5.1","{'english_country_name':'Hong Kong','local_country_name':'香港'}",0.0010258875,"gen-1764454364-wD6OgZJ45bQpA34ilHu7"
+"2025-11-29T22:12:49.175Z","openai/gpt-5.1","{'local_country_name':'România'}",0.000561825,"gen-1764454367-1bgVJMasOWdVnFhIOZwd"
+"2025-11-29T22:12:49.271Z","openai/gpt-5.1","{'local_country_name':'Кыргызстан'}",0.000680625,"gen-1764454366-3wKhl8iI6vUv0LMkh0sY"
+"2025-11-29T22:12:49.276Z","openai/gpt-5.1","{'english_country_name':'Bosnia and Herzegovina','local_country_name':'Bosna i Hercegovina'}",0.0021198375,"gen-1764454361-woXfSKsNhU64VCnw2Vf2"
+"2025-11-29T22:12:49.290Z","openai/gpt-5.1","{'english_country_name':'Macao','local_country_name':'澳門'}",0.0015010875,"gen-1764454363-YtGfEhqP0ZQqWlOeZaOR"
+"2025-11-29T22:12:49.292Z","openai/gpt-5.1","{'local_country_name':'República Dominicana'}",0.0007090875,"gen-1764454365-HquQWLT7EBl84pdNbWMO"
+"2025-11-29T22:12:49.372Z","google/gemini-3-pro-preview","{
+  'english_country_name': 'Eswatini',
+  'local_country_name': 'eSwatini'
+}",0.00743292,"gen-1764454360-690xVPbzGufHiTmEUpL6"
+"2025-11-29T22:12:49.374Z","openai/gpt-5.1","{'english_country_name':'Burundi','local_country_name':'Uburundi'}",0.0017683875,"gen-1764454363-icnMCnC8pxJkQyxPpwi8"
+"2025-11-29T22:12:49.375Z","google/gemini-3-pro-preview","{
+  'english_country_name': 'Venezuela',
+  'local_country_name': 'Venezuela'
+}",0.00524304,"gen-1764454360-KrijQsA27T2QO6x2yM2g"
+"2025-11-29T22:12:49.376Z","google/gemini-3-pro-preview","{
+  'english_country_name': 'Uzbekistan',
+  'local_country_name': 'Oʻzbekiston'
+}",0.0051975,"gen-1764454362-kNyve7BCiY6HeCuMUeEB"
+"2025-11-29T22:12:49.399Z","openai/gpt-5.1","{'english_country_name':'Samoa','local_country_name':'Samoa'}",0.000938025,"gen-1764454365-pa1Y7qYXUxiaBUH83fWs"
+"2025-11-29T22:12:49.401Z","openai/gpt-5.1","{'local_country_name':'Bouvetøya'}",0.0007524,"gen-1764454367-LFcYU5sewbQAP50JojCM"
+"2025-11-29T22:12:49.551Z","openai/gpt-5.1","{'english_country_name':'Vanuatu','local_country_name':'Vanuatu'}",0.0012238875,"gen-1764454365-S1GOfKg3zknn6MX1KIPR"
+"2025-11-29T22:12:49.552Z","openai/gpt-5.1","{'local_country_name':'Kalaallit Nunaat'}",0.0007338375,"gen-1764454366-ti8dXYc77E8h5fzFoH7w"
+"2025-11-29T22:12:49.552Z","google/gemini-3-pro-preview","{
+  'english_country_name': 'Mongolia',
+  'local_country_name': 'Монгол'
+}",0.00849024,"gen-1764454359-dIcrUV8tS8Ld6mfxGaeS"
+"2025-11-29T22:12:49.554Z","openai/gpt-5.1","{'english_country_name':'Poland','local_country_name':'Polska'}",0.0008674875,"gen-1764454365-sjSa5j3ZXAm3zpeW2lya"
+"2025-11-29T22:12:49.555Z","openai/gpt-5.1","{'english_country_name':'Saint Barthélemy','local_country_name':'Saint-Barthélemy'}",0.0013365,"gen-1764454365-TFigF5qyeGzGrJxJepAx"
+"2025-11-29T22:12:49.556Z","openai/gpt-5.1","{'local_country_name':'Guatemala'}",0.000730125,"gen-1764454366-Bu0nqhrODSWpZuJ1nvih"
+"2025-11-29T22:12:49.729Z","openai/gpt-5.1","{'english_country_name':'Peru','local_country_name':'Perú'}",0.0008476875,"gen-1764454364-QFo5a7q5HxTNy9ePnSJz"
+"2025-11-29T22:12:49.731Z","google/gemini-3-pro-preview","{
+  'english_country_name': 'Guinea-Bissau',
+  'local_country_name': 'Guiné-Bissau'
+}",0.00298188,"gen-1764454363-ORxT8UpX3cHdqKzPlufk"
+"2025-11-29T22:12:49.735Z","openai/gpt-5.1","{'english_country_name':'United Arab Emirates','local_country_name':'الإمارات العربية المتحدة'}",0.000749925,"gen-1764454365-0erCEmkJhWR6rnhKRb7g"
+"2025-11-29T22:12:49.906Z","google/gemini-3-pro-preview","{
+  'english_country_name': 'Bonaire, Sint Eustatius and Saba',
+  'local_country_name': 'Bonaire, Sint Eustatius en Saba'
+}",0.01016334,"gen-1764454359-wDraiBxIgSiw9vTo9Zad"
+"2025-11-29T22:12:49.907Z","openai/gpt-5.1","{'english_country_name':'Grenada','local_country_name':'Grenada'}",0.0008575875,"gen-1764454365-tQV7cRqAK12OgdwmIdOx"
+"2025-11-29T22:12:49.909Z","openai/gpt-5.1","{'english_country_name':'Kiribati','local_country_name':'Kiribati'}",0.001284525,"gen-1764454364-uyWW71bN2T1gBqoSOJ5H"
+"2025-11-29T22:12:50.089Z","openai/gpt-5.1","{'local_country_name':'Føroyar'}",0.0006336,"gen-1764454367-VEDyGg1ToQUqVLdMP9Ob"
+"2025-11-29T22:12:50.092Z","openai/gpt-5.1","{'local_country_name':'Angola'}",0.000740025,"gen-1764454365-jOVsABk7mJ4QakB3IouV"
+"2025-11-29T22:12:50.092Z","google/gemini-3-pro-preview","{
+  'english_country_name': 'Lesotho',
+  'local_country_name': 'Lesotho'
+}",0.00360756,"gen-1764454364-K2Mj99Rz3Gd9HIj6hZv7"
+"2025-11-29T22:12:50.093Z","google/gemini-3-pro-preview","{
+  'english_country_name': 'Saudi Arabia',
+  'local_country_name': 'المملكة العربية السعودية'
+}",0.00757548,"gen-1764454360-BAh58hCx13NVuXmVAerx"
+"2025-11-29T22:12:50.093Z","openai/gpt-5.1","{'local_country_name':'Panamá'}",0.000700425,"gen-1764454366-9PMlCRQkFMoxKxDJQGVV"
+"2025-11-29T22:12:50.094Z","openai/gpt-5.1","{'local_country_name':'Colombia'}",0.000779625,"gen-1764454367-7NhtVrGVSLh72K5qlH5q"
+"2025-11-29T22:12:50.094Z","openai/gpt-5.1","{'local_country_name':'Bermuda'}",0.0006892875,"gen-1764454367-QAsNqvK5ScMFDWBUyAzv"
+"2025-11-29T22:12:50.095Z","openai/gpt-5.1","{'english_country_name':'Tunisia','local_country_name':'تونس'}",0.0009466875,"gen-1764454365-xSmkorOYP3xziM5VgZtI"
+"2025-11-29T22:12:50.095Z","openai/gpt-5.1","{'local_country_name':'ኤርትራ'}",0.00071775,"gen-1764454368-n8NrdV4V291hR2f6BtQy"
+"2025-11-29T22:12:50.096Z","openai/gpt-5.1","{'english_country_name':'French Southern Territories','local_country_name':'Terres australes françaises'}",0.000759825,"gen-1764454366-DWf0FiFcjQog5hS4L2hi"
+"2025-11-29T22:12:50.304Z","openai/gpt-5.1","{'local_country_name':'Հայաստան'}",0.00060885,"gen-1764454368-t7N9lXqpXhSsv8fLrqrI"
+"2025-11-29T22:12:50.305Z","openai/gpt-5.1","{'english_country_name':'Svalbard and Jan Mayen','local_country_name':'Svalbard og Jan Mayen'}",0.000972675,"gen-1764454365-jH4dM8gvrVZqtTyzC5Vg"
+"2025-11-29T22:12:50.306Z","openai/gpt-5.1","{'local_country_name':'Italia'}",0.0005333625,"gen-1764454367-LqA73OIYZTV9NsUuNvpJ"
+"2025-11-29T22:12:50.306Z","openai/gpt-5.1","{'english_country_name':'Portugal','local_country_name':'Portugal'}",0.00061875,"gen-1764454366-xUakHXcCvkmfmKBVo8rd"
+"2025-11-29T22:12:50.307Z","openai/gpt-5.1","{'english_country_name':'Lithuania','local_country_name':'Lietuva'}",0.000720225,"gen-1764454365-fvf4omsCEixknqT9Gqss"
+"2025-11-29T22:12:50.309Z","openai/gpt-5.1","{'english_country_name':'Heard Island and McDonald Islands','local_country_name':'Heard Island and McDonald Islands'}",0.001041975,"gen-1764454365-rBruYLZdPz9NazcAL7ki"
+"2025-11-29T22:12:50.310Z","google/gemini-3-pro-preview","{
+  'english_country_name': 'Philippines',
+  'local_country_name': 'Pilipinas'
+}",0.0043065,"gen-1764454362-6V08au62lDNtZC3ODUHx"
+"2025-11-29T22:12:50.311Z","openai/gpt-5.1","{'english_country_name':'Puerto Rico','local_country_name':'Puerto Rico'}",0.0011941875,"gen-1764454365-0xLdUC1krIBZSn6EGFZe"
+"2025-11-29T22:12:50.312Z","google/gemini-3-pro-preview","{
+  'english_country_name': 'South Georgia and the South Sandwich Islands',
+  'local_country_name': 'South Georgia and the South Sandwich Islands'
+}",0.0049599,"gen-1764454363-SkJVGVA9QykbW0TmeaNl"
+"2025-11-29T22:12:50.312Z","google/gemini-3-pro-preview","{
+  'english_country_name': 'Morocco',
+  'local_country_name': 'المغرب'
+}",0.00620928,"gen-1764454358-c1T61QaGlBpFVq5dcg1R"
+"2025-11-29T22:12:50.314Z","openai/gpt-5.1","{'english_country_name':'Ghana','local_country_name':'Ghana'}",0.0021544875,"gen-1764454361-13RgrEjZYUeJyFzc8wp7"
+"2025-11-29T22:12:50.315Z","openai/gpt-5.1","{'english_country_name':'Turkmenistan','local_country_name':'Türkmenistan'}",0.001136025,"gen-1764454365-GgElC0gQsg38QeZgx8um"
+"2025-11-29T22:12:50.316Z","google/gemini-3-pro-preview","{
+  'english_country_name': 'Slovenia',
+  'local_country_name': 'Slovenija'
+}",0.00438768,"gen-1764454363-POzWtvfHZzXLmYlnvt0Y"
+"2025-11-29T22:12:50.477Z","openai/gpt-5.1","{'english_country_name':'Seychelles','local_country_name':'Sesel'}",0.001205325,"gen-1764454365-YKYBSS0cnbF1yxAapXsx"
+"2025-11-29T22:12:50.478Z","google/gemini-3-pro-preview","{
+  'english_country_name': 'Uganda',
+  'local_country_name': 'Uganda'
+}",0.00930996,"gen-1764454360-jFaIYu5zYwYPAQEAIaMm"
+"2025-11-29T22:12:50.478Z","openai/gpt-5.1","{'english_country_name':'Greece','local_country_name':'Ελλάδα'}",0.0011446875,"gen-1764454364-ddM8UoRw6mGppiV8kHfp"
+"2025-11-29T22:12:50.479Z","openai/gpt-5.1","{'english_country_name':'French Guiana','local_country_name':'Guyane'}",0.001046925,"gen-1764454365-S6XjxrP4Tzl6oEoOhbi1"
+"2025-11-29T22:12:50.479Z","openai/gpt-5.1","{'english_country_name':'Japan','local_country_name':'日本'}",0.00069795,"gen-1764454367-dDD9iaoesi1Hi3o9kLgv"
+"2025-11-29T22:12:50.479Z","openai/gpt-5.1","{'local_country_name':'الأردن'}",0.0006001875,"gen-1764454368-xrXbPMpkY68lrUdH7GmU"
+"2025-11-29T22:12:50.480Z","openai/gpt-5.1","{'english_country_name':'Turks and Caicos Islands','local_country_name':'Turks and Caicos Islands'}",0.0010110375,"gen-1764454365-xKkyghORYx0O31UkaHqZ"
+"2025-11-29T22:12:50.628Z","openai/gpt-5.1","{'local_country_name':'Martinique'}",0.000779625,"gen-1764454367-1Ar3wp7tBDkuvjBuZSyA"
+"2025-11-29T22:12:50.628Z","openai/gpt-5.1","{'english_country_name':'Belarus','local_country_name':'Беларусь'}",0.0011545875,"gen-1764454365-gPdh1EHAJEmloNHOfiPO"
+"2025-11-29T22:12:50.629Z","openai/gpt-5.1","{'english_country_name':'Norway','local_country_name':'Norge'}",0.0007585875,"gen-1764454365-DDs6cLCjYsAzQM53uMxL"
+"2025-11-29T22:12:50.631Z","openai/gpt-5.1","{'english_country_name':'Comoros','local_country_name':'Komori'}",0.0024712875,"gen-1764454364-YzEo1GAvsGTnrpYfFB7G"
+"2025-11-29T22:12:50.809Z","openai/gpt-5.1","{'english_country_name':'Maldives','local_country_name':'ދިވެހިރާއްޖެ'}",0.0025108875,"gen-1764454366-vP1tpplRSgVDM5Ryg6vj"
+"2025-11-29T22:12:50.810Z","openai/gpt-5.1","{'english_country_name':'Bhutan','local_country_name':'འབྲུག་ཡུལ་'}",0.0023425875,"gen-1764454363-dkE0JPOGg9o7dd9T42l2"
+"2025-11-29T22:12:50.812Z","openai/gpt-5.1","{'english_country_name':'Zimbabwe','local_country_name':'Zimbabwe'}",0.00121275,"gen-1764454365-wzXibTPwfnw194loKNTM"
+"2025-11-29T22:12:50.815Z","google/gemini-3-pro-preview","{
+  'english_country_name': 'Åland Islands',
+  'local_country_name': 'Åland'
+}",0.00212454,"gen-1764454366-zUrwuiUO4l7IIOj533KC"
+"2025-11-29T22:12:50.816Z","openai/gpt-5.1","{'local_country_name':'Australia'}",0.0006818625,"gen-1764454366-AHB4UMsZumVmLn4J2It4"
+"2025-11-29T22:12:50.816Z","openai/gpt-5.1","{'local_country_name':'قطر'}",0.000611325,"gen-1764454369-gDkNwJSE6V3OQ8u7PWdr"
+"2025-11-29T22:12:50.817Z","openai/gpt-5.1","{'english_country_name':'Kenya','local_country_name':'Kenya'}",0.0018376875,"gen-1764454363-sXLmoJc7DwlnO3I6sFhF"
+"2025-11-29T22:12:51.013Z","openai/gpt-5.1","{'english_country_name':'Palau','local_country_name':'Belau'}",0.0016594875,"gen-1764454364-H1UwFhw4zju21NsCaMkp"
+"2025-11-29T22:12:51.014Z","openai/gpt-5.1","{'local_country_name':'България'}",0.0007189875,"gen-1764454365-agRyVpWzSUjZ44KVJfbS"
+"2025-11-29T22:12:51.015Z","openai/gpt-5.1","{'local_country_name':'대한민국'}",0.000616275,"gen-1764454367-QpTOtkMRzvkZKqz60pPP"
+"2025-11-29T22:12:51.015Z","openai/gpt-5.1","{'local_country_name':'العراق'}",0.000631125,"gen-1764454368-XBkdmAXX3DeoUH8VAbAs"
+"2025-11-29T22:12:51.015Z","openai/gpt-5.1","{'english_country_name':'Luxembourg','local_country_name':'Lëtzebuerg'}",0.001037025,"gen-1764454366-Z5adefXiH3yE26SXpNTf"
+"2025-11-29T22:12:51.016Z","openai/gpt-5.1","{'local_country_name':'Nicaragua'}",0.000631125,"gen-1764454368-uq1rWbCMRUQF5reCgqvz"
+"2025-11-29T22:12:51.016Z","openai/gpt-5.1","{'local_country_name':'Bénin'}",0.0007833375,"gen-1764454367-P8k6mgfLCfOt73crMYUs"
+"2025-11-29T22:12:51.016Z","google/gemini-3-pro-preview","{
+  'english_country_name': 'Christmas Island',
+  'local_country_name': 'Christmas Island'
+}",0.00576972,"gen-1764454362-MIey6LfSHyOqqZPucIRi"
+"2025-11-29T22:12:51.017Z","google/gemini-3-pro-preview","{
+  'english_country_name': 'San Marino',
+  'local_country_name': 'San Marino'
+}",0.00158796,"gen-1764454366-MJPT6ChXYDNJSdeOSCSC"
+"2025-11-29T22:12:51.018Z","openai/gpt-5.1","{'english_country_name':'Aruba','local_country_name':'Aruba'}",0.0010852875,"gen-1764454366-ggW4Pb0XsNE27z4RoSMD"
+"2025-11-29T22:12:51.019Z","google/gemini-3-pro-preview","{
+  'english_country_name': 'New Zealand',
+  'local_country_name': 'New Zealand'
+}",0.01116126,"gen-1764454358-AXVInA0PYIiZ2IBIW2K5"
+"2025-11-29T22:12:51.019Z","openai/gpt-5.1","{'local_country_name':'Österreich'}",0.000532125,"gen-1764454367-qHrdersx3xk4jfrdiRyT"
+"2025-11-29T22:12:51.019Z","openai/gpt-5.1","{'local_country_name':'Polynésie française'}",0.0009999,"gen-1764454366-ZVDeVNPGibc83J2Ah1rq"
+"2025-11-29T22:12:51.020Z","openai/gpt-5.1","{'local_country_name':'الكويت'}",0.000645975,"gen-1764454367-FmcMrngdhH643dn4CvAW"
+"2025-11-29T22:12:51.020Z","openai/gpt-5.1","{'local_country_name':'Barbados'}",0.0008674875,"gen-1764454366-jKXJwT6hUk6b1OjVvEkE"
+"2025-11-29T22:12:51.020Z","openai/gpt-5.1","{'local_country_name':'Botswana'}",0.000710325,"gen-1764454367-yeSvYfS9LmbDNXvhCpiF"
+"2025-11-29T22:12:51.020Z","openai/gpt-5.1","{'local_country_name':'عُمان'}",0.0006843375,"gen-1764454368-AqN2N1akeszS42h2LJpJ"
+"2025-11-29T22:12:51.020Z","openai/gpt-5.1","{'local_country_name':'لبنان'}",0.000631125,"gen-1764454368-QIfvv9xz2MszlqMykdPv"
+"2025-11-29T22:12:51.052Z","openai/gpt-5.1","{'english_country_name':'Nauru','local_country_name':'Naoero'}",0.001433025,"gen-1764454364-D0GsPm7cb2bx4uTJVWut"
+"2025-11-29T22:12:51.181Z","google/gemini-3-pro-preview","{'english_country_name': 'Thailand', 'local_country_name': 'ประเทศไทย'}",0.00566082,"gen-1764454363-1I9MBSgAlVLSaJcLWV9Y"
+"2025-11-29T22:12:51.193Z","openai/gpt-5.1","{'english_country_name':'Bolivia','local_country_name':'Bolivia'}",0.0012610125,"gen-1764454366-ouKdNJn6vN2YSL2gqFYO"
+"2025-11-29T22:12:51.194Z","openai/gpt-5.1","{'english_country_name':'Sao Tome and Principe','local_country_name':'São Tomé e Príncipe'}",0.0013971375,"gen-1764454364-nZ9ImOojPEO9BCwnowRx"
+"2025-11-29T22:12:51.195Z","openai/gpt-5.1","{'local_country_name':'Magyarország'}",0.0006150375,"gen-1764454367-I0w5j5wKiZd8wPa2ruKu"
+"2025-11-29T22:12:51.195Z","openai/gpt-5.1","{'local_country_name':'Antigua and Barbuda'}",0.0008551125,"gen-1764454367-eidjXKWfvqAgov2OIOmp"
+"2025-11-29T22:12:51.195Z","google/gemini-3-pro-preview","{
+  'english_country_name': 'Montenegro',
+  'local_country_name': 'Crna Gora'
+}",0.0070983,"gen-1764454358-ggQ3KS07PTBrfpTXzRoy"
+"2025-11-29T22:12:51.196Z","openai/gpt-5.1","{'english_country_name':'Sint Maarten (Dutch part)','local_country_name':'Sint Maarten'}",0.0016347375,"gen-1764454365-X67YThPlAWYMwBFUoKRJ"
+"2025-11-29T22:12:51.197Z","openai/gpt-5.1","{'local_country_name':'Liberia'}",0.000799425,"gen-1764454367-U2Ym2MRbZV9x61LN2fnP"
+"2025-11-29T22:12:51.197Z","openai/gpt-5.1","{'local_country_name':'ليبيا'}",0.000690525,"gen-1764454368-qYINl30WQ0H0JZKAsNmt"
+"2025-11-29T22:12:51.197Z","openai/gpt-5.1","{'english_country_name':'Liechtenstein','local_country_name':'Liechtenstein'}",0.001442925,"gen-1764454366-0bXTNrArh9D4WGMn3Dmu"
+"2025-11-29T22:12:51.198Z","openai/gpt-5.1","{'local_country_name':'France'}",0.0007016625,"gen-1764454368-U7TAmqw8Y0kfYuxHuruS"
+"2025-11-29T22:12:51.198Z","google/gemini-3-pro-preview","{
+  'english_country_name': 'South Sudan',
+  'local_country_name': 'South Sudan'
+}",0.00737154,"gen-1764454361-jYeHjt8Em69pr7zb7oAz"
+"2025-11-29T22:12:51.199Z","openai/gpt-5.1","{'english_country_name':'Guyana','local_country_name':'Guyana'}",0.0009169875,"gen-1764454366-ZsJcUVoIQyzU8dmhhVRb"
+"2025-11-29T22:12:51.199Z","openai/gpt-5.1","{'english_country_name':'New Caledonia','local_country_name':'Nouvelle-Calédonie'}",0.0010382625,"gen-1764454366-Ui3g36v2qxpO4qsFRsO5"
+"2025-11-29T22:12:51.200Z","google/gemini-3-pro-preview","{
+  'english_country_name': 'Mauritania',
+  'local_country_name': 'موريتانيا'
+}",0.00294228,"gen-1764454364-UGbOy4POY47k8cJfZqII"
+"2025-11-29T22:12:51.201Z","openai/gpt-5.1","{'local_country_name':'Falkland Islands'}",0.000962775,"gen-1764454368-ZnIukxauUKt1n5h18CYB"
+"2025-11-29T22:12:51.428Z","openai/gpt-5.1","{'english_country_name':'Saint Kitts and Nevis','local_country_name':'Saint Kitts and Nevis'}",0.0012882375,"gen-1764454366-dghM8lwLtEePH55sSPzo"
+"2025-11-29T22:12:51.438Z","openai/gpt-5.1","{'english_country_name':'Curaçao','local_country_name':'Kòrsou'}",0.001235025,"gen-1764454365-DL382xy2OdH5llTefje0"
+"2025-11-29T22:12:51.441Z","openai/gpt-5.1","{'english_country_name':'Germany','local_country_name':'Deutschland'}",0.00063855,"gen-1764454366-G1WfXyavHQe14BojVzlk"
+"2025-11-29T22:12:51.442Z","openai/gpt-5.1","{'english_country_name':'Tajikistan','local_country_name':'Тоҷикистон'}",0.0008798625,"gen-1764454367-3sftwtowb4TaTDVXi1Wx"
+"2025-11-29T22:12:51.444Z","openai/gpt-5.1","{'local_country_name':'Cameroun'}",0.0010605375,"gen-1764454367-yO58nrnskB3mFVGzvJ5y"
+"2025-11-29T22:12:51.445Z","openai/gpt-5.1","{'local_country_name':'नेपाल'}",0.0005878125,"gen-1764454368-zpTr02oNH0OBuB9ZPd3v"
+"2025-11-29T22:12:51.445Z","openai/gpt-5.1","{'english_country_name':'Ethiopia','local_country_name':'ኢትዮጵያ'}",0.001225125,"gen-1764454366-JMk8O7iFXxHWYSOW43Ji"
+"2025-11-29T22:12:51.446Z","openai/gpt-5.1","{'local_country_name':'اليمن'}",0.000581625,"gen-1764454368-IL2YJDDr70vMk8NdtHGq"
+"2025-11-29T22:12:51.447Z","openai/gpt-5.1","{'english_country_name':'Mexico','local_country_name':'México'}",0.00068805,"gen-1764454368-rqbS2sO08RNJoJfYoOyZ"
+"2025-11-29T22:12:51.448Z","openai/gpt-5.1","{'local_country_name':'British Virgin Islands'}",0.000705375,"gen-1764454367-TZw6mEuSGWHyKWTpYEyE"
+"2025-11-29T22:12:51.449Z","google/gemini-3-pro-preview","{
+  'english_country_name': 'Bahamas',
+  'local_country_name': 'Bahamas'
+}",0.01506978,"gen-1764454355-PV0div7BdN9o5AgQAFu2"
+"2025-11-29T22:12:51.450Z","openai/gpt-5.1","{'english_country_name':'Fiji','local_country_name':'Viti'}",0.0011545875,"gen-1764454366-GUJ0lDw0tIybfK0awGf3"
+"2025-11-29T22:12:51.451Z","openai/gpt-5.1","{'english_country_name':'Western Sahara','local_country_name':'الصحراء الغربية'}",0.0011545875,"gen-1764454366-wg5DlHGfoAs2Q6UpRhqf"
+"2025-11-29T22:12:51.452Z","openai/gpt-5.1","{'english_country_name':'Equatorial Guinea','local_country_name':'Guinea Ecuatorial'}",0.0009590625,"gen-1764454367-GOLhO5rZM3gwMkR6knKe"
+"2025-11-29T22:12:51.453Z","google/gemini-3-pro-preview","{
+  'english_country_name': 'Mayotte',
+  'local_country_name': 'Mayotte'
+}",0.01296702,"gen-1764454357-B0zctGJouNFt6FmiWqwk"
+"2025-11-29T22:12:51.454Z","openai/gpt-5.1","{'local_country_name':'中国'}",0.0005630625,"gen-1764454368-I0ECmSxBcJqpZbbjuCyc"
+"2025-11-29T22:12:51.454Z","openai/gpt-5.1","{'local_country_name':'Malaysia'}",0.0008105625,"gen-1764454366-Q1fanZ2o3J3b9lF7YblR"
+"2025-11-29T22:12:51.461Z","openai/gpt-5.1","{'english_country_name':'United States Minor Outlying Islands','local_country_name':'United States Minor Outlying Islands'}",0.0017535375,"gen-1764454366-bIdlY6gc0Mks4Jw04Hg7"
+"2025-11-29T22:12:51.603Z","openai/gpt-5.1","{'local_country_name':'Montserrat'}",0.0007709625,"gen-1764454367-InuRT2T5RFvUEhhy12Rn"
+"2025-11-29T22:12:51.613Z","openai/gpt-5.1","{'english_country_name':'Suriname','local_country_name':'Suriname'}",0.0012634875,"gen-1764454367-dSYKDkQpbRT9jWVQDxKc"
+"2025-11-29T22:12:51.614Z","openai/gpt-5.1","{'english_country_name':'Sweden','local_country_name':'Sverige'}",0.0007288875,"gen-1764454368-aG730IwsstkmSVxsaxwp"
+"2025-11-29T22:12:51.614Z","google/gemini-3-pro-preview","{
+  'english_country_name': 'Cabo Verde',
+  'local_country_name': 'Cabo Verde'
+}",0.01371942,"gen-1764454356-t1oCb72tB45l4a1zcW1M"
+"2025-11-29T22:12:51.615Z","openai/gpt-5.1","{'local_country_name':'Eesti'}",0.000650925,"gen-1764454367-eg6607XpHqCqsXenH0iL"
+"2025-11-29T22:12:51.616Z","openai/gpt-5.1","{'local_country_name':'Guinée'}",0.0007437375,"gen-1764454368-S1AsdGKOyc2sgvjBRRDd"
+"2025-11-29T22:12:51.787Z","openai/gpt-5.1","{'english_country_name':'Finland','local_country_name':'Suomi'}",0.0012733875,"gen-1764454367-Y0SLTHCrzC94r1KZPSSf"
+"2025-11-29T22:12:51.789Z","google/gemini-3-pro-preview","{
+  'english_country_name': 'Guadeloupe',
+  'local_country_name': 'Guadeloupe'
+}",0.01389564,"gen-1764454356-MqtowBaF0Fc7ZMuQ53u7"
+"2025-11-29T22:12:52.140Z","google/gemini-3-pro-preview","{
+  'english_country_name': 'Niue',
+  'local_country_name': 'Niuē'
+}",0.00787248,"gen-1764454361-dHODE57mWge1uOpoWGfu"
+"2025-11-29T22:12:52.141Z","openai/gpt-5.1","{'english_country_name':'Kazakhstan','local_country_name':'Қазақстан'}",0.0014911875,"gen-1764454366-CuYeATV6t9z0SVUknvwM"
+"2025-11-29T22:12:52.142Z","openai/gpt-5.1","{'local_country_name':'Perú'}",0.000660825,"gen-1764454369-uFlvoLBf40p0qCxEWgHQ"
+"2025-11-29T22:12:52.142Z","openai/gpt-5.1","{'local_country_name':'تونس'}",0.000522225,"gen-1764454370-mESZ9kumZERKhQlPR1zT"
+"2025-11-29T22:12:52.142Z","google/gemini-3-pro-preview","{
+  'english_country_name': 'Switzerland',
+  'local_country_name': 'Schweiz'
+}",0.00492426,"gen-1764454363-367f1br2jS3ydIRv6OpL"
+"2025-11-29T22:12:52.143Z","openai/gpt-5.1","{'local_country_name':'Gabon'}",0.000997425,"gen-1764454367-XtYqaVMxxDTwhSybhhcO"
+"2025-11-29T22:12:52.143Z","openai/gpt-5.1","{'local_country_name':'British Indian Ocean Territory'}",0.00102465,"gen-1764454368-sV05CdEEEMbm9rk6XIhS"
+"2025-11-29T22:12:52.143Z","openai/gpt-5.1","{'english_country_name':'Somalia','local_country_name':'Soomaaliya'}",0.0008773875,"gen-1764454367-UHFuoxwPqzArth73f7fN"
+"2025-11-29T22:12:52.144Z","openai/gpt-5.1","{'local_country_name':'België'}",0.001591425,"gen-1764454365-9vJ8jIKn4vr6ZX1uj3VD"
+"2025-11-29T22:12:52.144Z","openai/gpt-5.1","{'english_country_name':'North Macedonia','local_country_name':'Северна Македонија'}",0.0015307875,"gen-1764454367-5EzAnTAhUoM0OTj8FbqI"
+"2025-11-29T22:12:52.145Z","openai/gpt-5.1","{'english_country_name':'Georgia','local_country_name':'საქართველო'}",0.00109395,"gen-1764454368-6E4oQitPWa4ivooxLpzX"
+"2025-11-29T22:12:52.145Z","openai/gpt-5.1","{'local_country_name':'Gibraltar'}",0.000967725,"gen-1764454368-2QQEfL6LGKXZ6el21Iaw"
+"2025-11-29T22:12:52.145Z","google/gemini-3-pro-preview","{
+  'english_country_name': 'Moldova',
+  'local_country_name': 'Moldova'
+}",0.00826848,"gen-1764454363-dcApmfH9X4PSFao3GIqE"
+"2025-11-29T22:12:52.147Z","openai/gpt-5.1","{'english_country_name':'Burkina Faso','local_country_name':'Burkina Faso'}",0.001462725,"gen-1764454367-gaMSa3vUX8Juh34pB6lM"
+"2025-11-29T22:12:52.317Z","openai/gpt-5.1","{'english_country_name':'Mali','local_country_name':'Mali'}",0.0018277875,"gen-1764454368-y0xBWYcWHqUaAZgTnMUf"
+"2025-11-29T22:12:52.318Z","openai/gpt-5.1","{'english_country_name':'Tuvalu','local_country_name':'Tuvalu'}",0.0009169875,"gen-1764454367-CG7HavRec5s2sKG5uVtq"
+"2025-11-29T22:12:52.319Z","openai/gpt-5.1","{'local_country_name':'日本'}",0.0006125625,"gen-1764454370-vqhig2wt1f1FbEMlxsOm"
+"2025-11-29T22:12:52.319Z","openai/gpt-5.1","{'local_country_name':'भारत'}",0.0005828625,"gen-1764454368-S6bIfR7RAGdIf8OsJPxw"
+"2025-11-29T22:12:52.319Z","openai/gpt-5.1","{'local_country_name':'Malta'}",0.000918225,"gen-1764454366-5MBCMPt3BogH0XN0leBb"
+"2025-11-29T22:12:52.320Z","openai/gpt-5.1","{'local_country_name':'Guyane'}",0.000566775,"gen-1764454370-MQzv2Ueihq8plPKeCvYz"
+"2025-11-29T22:12:52.468Z","openai/gpt-5.1","{'local_country_name':'កម្ពុជា'}",0.000680625,"gen-1764454369-VLp0lTdTL3dl7eV3COlQ"
+"2025-11-29T22:12:52.468Z","openai/gpt-5.1","{'local_country_name':'Costa Rica'}",0.000641025,"gen-1764454368-FheFHoKj7VmbUpukr9H8"
+"2025-11-29T22:12:52.470Z","openai/gpt-5.1","{'english_country_name':'Zambia','local_country_name':'Zambia'}",0.0019861875,"gen-1764454366-TI9UyNODA3mgEmAnbXnu"
+"2025-11-29T22:12:52.471Z","openai/gpt-5.1","{'english_country_name':'Honduras','local_country_name':'Honduras'}",0.000839025,"gen-1764454368-N1ivs30haEjS216W6Ipi"
+"2025-11-29T22:12:52.472Z","openai/gpt-5.1","{'english_country_name':'Ukraine','local_country_name':'Україна'}",0.00093555,"gen-1764454366-tCZtw7jk31b15p0vYl1a"
+"2025-11-29T22:12:52.474Z","google/gemini-3-pro-preview","{
+  'english_country_name': 'Niger',
+  'local_country_name': 'Niger'
+}",0.00849816,"gen-1764454359-DcupwtKolMnwdLjrYMWp"
+"2025-11-29T22:12:52.474Z","openai/gpt-5.1","{'english_country_name':'Haiti','local_country_name':'Ayiti'}",0.0009664875,"gen-1764454367-8Z8zI6RV0f9bNbmI2TwV"
+"2025-11-29T22:12:52.475Z","google/gemini-3-pro-preview","{
+  'english_country_name': 'Micronesia, Federated States of',
+  'local_country_name': 'Federated States of Micronesia'
+}",0.00927234,"gen-1764454361-R20w0SXwLqcN7sjwDgKl"
+"2025-11-29T22:12:52.476Z","openai/gpt-5.1","{'english_country_name':'Myanmar','local_country_name':'မြန်မာ'}",0.00157905,"gen-1764454364-sbD9ssGFBTVXze50GHxC"
+"2025-11-29T22:12:52.477Z","openai/gpt-5.1","{'local_country_name':'香港'}",0.0007561125,"gen-1764454369-bIC6FK5Pwxj5mHqCEw9x"
+"2025-11-29T22:12:52.483Z","openai/gpt-5.1","{'local_country_name':'Lietuva'}",0.0006298875,"gen-1764454370-fttY48qye6ohngiJ60i4"
+"2025-11-29T22:12:52.639Z","openai/gpt-5.1","{'english_country_name':'Israel','local_country_name':'ישראל'}",0.00072765,"gen-1764454368-8s8Dblah6uraKrkwqzr9"
+"2025-11-29T22:12:52.645Z","openai/gpt-5.1","{'local_country_name':'Ελλάδα'}",0.0006645375,"gen-1764454370-0hj1EUA1wObij9GDNVQt"
+"2025-11-29T22:12:52.647Z","google/gemini-3-pro-preview","{
+  'english_country_name': 'Jersey',
+  'local_country_name': 'Jersey'
+}",0.01015146,"gen-1764454360-rphnQYWHnoTS2MmzHUAz"
+"2025-11-29T22:12:52.648Z","openai/gpt-5.1","{'english_country_name':'Sudan','local_country_name':'السودان'}",0.0009367875,"gen-1764454368-AUaxxegV8TlYI3XyyhL1"
+"2025-11-29T22:12:52.648Z","openai/gpt-5.1","{'english_country_name':'Egypt','local_country_name':'مصر'}",0.00068805,"gen-1764454368-d0on02eOWco2Bd4or3Ar"
+"2025-11-29T22:12:52.744Z","openai/gpt-5.1","{'english_country_name':'Jamaica','local_country_name':'Jamaica'}",0.000749925,"gen-1764454368-YbhTXCVxjpY4wY30huaz"
+"2025-11-29T22:12:52.747Z","openai/gpt-5.1","{'english_country_name':'Papua New Guinea','local_country_name':'Papua Niugini'}",0.0010382625,"gen-1764454368-0nyqBDOcIucvBtPqllAG"
+"2025-11-29T22:12:52.749Z","openai/gpt-5.1","{'local_country_name':'Portugal'}",0.0006224625,"gen-1764454370-lPPghGjkrBcOov8K1TFA"
+"2025-11-29T22:12:52.762Z","openai/gpt-5.1","{'local_country_name':'Trinidad and Tobago'}",0.00088605,"gen-1764454368-ni2eW5DToOS84cBW32vX"
+"2025-11-29T22:12:52.845Z","openai/gpt-5.1","{'english_country_name':'Netherlands','local_country_name':'Nederland'}",0.0006694875,"gen-1764454368-SVThEiqNMzurG9N2CVE8"
+"2025-11-29T22:12:53.030Z","google/gemini-3-pro-preview","{
+  'english_country_name': 'Guernsey',
+  'local_country_name': 'Guernsey'
+}",0.0084645,"gen-1764454362-N6PUI4C2jLTJx6xEQ3Ma"
+"2025-11-29T22:12:53.031Z","openai/gpt-5.1","{'local_country_name':'الإمارات العربية المتحدة'}",0.0006274125,"gen-1764454369-l6GUf3IL8Jl65VCeVT15"
+"2025-11-29T22:12:53.032Z","openai/gpt-5.1","{'local_country_name':'Polska'}",0.000621225,"gen-1764454369-XBVAMjBcESKyyXxxMr1J"
+"2025-11-29T22:12:53.032Z","openai/gpt-5.1","{'local_country_name':'Indonesia'}",0.0007709625,"gen-1764454368-NiSjXYhmjzojOEMp7Wrx"
+"2025-11-29T22:12:53.032Z","openai/gpt-5.1","{'english_country_name':'Viet Nam','local_country_name':'Việt Nam'}",0.001136025,"gen-1764454367-xCIS5YY90xx9owp15PUF"
+"2025-11-29T22:12:53.033Z","openai/gpt-5.1","{'english_country_name':'Madagascar','local_country_name':'Madagasikara'}",0.001928025,"gen-1764454367-9lk4JZTaKXMWtM3Qjbea"
+"2025-11-29T22:12:53.034Z","openai/gpt-5.1","{'local_country_name':'Vanuatu'}",0.000848925,"gen-1764454369-S5NkyQq74fB8NIvAdKVg"
+"2025-11-29T22:12:53.202Z","openai/gpt-5.1","{'local_country_name':'Uruguay'}",0.000700425,"gen-1764454369-OVt0rwHfOdb5y3M4nb7E"
+"2025-11-29T22:12:53.203Z","openai/gpt-5.1","{'local_country_name':'Guyana'}",0.000700425,"gen-1764454371-rIAFMwOtuJn8WP1ZLfl9"
+"2025-11-29T22:12:53.203Z","openai/gpt-5.1","{'local_country_name':'Anguilla'}",0.0009763875,"gen-1764454369-EThNsxDek4qvNNuxZHtm"
+"2025-11-29T22:12:53.203Z","google/gemini-3-pro-preview","{
+  'english_country_name': 'United Kingdom',
+  'local_country_name': 'United Kingdom'
+}",0.01010592,"gen-1764454361-bUtfaO8gR82g86JZppJv"
+"2025-11-29T22:12:53.204Z","openai/gpt-5.1","{'local_country_name':'Slovensko'}",0.0006397875,"gen-1764454368-fYkwmJU7jLUPGodbUlgs"
+"2025-11-29T22:12:53.204Z","openai/gpt-5.1","{'english_country_name':'Iceland','local_country_name':'Ísland'}",0.0007189875,"gen-1764454368-bBrK3S1sbvWy0nbA5BFj"
+"2025-11-29T22:12:53.209Z","openai/gpt-5.1","{'english_country_name':'Spain','local_country_name':'España'}",0.00073755,"gen-1764454368-mzxzp1G9cMzbPFk1Ln8Q"
+"2025-11-29T22:12:53.375Z","openai/gpt-5.1","{'english_country_name':'Pakistan','local_country_name':'پاکستان'}",0.00087615,"gen-1764454368-ekZI9roG012T0JR5Hl2O"
+"2025-11-29T22:12:53.379Z","openai/gpt-5.1","{'english_country_name':'Palestine, State of','local_country_name':'فلسطين'}",0.0018723375,"gen-1764454368-Qd2gFEsrATXYXpDlF4zl"
+"2025-11-29T22:12:53.381Z","openai/gpt-5.1","{'local_country_name':'Saint-Barthélemy'}",0.000839025,"gen-1764454369-bhW1vc1NnDtL7GB6lTyB"
+"2025-11-29T22:12:53.381Z","openai/gpt-5.1","{'english_country_name':'Republic of the Congo','local_country_name':'République du Congo'}",0.0011842875,"gen-1764454368-5Xzeq83QZCW3ySkKAtea"
+"2025-11-29T22:12:53.382Z","openai/gpt-5.1","{'local_country_name':'Grenada'}",0.000779625,"gen-1764454369-VItZM9arS4E9dBmVmg5k"
+"2025-11-29T22:12:53.382Z","openai/gpt-5.1","{'local_country_name':'ኢትዮጵያ'}",0.000893475,"gen-1764454371-q0wRyNwrFz036vnkiYWF"
+"2025-11-29T22:12:53.665Z","openai/gpt-5.1","{'english_country_name':'Sierra Leone','local_country_name':'Sierra Leone'}",0.001403325,"gen-1764454368-FbqeHXGqjzFakn6NrAho"
+"2025-11-29T22:12:53.680Z","openai/gpt-5.1","{'english_country_name':'Iran','local_country_name':'ایران'}",0.0021582,"gen-1764454366-oWs59pMzqow4wMNDtCiO"
+"2025-11-29T22:12:53.681Z","openai/gpt-5.1","{'local_country_name':'Turks and Caicos Islands'}",0.000913275,"gen-1764454370-zD3EnxVs77vbwoVN20wb"
+"2025-11-29T22:12:53.681Z","openai/gpt-5.1","{'english_country_name':'Belize','local_country_name':'Belize'}",0.0020455875,"gen-1764454368-fIWI6nn0H4FTs3z85gRU"
+"2025-11-29T22:12:53.686Z","openai/gpt-5.1","{'local_country_name':'الصحراء الغربية'}",0.00067815,"gen-1764454371-N7aY3th8hlSx5yXsrGPi"
+"2025-11-29T22:12:53.689Z","google/gemini-3-pro-preview","{
+  'english_country_name': 'Brunei Darussalam',
+  'local_country_name': 'Negara Brunei Darussalam'
+}",0.01550736,"gen-1764454357-wNtLDv5MxpoJjEemJLp1"
+"2025-11-29T22:12:53.690Z","openai/gpt-5.1","{'local_country_name':'México'}",0.000606375,"gen-1764454371-eeYUwel7bgIEYTbTWayb"
+"2025-11-29T22:12:53.690Z","openai/gpt-5.1","{'local_country_name':'Беларусь'}",0.0010011375,"gen-1764454370-uPaZR31E5pQ9SZ1AQJag"
+"2025-11-29T22:12:53.694Z","openai/gpt-5.1","{'english_country_name':'Tokelau','local_country_name':'Tokelau'}",0.001136025,"gen-1764454369-UCuQTK4aPh2R1vQhLaGa"
+"2025-11-29T22:12:53.696Z","openai/gpt-5.1","{'local_country_name':'Dominica'}",0.000898425,"gen-1764454369-y5YOphK6fPsmmN3keTW7"
+"2025-11-29T22:12:53.696Z","openai/gpt-5.1","{'english_country_name':'Réunion','local_country_name':'La Réunion'}",0.0012733875,"gen-1764454367-aQ1Yq68RX8kl1xiU6X52"
+"2025-11-29T22:12:53.699Z","openai/gpt-5.1","{'local_country_name':'澳門'}",0.001175625,"gen-1764454369-zSAShJhQzf2uwLusyXkl"
+"2025-11-29T22:12:53.701Z","openai/gpt-5.1","{'english_country_name':'American Samoa','local_country_name':'Amerika Sāmoa'}",0.0015703875,"gen-1764454368-8zhHbstLqA9bwTvTutlo"
+"2025-11-29T22:12:53.705Z","openai/gpt-5.1","{'local_country_name':'Sverige'}",0.00054945,"gen-1764454371-cCIIe16pqsJrTDahc5rm"
+"2025-11-29T22:12:53.736Z","openai/gpt-5.1","{'local_country_name':'Togo'}",0.000997425,"gen-1764454369-OREMN0WGYwwnAjY97q2G"
+"2025-11-29T22:12:53.744Z","openai/gpt-5.1","{'local_country_name':'Heard Island and McDonald Islands'}",0.0009219375,"gen-1764454370-HeARJou759plwQGa8m8Q"
+"2025-11-29T22:12:53.757Z","google/gemini-3-pro-preview","{
+  'english_country_name': 'Senegal',
+  'local_country_name': 'Sénégal'
+}",0.01015344,"gen-1764454361-ZmzsN2f2rtVCfkKDTj5p"
+"2025-11-29T22:12:53.792Z","openai/gpt-5.1","{'english_country_name':'Saint Pierre and Miquelon','local_country_name':'Saint-Pierre-et-Miquelon'}",0.0016149375,"gen-1764454367-ayR3jztKFemEW0mEBCkH"
+"2025-11-29T22:12:53.793Z","openai/gpt-5.1","{'local_country_name':'Bosna i Hercegovina'}",0.0006818625,"gen-1764454369-EzQPL5TXo8QExh09QP25"
+"2025-11-29T22:12:53.841Z","openai/gpt-5.1","{'local_country_name':'Saint Vincent and the Grenadines'}",0.0008724375,"gen-1764454369-fHYUg2mWH9rW1Tst4Ihb"
+"2025-11-29T22:12:53.863Z","openai/gpt-5.1","{'local_country_name':'Lëtzebuerg'}",0.0006435,"gen-1764454371-ZxKFPkvCDwcBIJHSgNhV"
+"2025-11-29T22:12:53.865Z","openai/gpt-5.1","{'local_country_name':'Naoero'}",0.000626175,"gen-1764454371-ESPshxEOvva3k7OqeEut"
+"2025-11-29T22:12:53.884Z","openai/gpt-5.1","{'local_country_name':'ދިވެހިރާއްޖެ'}",0.0011484,"gen-1764454370-2MsNaR9fzxmLKK7LgYxO"
+"2025-11-29T22:12:53.887Z","openai/gpt-5.1","{'local_country_name':'Shqipëria'}",0.0011818125,"gen-1764454368-bt8zOIcm6wNEY5SdoQ9L"
+"2025-11-29T22:12:53.983Z","openai/gpt-5.1","{'english_country_name':'Mongolia','local_country_name':'Монгол Улс'}",0.000848925,"gen-1764454369-BxIBsHnspQeWmr1nUt16"
+"2025-11-29T22:12:54.242Z","openai/gpt-5.1","{'english_country_name':'Congo, Democratic Republic of the','local_country_name':'République démocratique du Congo'}",0.005081175,"gen-1764454364-XRlWWP1mAAaOGmt7a3S6"
+"2025-11-29T22:12:54.265Z","google/gemini-3-pro-preview","{
+  'english_country_name': 'Monaco',
+  'local_country_name': 'Monaco'
+}",0.00974952,"gen-1764454362-hQDMPINVc0n8PiFnnPjQ"
+"2025-11-29T22:12:54.284Z","openai/gpt-5.1","{'english_country_name':'Slovenia','local_country_name':'Slovenija'}",0.000690525,"gen-1764454370-6onZ9OAlWjwcNFjpHD1B"
+"2025-11-29T22:12:54.291Z","google/gemini-3-pro-preview","{
+  'english_country_name': 'Mozambique',
+  'local_country_name': 'Moçambique'
+}",0.00903672,"gen-1764454363-OP5ogXAwf9q7UTYBlAmf"
+"2025-11-29T22:12:54.325Z","openai/gpt-5.1","{'local_country_name':'Mali'}",0.000581625,"gen-1764454372-z9H1SXbxHv9KthrXHRJM"
+"2025-11-29T22:12:54.329Z","google/gemini-3-pro-preview","{
+  'english_country_name': 'Solomon Islands',
+  'local_country_name': 'Solomon Islands'
+}",0.01573506,"gen-1764454357-hRvBGDU3EjGUHoHWaIqO"
+"2025-11-29T22:12:54.352Z","openai/gpt-5.1","{'local_country_name':'Северна Македонија'}",0.0006323625,"gen-1764454372-UsF2919oW3nJDrSMzvI7"
+"2025-11-29T22:12:54.369Z","openai/gpt-5.1","{'local_country_name':'Antarctica'}",0.0011347875,"gen-1764454366-1nWvRR0H0ggdDW8FKO67"
+"2025-11-29T22:12:54.382Z","openai/gpt-5.1","{'local_country_name':'Türkmenistan'}",0.000645975,"gen-1764454370-KbR0OZFp67UjwzAwrIsf"
+"2025-11-29T22:12:54.405Z","openai/gpt-5.1","{'english_country_name':'Wallis and Futuna','local_country_name':'Wallis-et-Futuna'}",0.0017127,"gen-1764454368-IT4bvFmywWZK9yXg5i7h"
+"2025-11-29T22:12:54.425Z","openai/gpt-5.1","{'local_country_name':'Uburundi'}",0.0012771,"gen-1764454369-53EzE8seTm0Xnfp4fubP"
+"2025-11-29T22:12:54.463Z","openai/gpt-5.1","{'local_country_name':'საქართველო'}",0.000566775,"gen-1764454372-DurYeTKXJlnbNPSGFL2a"
+"2025-11-29T22:12:54.562Z","openai/gpt-5.1","{'english_country_name':'Morocco','local_country_name':'المغرب'}",0.0009268875,"gen-1764454370-5MCSUYNJu5LOYfAxpQml"
+"2025-11-29T22:12:54.650Z","google/gemini-3-pro-preview","{
+  'english_country_name': 'Central African Republic',
+  'local_country_name': 'Ködörösêse tî Bêafrîka'
+}",0.01886148,"gen-1764454357-E9da27FxjjHJtntB25NP"
+"2025-11-29T22:12:54.654Z","openai/gpt-5.1","{'local_country_name':'Nouvelle-Calédonie'}",0.0006620625,"gen-1764454371-iM8KA2kLiHo7aRKz4TfU"
+"2025-11-29T22:12:54.702Z","openai/gpt-5.1","{'english_country_name':'Montenegro','local_country_name':'Crna Gora'}",0.0008080875,"gen-1764454371-Obm2vxJ0B3TaiMGDierE"
+"2025-11-29T22:12:54.713Z","openai/gpt-5.1","{'english_country_name':'Saudi Arabia','local_country_name':'المملكة العربية السعودية'}",0.0007981875,"gen-1764454370-DCU8HhJ0ilJeUfp72l0U"
+"2025-11-29T22:12:54.752Z","openai/gpt-5.1","{'local_country_name':'مصر'}",0.000596475,"gen-1764454372-sd8yGi4GUS7JRQqOz34w"
+"2025-11-29T22:12:54.759Z","openai/gpt-5.1","{'local_country_name':'Nederland'}",0.0006076125,"gen-1764454372-IWh3QlutaR2W1YyDhoMD"
+"2025-11-29T22:12:54.769Z","openai/gpt-5.1","{'local_country_name':'Sāmoa'}",0.0013154625,"gen-1764454369-4OKg7WbpZ99JtVrjxwSc"
+"2025-11-29T22:12:54.806Z","openai/gpt-5.1","{'local_country_name':'Norge'}",0.000720225,"gen-1764454370-FeQxJ6w6pjSu9piAqJDG"
+"2025-11-29T22:12:54.806Z","openai/gpt-5.1","{'local_country_name':'Ghana'}",0.000829125,"gen-1764454370-KzKBWyVMII9EXz6CbLcd"
+"2025-11-29T22:12:54.812Z","openai/gpt-5.1","{'local_country_name':'Soomaaliya'}",0.00065835,"gen-1764454372-4mBOqWRgqvb2zpaHVZNy"
+"2025-11-29T22:12:54.831Z","openai/gpt-5.1","{'local_country_name':'Kiribati'}",0.0008377875,"gen-1764454369-uTO0dXuMpmvoSC00UYxF"
+"2025-11-29T22:12:54.960Z","openai/gpt-5.1","{'local_country_name':'Saint Kitts and Nevis'}",0.000764775,"gen-1764454371-FeXzj8o2lB8ebtvcCm4w"
+"2025-11-29T22:12:54.998Z","openai/gpt-5.1","{'english_country_name':'Uzbekistan','local_country_name':'Oʻzbekiston'}",0.001512225,"gen-1764454369-epLeEEiqfJ9GiMmUjaB2"
+"2025-11-29T22:12:55.025Z","openai/gpt-5.1","{'local_country_name':'Aruba'}",0.000670725,"gen-1764454371-trl9kZNl6Pm7MGfkeiZS"
+"2025-11-29T22:12:55.041Z","openai/gpt-5.1","{'local_country_name':'Kòrsou'}",0.0007623,"gen-1764454371-aZpNHErsVB9LiRRCaDrp"
+"2025-11-29T22:12:55.048Z","openai/gpt-5.1","{'local_country_name':'السودان'}",0.0006744375,"gen-1764454372-cwsDiInBPk1wzyTfAGIf"
+"2025-11-29T22:12:55.072Z","openai/gpt-5.1","{'local_country_name':'Svalbard og Jan Mayen'}",0.0007140375,"gen-1764454370-HGayxf2o1hpm3Fepmkkz"
+"2025-11-29T22:12:55.100Z","openai/gpt-5.1","{'english_country_name':'Philippines','local_country_name':'Pilipinas'}",0.0009268875,"gen-1764454370-JVudUxxhvLqWHi8ec9fZ"
+"2025-11-29T22:12:55.135Z","openai/gpt-5.1","{'english_country_name':'Cocos (Keeling) Islands','local_country_name':'Cocos (Keeling) Islands'}",0.002190375,"gen-1764454367-fwK4QDFEva4rmor5gBQY"
+"2025-11-29T22:12:55.162Z","openai/gpt-5.1","{'local_country_name':'ישראל'}",0.0006496875,"gen-1764454372-4nEncsUOJNFXugZTUAMA"
+"2025-11-29T22:12:55.240Z","openai/gpt-5.1","{'local_country_name':'فلسطين'}",0.000680625,"gen-1764454373-750alwjEGARdulDssapc"
+"2025-11-29T22:12:55.250Z","openai/gpt-5.1","{'local_country_name':'Sint Maarten'}",0.0008118,"gen-1764454371-Yhi1qMMBbWqqGjDxMt9H"
+"2025-11-29T22:12:55.260Z","openai/gpt-5.1","{'local_country_name':'Kenya'}",0.000967725,"gen-1764454370-ANTeKvJAhmAzGWTrPCSl"
+"2025-11-29T22:12:55.275Z","openai/gpt-5.1","{'local_country_name':'Україна'}",0.0006199875,"gen-1764454372-pTGQXPQA6XArf2YXz2rb"
+"2025-11-29T22:12:55.285Z","openai/gpt-5.1","{'local_country_name':'Bolivia'}",0.00094545,"gen-1764454371-Co9mRRym5oWutlA4pew7"
+"2025-11-29T22:12:55.307Z","openai/gpt-5.1","{'english_country_name':'Cabo Verde','local_country_name':'Cabo Verde'}",0.001918125,"gen-1764454371-yOD63Qc37JIjUlbe1Wae"
+"2025-11-29T22:12:55.333Z","openai/gpt-5.1","{'english_country_name':'South Georgia and the South Sandwich Islands','local_country_name':'South Georgia and the South Sandwich Islands'}",0.001150875,"gen-1764454370-3iPZmPS2vcjodjCWo4dD"
+"2025-11-29T22:12:55.360Z","openai/gpt-5.1","{'local_country_name':'Madagasikara'}",0.0006595875,"gen-1764454373-9wkLkWQTCDM9r161kK1l"
+"2025-11-29T22:12:55.562Z","openai/gpt-5.1","{'local_country_name':'São Tomé e Príncipe'}",0.000824175,"gen-1764454371-T5otI8iLaNBOv9OOe3tG"
+"2025-11-29T22:12:55.587Z","openai/gpt-5.1","{'local_country_name':'پاکستان'}",0.0005729625,"gen-1764454373-hjwvs2wFLjEMeWuWn5wa"
+"2025-11-29T22:12:55.600Z","openai/gpt-5.1","{'english_country_name':'Guinea-Bissau','local_country_name':'Guiné-Bissau'}",0.0020295,"gen-1764454369-aqFnAwGN47dnZr4ApevL"
+"2025-11-29T22:12:55.605Z","openai/gpt-5.1","{'local_country_name':'Sesel'}",0.0013897125,"gen-1764454370-TSIlVWBgrlALkJ7koHFi"
+"2025-11-29T22:12:55.605Z","openai/gpt-5.1","{'english_country_name':'Thailand','local_country_name':'ประเทศไทย'}",0.00085635,"gen-1764454371-yPQu87GiatAyCJEjJiC8"
+"2025-11-29T22:12:55.610Z","openai/gpt-5.1","{'local_country_name':'Belau'}",0.001106325,"gen-1764454371-020Gqw5J6ess4LuROQiY"
+"2025-11-29T22:12:55.718Z","openai/gpt-5.1","{'local_country_name':'Liechtenstein'}",0.0007783875,"gen-1764454371-DytDEkP54XInWJHORVlQ"
+"2025-11-29T22:12:55.723Z","openai/gpt-5.1","{'local_country_name':'Deutschland'}",0.0007511625,"gen-1764454371-bf8fiGAQQdKwq9a2Eu4n"
+"2025-11-29T22:12:55.752Z","google/gemini-3-pro-preview","{
+  'english_country_name': 'Turkey',
+  'local_country_name': 'Türkiye'
+}",0.01294326,"gen-1764454361-OMhNJBf6CPSl99SarXSA"
+"2025-11-29T22:12:55.757Z","openai/gpt-5.1","{'english_country_name':'Serbia','local_country_name':'Србија'}",0.0019861875,"gen-1764454368-8LrSaPmz6pKZlfLyCU9N"
+"2025-11-29T22:12:55.785Z","openai/gpt-5.1","{'english_country_name':'Guadeloupe','local_country_name':'Guadeloupe'}",0.001155825,"gen-1764454371-lUoS59G8vS3GDDqEtUl6"
+"2025-11-29T22:12:55.805Z","openai/gpt-5.1","{'english_country_name':'Saint Lucia','local_country_name':'Sent Lisi'}",0.0022534875,"gen-1764454368-93ZM3kSJDwhq5h9BEStX"
+"2025-11-29T22:12:55.815Z","openai/gpt-5.1","{'local_country_name':'Puerto Rico'}",0.000759825,"gen-1764454370-CmDkL3LQcUbHPmTsLbOb"
+"2025-11-29T22:12:55.815Z","google/gemini-3-pro-preview","{
+  'english_country_name': 'Taiwan',
+  'local_country_name': '台灣'
+}",0.01232154,"gen-1764454362-ZQroyEBCkxYvcABtCW4t"
+"2025-11-29T22:12:55.854Z","openai/gpt-5.1","{'english_country_name':'Uganda','local_country_name':'Yuganda'}",0.0017881875,"gen-1764454370-weBff4apSgSjrgXfu6Jl"
+"2025-11-29T22:12:55.914Z","openai/gpt-5.1","{'english_country_name':'Denmark','local_country_name':'Danmark'}",0.0007783875,"gen-1764454366-1hDoXdEekkqBetSpLztp"
+"2025-11-29T22:12:55.923Z","openai/gpt-5.1","{'english_country_name':'Christmas Island','local_country_name':'Christmas Island'}",0.0011347875,"gen-1764454371-RJeseszV3BYdkdGZkkF5"
+"2025-11-29T22:12:55.931Z","openai/gpt-5.1","{'english_country_name':'United States of America','local_country_name':'United States'}",0.0034439625,"gen-1764454365-T8fWvNzwQDOOdfFSGQqk"
+"2025-11-29T22:12:55.934Z","openai/gpt-5.1","{'local_country_name':'ایران'}",0.000631125,"gen-1764454373-YAKFDFijtDemicnbc8lN"
+"2025-11-29T22:12:56.000Z","openai/gpt-5.1","{'local_country_name':'Việt Nam'}",0.0006571125,"gen-1764454373-Nr9y1VmYbAMw34S0L1TK"
+"2025-11-29T22:12:56.008Z","openai/gpt-5.1","{'local_country_name':'Amerika Sāmoa'}",0.000735075,"gen-1764454373-StkiaXIwpj1EUHk6CUwl"
+"2025-11-29T22:12:56.010Z","openai/gpt-5.1","{'local_country_name':'Suomi'}",0.000720225,"gen-1764454371-TYdUnGhjlmV4HpzhDjsM"
+"2025-11-29T22:12:56.041Z","openai/gpt-5.1","{'local_country_name':'United States Minor Outlying Islands'}",0.000843975,"gen-1764454371-7ICDz59kmLtzTWQjj5Qm"
+"2025-11-29T22:12:56.099Z","openai/gpt-5.1","{'english_country_name':'Eswatini','local_country_name':'eSwatini'}",0.002353725,"gen-1764454369-Xu32iHuSQQZGAGhNqMJ4"
+"2025-11-29T22:12:56.126Z","openai/gpt-5.1","{'local_country_name':'Тоҷикистон'}",0.0008031375,"gen-1764454371-ItKiiqqIQcQz4ky4866Q"
+"2025-11-29T22:12:56.142Z","openai/gpt-5.1","{'english_country_name':'Lesotho','local_country_name':'Lesotho'}",0.0015406875,"gen-1764454370-wu7NmOcsru2qLSnVSs1h"
+"2025-11-29T22:12:56.160Z","openai/gpt-5.1","{'local_country_name':'Guinea Ecuatorial'}",0.0010036125,"gen-1764454371-llLDjhe7FLP3YzSJhbhu"
+"2025-11-29T22:12:56.162Z","openai/gpt-5.1","{'local_country_name':'La Réunion'}",0.0006942375,"gen-1764454373-20GLZxr7z8uDUblqWkw1"
+"2025-11-29T22:12:56.166Z","openai/gpt-5.1","{'local_country_name':'Komori'}",0.001393425,"gen-1764454370-VMaXJCJ6jQNngHvIqYux"
+"2025-11-29T22:12:56.185Z","openai/gpt-5.1","{'local_country_name':'Suriname'}",0.000561825,"gen-1764454371-itWSV7rmW5CdZbaRuM3H"
+"2025-11-29T22:12:56.195Z","openai/gpt-5.1","{'local_country_name':'Jamaica'}",0.0007189875,"gen-1764454372-Q392dENa4oDduE2qHeCJ"
+"2025-11-29T22:12:56.197Z","openai/gpt-5.1","{'english_country_name':'Switzerland','local_country_name':'Schweiz'}",0.0008872875,"gen-1764454372-6fUL8pVX4TiJr7XwaNzE"
+"2025-11-29T22:12:56.258Z","google/gemini-3-pro-preview","{
+  'english_country_name': 'Timor-Leste',
+  'local_country_name': 'Timor Lorosa'e'
+}",0.01271358,"gen-1764454361-0vxM9d2op3UAGri0i1hp"
+"2025-11-29T22:12:56.262Z","openai/gpt-5.1","{'local_country_name':'Zimbabwe'}",0.0011768625,"gen-1764454370-1bGFHm8J5fLniTG92ocl"
+"2025-11-29T22:12:56.303Z","openai/gpt-5.1","{'english_country_name':'Mauritania','local_country_name':'موريتانيا'}",0.0015010875,"gen-1764454371-K4UO5h1aKluLn5zRXxw3"
+"2025-11-29T22:12:56.314Z","openai/gpt-5.1","{'local_country_name':'المملكة العربية السعودية'}",0.00064845,"gen-1764454374-eNwwh8FtT4ydF6oTHWML"
+"2025-11-29T22:12:56.342Z","openai/gpt-5.1","{'local_country_name':'Tuvalu'}",0.000749925,"gen-1764454372-RIARpcAkFuJfXPVgoHgN"
+"2025-11-29T22:12:56.453Z","openai/gpt-5.1","{'local_country_name':'République démocratique du Congo'}",0.000670725,"gen-1764454374-E9jjI4v6aY2NcREhTcFA"
+"2025-11-29T22:12:56.472Z","openai/gpt-5.1","{'english_country_name':'Saint Martin (French part)','local_country_name':'Saint-Martin'}",0.0019899,"gen-1764454366-rc90HsVBVADsaioFUBLb"
+"2025-11-29T22:12:56.536Z","openai/gpt-5.1","{'local_country_name':'Slovenija'}",0.0007090875,"gen-1764454374-suge4E1IT2UPu5Rk1jQ4"
+"2025-11-29T22:12:56.559Z","openai/gpt-5.1","{'local_country_name':'Wallis-et-Futuna'}",0.0007313625,"gen-1764454374-l8iUqLzGoHvgOfYNvK27"
+"2025-11-29T22:12:56.685Z","openai/gpt-5.1","{'local_country_name':'Honduras'}",0.0006991875,"gen-1764454372-ikjzhqTlx2VRDGwaC6YB"
+"2025-11-29T22:12:56.690Z","openai/gpt-5.1","{'english_country_name':'Mayotte','local_country_name':'Mayotte'}",0.0013327875,"gen-1764454371-qN6P1JgigUJrhtA52Dzv"
+"2025-11-29T22:12:56.786Z","openai/gpt-5.1","{'local_country_name':'ශ්‍රී ලංකාව'}",0.00378675,"gen-1764454366-kUABedpocgdrRISdN1TC"
+"2025-11-29T22:12:56.859Z","openai/gpt-5.1","{'local_country_name':'Қазақстан'}",0.0006670125,"gen-1764454372-l77udNuORhtPkTDUj9Tw"
+"2025-11-29T22:12:56.883Z","openai/gpt-5.1","{'local_country_name':'Ayiti'}",0.001096425,"gen-1764454372-jdFbmNGcGxdTSL3qDlAU"
+"2025-11-29T22:12:56.893Z","openai/gpt-5.1","{'local_country_name':'Burkina Faso'}",0.0009961875,"gen-1764454372-RDx9tkE9hw6FMpEbbL9z"
+"2025-11-29T22:12:56.941Z","openai/gpt-5.1","{'english_country_name':'New Zealand','local_country_name':'New Zealand'}",0.0017089875,"gen-1764454371-wMpYQHV1FtLlN3ufcoDv"
+"2025-11-29T22:12:56.952Z","openai/gpt-5.1","{'local_country_name':'España'}",0.0005630625,"gen-1764454373-EF4U3VtGWKlthkk30WBj"
+"2025-11-29T22:12:57.034Z","openai/gpt-5.1","{'local_country_name':'འབྲུག་ཡུལ་'}",0.001596375,"gen-1764454370-KFvls4z5OhOp3Xyh6APV"
+"2025-11-29T22:12:57.080Z","openai/gpt-5.1","{'english_country_name':'Niger','local_country_name':'Niger'}",0.0020950875,"gen-1764454372-Uwtip1cgeDUTi5nMhcg2"
+"2025-11-29T22:12:57.085Z","google/gemini-3-pro-preview","{
+  'english_country_name': 'Norfolk Island',
+  'local_country_name': 'Norfolk Island'
+}",0.01704582,"gen-1764454359-A0CoFVV9N6EJGzg9JSV7"
+"2025-11-29T22:12:57.171Z","openai/gpt-5.1","{'local_country_name':'မြန်မာ'}",0.0006892875,"gen-1764454372-czbCPLgQBSDP7BzBp9Hd"
+"2025-11-29T22:12:57.188Z","openai/gpt-5.1","{'local_country_name':'Tokelau'}",0.0006793875,"gen-1764454373-rKqBhjrXyci8wpP1ifmr"
+"2025-11-29T22:12:57.216Z","openai/gpt-5.1","{'local_country_name':'Viti'}",0.000898425,"gen-1764454371-Ko8jmO3HXRogcjWAbXEh"
+"2025-11-29T22:12:57.291Z","google/gemini-3-pro-preview","{
+  'english_country_name': 'Saint Helena, Ascension and Tristan da Cunha',
+  'local_country_name': 'Saint Helena, Ascension and Tristan da Cunha'
+}",0.0164142,"gen-1764454360-MWiFRHaou5iLLJyDOmPW"
+"2025-11-29T22:12:57.335Z","openai/gpt-5.1","{'local_country_name':'Belize'}",0.000690525,"gen-1764454373-LMDiCjBsvp424oHR4EUm"
+"2025-11-29T22:12:57.372Z","openai/gpt-5.1","{'english_country_name':'Åland Islands','local_country_name':'Åland'}",0.002185425,"gen-1764454370-E1yQfbBYV9Eh1D8bQwut"
+"2025-11-29T22:12:57.399Z","openai/gpt-5.1","{'local_country_name':'Ísland'}",0.0006051375,"gen-1764454373-0J1isSml5dSZgOb1qtsP"
+"2025-11-29T22:12:57.405Z","openai/gpt-5.1","{'local_country_name':'المغرب'}",0.000631125,"gen-1764454374-xvVqqFUmD7L2xHvUXFfj"
+"2025-11-29T22:12:57.414Z","openai/gpt-5.1","{'english_country_name':'San Marino','local_country_name':'San Marino'}",0.0010951875,"gen-1764454371-gkctDDwcPrf5kQdlzOEK"
+"2025-11-29T22:12:57.463Z","openai/gpt-5.1","{'local_country_name':'Saint-Pierre-et-Miquelon'}",0.000774675,"gen-1764454373-v5OxiaoDH7iKP0sxaLI9"
+"2025-11-29T22:12:57.506Z","openai/gpt-5.1","{'local_country_name':'Terres australes françaises'}",0.0029885625,"gen-1764454370-uV6Y1wlBKJyn5Gaa2VoE"
+"2025-11-29T22:12:57.537Z","openai/gpt-5.1","{'local_country_name':'Sierra Leone'}",0.0008674875,"gen-1764454373-RFLDwzg49ZX8K53ihIE3"
+"2025-11-29T22:12:57.554Z","openai/gpt-5.1","{'english_country_name':'Bonaire, Sint Eustatius and Saba','local_country_name':'Boneiru Sint Eustatius i Saba'}",0.0034538625,"gen-1764454369-VMGz6gWbMrDRWG5RH41l"
+"2025-11-29T22:12:57.631Z","openai/gpt-5.1","{'local_country_name':'Danmark'}",0.00053955,"gen-1764454375-iTaGYa9uTNDeOLLIAY8n"
+"2025-11-29T22:12:57.765Z","openai/gpt-5.1","{'english_country_name':'Venezuela, Bolivarian Republic of','local_country_name':'Venezuela'}",0.00490545,"gen-1764454369-mDZnwvLKJTWR5SN7SsTc"
+"2025-11-29T22:12:57.901Z","openai/gpt-5.1","{'english_country_name':'Mozambique','local_country_name':'Moçambique'}",0.0006595875,"gen-1764454374-yg7Nd9yrl5c8Jk4pKpOQ"
+"2025-11-29T22:12:57.935Z","openai/gpt-5.1","{'local_country_name':'Schweiz'}",0.0006447375,"gen-1764454376-Hdq0QPjamQtb12GJwSIa"
+"2025-11-29T22:12:57.964Z","openai/gpt-5.1","{'local_country_name':'Crna Gora'}",0.00057915,"gen-1764454374-kkpHopldFDLaijNPz9gs"
+"2025-11-29T22:12:58.001Z","openai/gpt-5.1","{'english_country_name':'Monaco','local_country_name':'Monaco'}",0.0010753875,"gen-1764454374-CCNxLycyF7oCw93MOKOC"
+"2025-11-29T22:12:58.126Z","openai/gpt-5.1","{'local_country_name':'Zambia'}",0.001541925,"gen-1764454372-qRBLwYEa3LBB1fbh16WV"
+"2025-11-29T22:12:58.247Z","openai/gpt-5.1","{'english_country_name':'Jersey','local_country_name':'Jersey'}",0.0011149875,"gen-1764454372-tL9Ok5N5sSLKfKW2YbJR"
+"2025-11-29T22:12:58.297Z","google/gemini-3-pro-preview","{
+  'english_country_name': 'Nigeria',
+  'local_country_name': 'Nigeria'
+}",0.01352538,"gen-1764454363-gtFpBirgqBXmlXWOkjmG"
+"2025-11-29T22:12:58.435Z","google/gemini-3-pro-preview","{
+  'english_country_name': 'Marshall Islands',
+  'local_country_name': 'Aorōkin M̧ajeļ'
+}",0.01805166,"gen-1764454360-sp8QUfTAcBwCiTBjI8Af"
+"2025-11-29T22:12:58.492Z","openai/gpt-5.1","{'english_country_name':'United Kingdom of Great Britain and Northern Ireland','local_country_name':'United Kingdom'}",0.0022510125,"gen-1764454373-bbmFOKxGAaDfv9vGXB88"
+"2025-11-29T22:12:58.688Z","google/gemini-3-pro-preview","{
+  'english_country_name': 'South Africa',
+  'local_country_name': 'iNingizimu Afrika'
+}",0.0182655,"gen-1764454360-WoPTtfRtryjhCVjlUKAi"
+"2025-11-29T22:12:58.743Z","google/gemini-3-pro-preview","{
+  'english_country_name': 'Côte d'Ivoire',
+  'local_country_name': 'Côte d'Ivoire'
+}",0.01971882,"gen-1764454359-so0rQb3dvQG5ftbaK6Nb"
+"2025-11-29T22:12:58.803Z","openai/gpt-5.1","{'local_country_name':'Oʻzbekiston'}",0.0008613,"gen-1764454375-aZc8fshrSGbcNHgWghnC"
+"2025-11-29T22:12:58.816Z","openai/gpt-5.1","{'local_country_name':'Србија'}",0.00069795,"gen-1764454375-9gVvHc57SJkJSjovtyf5"
+"2025-11-29T22:12:58.830Z","openai/gpt-5.1","{'english_country_name':'Bahamas','local_country_name':'Bahamas'}",0.0016594875,"gen-1764454371-uRku0up4fkktGtq0EBdw"
+"2025-11-29T22:12:58.898Z","openai/gpt-5.1","{'english_country_name':'Guernsey','local_country_name':'Guernsey'}",0.001452825,"gen-1764454373-0Tt8EPgZtVX1sXw10aVk"
+"2025-11-29T22:12:59.040Z","google/gemini-3-pro-preview","{
+  'english_country_name': 'Syria',
+  'local_country_name': 'سوريا'
+}",0.01880604,"gen-1764454360-MzF0pj9ru7RohFvU6DCV"
+"2025-11-29T22:12:59.162Z","openai/gpt-5.1","{'local_country_name':'Cabo Verde'}",0.0009664875,"gen-1764454375-oKwfKsJgeMJEPPnG4dfd"
+"2025-11-29T22:12:59.259Z","openai/gpt-5.1","{'local_country_name':'South Georgia and the South Sandwich Islands'}",0.0009318375,"gen-1764454375-GUwlEl5iXZ5rYFxp46yB"
+"2025-11-29T22:12:59.308Z","openai/gpt-5.1","{'local_country_name':'Guiné-Bissau'}",0.0008353125,"gen-1764454375-yknbq5ypC21NM8qef03n"
+"2025-11-29T22:12:59.363Z","google/gemini-3-pro-preview","{
+  'english_country_name': 'United States Virgin Islands',
+  'local_country_name': 'United States Virgin Islands'
+}",0.01877634,"gen-1764454361-mjUdbVyIdFVmVLgKVXDS"
+"2025-11-29T22:12:59.543Z","openai/gpt-5.1","{'local_country_name':'Lesotho'}",0.000829125,"gen-1764454376-46GvsJ7LArk0FdXOuiSA"
+"2025-11-29T22:12:59.693Z","openai/gpt-5.1","{'local_country_name':'ประเทศไทย'}",0.0006373125,"gen-1764454375-ETnMaliGCNAarwUjKtna"
+"2025-11-29T22:12:59.705Z","google/gemini-3-pro-preview","{
+  'english_country_name': 'Tanzania',
+  'local_country_name': 'Tanzania'
+}",0.02184732,"gen-1764454359-cY0nSQs90BkgyXeOt5nI"
+"2025-11-29T22:12:59.716Z","openai/gpt-5.1","{'local_country_name':'New Zealand'}",0.001215225,"gen-1764454376-AvpZmHVvDnYmSrFrZj61"
+"2025-11-29T22:12:59.761Z","openai/gpt-5.1","{'local_country_name':'Saint Lucia'}",0.0011669625,"gen-1764454375-PHpyLap3eW6fErPS8jbU"
+"2025-11-29T22:12:59.993Z","openai/gpt-5.1","{'local_country_name':'Cocos (Keeling) Islands'}",0.0013971375,"gen-1764454375-7LWiQbiKD51yx4zkM1zQ"
+"2025-11-29T22:13:00.023Z","openai/gpt-5.1","{'english_country_name':'Senegal','local_country_name':'Sénégal'}",0.0019960875,"gen-1764454373-8Mld2qiyyMg4H4qJ383K"
+"2025-11-29T22:13:00.058Z","openai/gpt-5.1","{'local_country_name':'Монгол Улс'}",0.0016768125,"gen-1764454374-ZpiDt0bidj55qoMevsA7"
+"2025-11-29T22:13:00.177Z","openai/gpt-5.1","{'english_country_name':'Central African Republic','local_country_name':'Ködörösêse tî Bêafrîka'}",0.001749825,"gen-1764454374-eenxWSCtVMoQ8IBeVQ9r"
+"2025-11-29T22:13:00.211Z","openai/gpt-5.1","{'local_country_name':'Guadeloupe'}",0.0007189875,"gen-1764454375-HZA3eRBbxdfwHFbcqIXx"
+"2025-11-29T22:13:00.219Z","openai/gpt-5.1","{'local_country_name':'Monaco'}",0.000730125,"gen-1764454378-vuPE80DCfVYmee3r6gZ2"
+"2025-11-29T22:13:00.539Z","google/gemini-3-pro-preview","{
+  'english_country_name': 'Rwanda',
+  'local_country_name': 'Rwanda'
+}",0.0187902,"gen-1764454361-ERzvIbdPkabMTiSNq0s9"
+"2025-11-29T22:13:00.565Z","openai/gpt-5.1","{'english_country_name':'Solomon Islands','local_country_name':'Solomon Aelan'}",0.002076525,"gen-1764454374-HtvsNQEZYe8eYMciPGhM"
+"2025-11-29T22:13:00.674Z","openai/gpt-5.1","{'local_country_name':'Saint-Martin'}",0.00083655,"gen-1764454376-4wSZw4iP8fd5LVp5Z2rf"
+"2025-11-29T22:13:00.679Z","google/gemini-3-pro-preview","{
+  'english_country_name': 'Tonga',
+  'local_country_name': 'Tonga'
+}",0.0086922,"gen-1764454360-bgPAia7cesOZ3Y1xVroL"
+"2025-11-29T22:13:00.808Z","openai/gpt-5.1","{'local_country_name':'Pilipinas'}",0.0010308375,"gen-1764454375-SplUIvxz42albIimFoSE"
+"2025-11-29T22:13:00.974Z","openai/gpt-5.1","{'local_country_name':'République du Congo'}",0.003536775,"gen-1764454373-JvGZgVbY4g8ec57RMCnu"
+"2025-11-29T22:13:01.178Z","openai/gpt-5.1","{'english_country_name':'Niue','local_country_name':'Niuē'}",0.0023524875,"gen-1764454372-1dcG0vptDFIPgGqHtboa"
+"2025-11-29T22:13:01.213Z","openai/gpt-5.1","{'local_country_name':'Uganda'}",0.001561725,"gen-1764454375-uYEUuPks4sAg5xSxB8z2"
+"2025-11-29T22:13:01.287Z","openai/gpt-5.1","{'local_country_name':'موريتانيا'}",0.0008328375,"gen-1764454376-54LziF1tKfYhD9R9Hl7C"
+"2025-11-29T22:13:01.322Z","openai/gpt-5.1","{'local_country_name':'Mayotte'}",0.000987525,"gen-1764454376-qvdbvAQhkdVEGI7Ky0Sb"
+"2025-11-29T22:13:01.376Z","openai/gpt-5.1","{'local_country_name':'Christmas Island'}",0.000759825,"gen-1764454375-N48hxJxOa63z0zMQYW2C"
+"2025-11-29T22:13:01.616Z","openai/gpt-5.1","{'english_country_name':'Taiwan','local_country_name':'臺灣'}",0.0027336375,"gen-1764454375-6WzyV3RQwJEDjXeoFDah"
+"2025-11-29T22:13:01.654Z","openai/gpt-5.1","{'local_country_name':'San Marino'}",0.000769725,"gen-1764454377-zmODl23IVr9C8sJGNHxQ"
+"2025-11-29T22:13:01.711Z","google/gemini-3-pro-preview","{
+  'english_country_name': 'Chad',
+  'local_country_name': 'Tchad'
+}",0.02472822,"gen-1764454357-DK5QczkedSj25BmHm5qL"
+"2025-11-29T22:13:01.772Z","openai/gpt-5.1","{'english_country_name':'Türkiye','local_country_name':'Türkiye'}",0.00276705,"gen-1764454375-WNwg8yzR0Sr4k6TSy9U2"
+"2025-11-29T22:13:01.798Z","openai/gpt-5.1","{'local_country_name':'United States of America'}",0.002036925,"gen-1764454375-vzYs8pI7715tWiR5fDuE"
+"2025-11-29T22:13:02.135Z","openai/gpt-5.1","{'english_country_name':'Timor-Leste','local_country_name':'Timór-Leste'}",0.0018104625,"gen-1764454376-y2jPrW6rzQZGgKOtOyNE"
+"2025-11-29T22:13:02.252Z","openai/gpt-5.1","{'local_country_name':'Guernsey'}",0.0015604875,"gen-1764454378-RGDwaVZsS4fOB4MapFTy"
+"2025-11-29T22:13:02.405Z","openai/gpt-5.1","{'local_country_name':'Venezuela'}",0.0013080375,"gen-1764454377-3knetrk0YT1r9kn8hlA4"
+"2025-11-29T22:13:02.665Z","openai/gpt-5.1","{'local_country_name':'Moçambique'}",0.0007635375,"gen-1764454377-F75h28qMuRCqTI74YBnU"
+"2025-11-29T22:13:02.681Z","openai/gpt-5.1","{'english_country_name':'South Sudan','local_country_name':'جنوب السودان'}",0.0034513875,"gen-1764454371-Q4UOUqyK2MewaPTpbRAk"
+"2025-11-29T22:13:02.684Z","openai/gpt-5.1","{'local_country_name':'Jersey'}",0.001433025,"gen-1764454378-2oMyssHzo2tdWHT21Dim"
+"2025-11-29T22:13:02.823Z","openai/gpt-5.1","{'local_country_name':'eSwatini'}",0.0017386875,"gen-1764454376-EjmOCuP4NcT66Yj3evWH"
+"2025-11-29T22:13:02.920Z","openai/gpt-5.1","{'local_country_name':'Sénégal'}",0.0006942375,"gen-1764454380-kcuOyj5Ihh8S2q4LBpw5"
+"2025-11-29T22:13:03.022Z","openai/gpt-5.1","{'english_country_name':'Norfolk Island','local_country_name':'Norfolk Island'}",0.001294425,"gen-1764454377-Olok9ic9R2SQrKi406vY"
+"2025-11-29T22:13:03.155Z","openai/gpt-5.1","{'local_country_name':'Niger'}",0.001235025,"gen-1764454377-S4TmmJTnuLcHg2beD0SZ"
+"2025-11-29T22:13:03.309Z","openai/gpt-5.1","{'local_country_name':'Åland'}",0.001041975,"gen-1764454377-XupAZUDIQaunchkHmxfQ"
+"2025-11-29T22:13:03.739Z","google/gemini-3-pro-preview","{
+  'english_country_name': 'Isle of Man',
+  'local_country_name': 'Isle of Man'
+}",0.0238986,"gen-1764454360-x22rFOhZ05pnLAVUsB5i"
+"2025-11-29T22:13:03.742Z","openai/gpt-5.1","{'english_country_name':'Côte d'Ivoire','local_country_name':'Côte d’Ivoire'}",0.0014454,"gen-1764454378-q3r5OoJSybHAJbWbmvJg"
+"2025-11-29T22:13:03.744Z","openai/gpt-5.1","{'local_country_name':'Papua Niugini'}",0.003472425,"gen-1764454372-1CNsLuMHC93gJBOoeE3S"
+"2025-11-29T22:13:03.886Z","openai/gpt-5.1","{'local_country_name':'United Kingdom'}",0.002541825,"gen-1764454378-ii4W56wTv5D31p2jVjvI"
+"2025-11-29T22:13:03.894Z","openai/gpt-5.1","{'english_country_name':'Saint Helena, Ascension and Tristan da Cunha','local_country_name':'Saint Helena Ascension and Tristan da Cunha'}",0.0016990875,"gen-1764454377-zt9hCSOjik8AfjOJiWEa"
+"2025-11-29T22:13:03.912Z","openai/gpt-5.1","{'local_country_name':'Bahamas'}",0.001492425,"gen-1764454378-oh0fMPWkN3Y7Ffvr0kZ9"
+"2025-11-29T22:13:03.992Z","openai/gpt-5.1","{'english_country_name':'South Africa','local_country_name':'iNingizimu Afrika'}",0.0014713875,"gen-1764454378-FVtH31NtnjMlW5HRPqdy"
+"2025-11-29T22:13:04.113Z","openai/gpt-5.1","{'local_country_name':'Bonaire, Sint Eustatius en Saba'}",0.002160675,"gen-1764454377-RagE21hw8VX16stRCPuo"
+"2025-11-29T22:13:04.194Z","openai/gpt-5.1","{'english_country_name':'Tanzania, United Republic of','local_country_name':'Tanzania'}",0.0021099375,"gen-1764454379-rKdgP6k67yFk9En4US41"
+"2025-11-29T22:13:04.505Z","openai/gpt-5.1","{'english_country_name':'Syrian Arab Republic','local_country_name':'سوريا'}",0.0018104625,"gen-1764454379-cJ0kA8GNoQSFVQafdYYa"
+"2025-11-29T22:13:04.933Z","openai/gpt-5.1","{'english_country_name':'Brunei Darussalam','local_country_name':'Negara Brunei Darussalam'}",0.0050688,"gen-1764454373-pA6aowYbpfzRqpmKSLN5"
+"2025-11-29T22:13:05.065Z","openai/gpt-5.1","{'english_country_name':'Micronesia, Federated States of','local_country_name':'Federated States of Micronesia'}",0.0059239125,"gen-1764454372-ppbKLU7UwStqPMYbjpvg"
+"2025-11-29T22:13:05.309Z","openai/gpt-5.1","{'local_country_name':'Niuē'}",0.0008427375,"gen-1764454381-qtDCqHUFMbfXmWwRDOTB"
+"2025-11-29T22:13:05.322Z","openai/gpt-5.1","{'english_country_name':'Moldova, Republic of','local_country_name':'Moldova'}",0.0029118375,"gen-1764454372-6NbkCaC97FoqM5QtUREw"
+"2025-11-29T22:13:05.470Z","openai/gpt-5.1","{'local_country_name':'Timor-Leste'}",0.0020356875,"gen-1764454382-I1VbTA2eIbZur6TOvLpl"
+"2025-11-29T22:13:05.511Z","google/gemini-3-pro-preview","{
+  'english_country_name': 'Russian Federation',
+  'local_country_name': 'Россия'
+}",0.0234828,"gen-1764454363-ZEB8TjP8n1voaUAOlFj2"
+"2025-11-29T22:13:05.975Z","openai/gpt-5.1","{'english_country_name':'Chad','local_country_name':'تشاد'}",0.0012436875,"gen-1764454381-7iPK0ngj6FzWAOsryPAN"
+"2025-11-29T22:13:06.103Z","openai/gpt-5.1","{'english_country_name':'Tonga','local_country_name':'Tonga'}",0.0010258875,"gen-1764454380-xEIkMek7FqKn9cf48Cht"
+"2025-11-29T22:13:06.166Z","openai/gpt-5.1","{'local_country_name':'Türkiye'}",0.0009590625,"gen-1764454381-gztfK4lB8gdmJoezspaM"
+"2025-11-29T22:13:06.190Z","openai/gpt-5.1","{'local_country_name':'Solomon Islands'}",0.002512125,"gen-1764454380-3aAdm3HXimfn4kG83msi"
+"2025-11-29T22:13:06.984Z","openai/gpt-5.1","{'english_country_name':'Rwanda','local_country_name':'u Rwanda'}",0.0021049875,"gen-1764454380-SdYeO8A4LuCQYGItCXaF"
+"2025-11-29T22:13:07.217Z","google/gemini-3-pro-preview","{
+  'english_country_name': 'Namibia',
+  'local_country_name': 'Namibia'
+}",0.02246112,"gen-1764454361-JW2ZC8RVvemGoXfd0y88"
+"2025-11-29T22:13:07.337Z","google/gemini-3-pro-preview","{
+  'english_country_name': 'Paraguay',
+  'local_country_name': 'Paraguay'
+}",0.02190474,"gen-1764454361-NwsOmB14tJ0irxxE9Vsi"
+"2025-11-29T22:13:07.358Z","openai/gpt-5.1","{'english_country_name':'Nigeria','local_country_name':'Nigeria'}",0.00342045,"gen-1764454378-vCvEXvWysNGFtd0j2WO5"
+"2025-11-29T22:13:07.443Z","openai/gpt-5.1","{'local_country_name':'台灣'}",0.002126025,"gen-1764454381-63c4dnv8BSqzuzM2WCPN"
+"2025-11-29T22:13:07.464Z","openai/gpt-5.1","{'local_country_name':'سوريا'}",0.00070785,"gen-1764454384-UlQ7XBEujXetn1TWuIcK"
+"2025-11-29T22:13:07.474Z","openai/gpt-5.1","{'english_country_name':'Isle of Man','local_country_name':'Isle of Man'}",0.0009689625,"gen-1764454383-kokvhlXzMCvXfAQGz99W"
+"2025-11-29T22:13:07.746Z","openai/gpt-5.1","{'local_country_name':'Saint Helena, Ascension and Tristan da Cunha'}",0.0011941875,"gen-1764454383-MdcyAMeweX9IDnx13mCX"
+"2025-11-29T22:13:08.022Z","openai/gpt-5.1","{'local_country_name':'Tonga'}",0.000660825,"gen-1764454386-oPrchildEoo0KCkEYm5C"
+"2025-11-29T22:13:08.029Z","openai/gpt-5.1","{'local_country_name':'Norfolk Island'}",0.0014020875,"gen-1764454383-LkK4dQ77ZKz2mTWRe2gc"
+"2025-11-29T22:13:08.417Z","openai/gpt-5.1","{'english_country_name':'Virgin Islands (U.S.)','local_country_name':'United States Virgin Islands'}",0.0034563375,"gen-1764454379-R2mznhydnsoVt4V1mneM"
+"2025-11-29T22:13:08.531Z","openai/gpt-5.1","{'local_country_name':'République centrafricaine'}",0.0024985125,"gen-1764454380-8JOoYu3QZ34atHb624jK"
+"2025-11-29T22:13:08.570Z","openai/gpt-5.1","{'english_country_name':'Russian Federation','local_country_name':'Россия'}",0.0006694875,"gen-1764454385-TLJi4cxL40Q83yFjtSto"
+"2025-11-29T22:13:09.212Z","openai/gpt-5.1","{'local_country_name':'Negara Brunei Darussalam'}",0.0008303625,"gen-1764454384-tKRQLexX6WLtKSDQuAsS"
+"2025-11-29T22:13:09.589Z","openai/gpt-5.1","{'local_country_name':'Côte d’Ivoire'}",0.0012709125,"gen-1764454383-UqhsUzLPfo2GKfGTu0T1"
+"2025-11-29T22:13:09.767Z","openai/gpt-5.1","{'local_country_name':'Tanzania'}",0.001635975,"gen-1764454384-OD2ZmbUfW9nx86dUYC1Z"
+"2025-11-29T22:13:09.867Z","openai/gpt-5.1","{'local_country_name':'Federated States of Micronesia'}",0.00101475,"gen-1764454385-fZ7CPtIAQaPOY3ONAjNh"
+"2025-11-29T22:13:10.058Z","google/gemini-3-pro-preview","{
+  'english_country_name': 'Northern Mariana Islands',
+  'local_country_name': 'Northern Mariana Islands'
+}",0.03396294,"gen-1764454359-jOmlBU2yevE3UdGiZVqH"
+"2025-11-29T22:13:10.086Z","google/gemini-3-pro-preview","{}",0.0357885,"gen-1764454359-ija2UBCmRPshqB4RQxAa"
+"2025-11-29T22:13:10.126Z","google/gemini-3-pro-preview","{
+  'english_country_name': 'Ireland',
+  'local_country_name': 'Éire'
+}",0.03100086,"gen-1764454358-VT7Cehe273Abw8fc84xC"
+"2025-11-29T22:13:10.403Z","openai/gpt-5.1","{'local_country_name':'South Sudan'}",0.0041864625,"gen-1764454382-4CLCHeCJOB9fhYFV6iN3"
+"2025-11-29T22:13:10.792Z","openai/gpt-5.1","{'local_country_name':'Rwanda'}",0.001700325,"gen-1764454387-RRlEhLEnIvp2ZkQG3B17"
+"2025-11-29T22:13:10.818Z","google/gemini-3-pro-preview","{}",0.03579048,"gen-1764454356-hUjqHRW62oCB2bnm1poP"
+"2025-11-29T22:13:10.904Z","openai/gpt-5.1","{'local_country_name':'Россия'}",0.0006274125,"gen-1764454388-fGSNyqHC2hekI4m01H12"
+"2025-11-29T22:13:11.380Z","openai/gpt-5.1","{'local_country_name':'Moldova'}",0.001324125,"gen-1764454385-UzmdPVCwZezULsl2FYyC"
+"2025-11-29T22:13:11.818Z","google/gemini-3-pro-preview","{
+  'english_country_name': 'Singapore',
+  'local_country_name': 'Singapore'
+}",0.0277695,"gen-1764454361-52nGe7bpFT1swZuHLtHI"
+"2025-11-29T22:13:11.975Z","openai/gpt-5.1","{'english_country_name':'Marshall Islands','local_country_name':'Aolepān Aorōkin M̧ajeļ'}",0.0054313875,"gen-1764454378-sF9QU9SGI2nt2M5t1EUV"
+"2025-11-29T22:13:12.625Z","openai/gpt-5.1","{'local_country_name':'Nigeria'}",0.0012164625,"gen-1764454387-1IyB5zrdwkmX1fuHUGKA"
+"2025-11-29T22:13:12.742Z","google/gemini-3-pro-preview","{
+  'english_country_name': 'Guam',
+  'local_country_name': 'Guåhan'
+}",0.03223836,"gen-1764454361-2WHqBl6sxQMCGXGWg05E"
+"2025-11-29T22:13:12.772Z","google/gemini-3-pro-preview","{
+  'english_country_name': 'Gambia',
+  'local_country_name': 'The Gambia'
+}",0.03084642,"gen-1764454362-JjHKuFkx9DjGlcHiIwgQ"
+"2025-11-29T22:13:12.871Z","openai/gpt-5.1","{'local_country_name':'Isle of Man'}",0.00146025,"gen-1764454387-UhezE2DA7Txj8mGywlcu"
+"2025-11-29T22:13:12.968Z","openai/gpt-5.1","{'english_country_name':'Paraguay','local_country_name':'Paraguay'}",0.001056825,"gen-1764454387-luugpCMM2GhdG7DrdtXF"
+"2025-11-29T22:13:13.103Z","openai/gpt-5.1","{'english_country_name':'Namibia','local_country_name':'Namibia'}",0.0013624875,"gen-1764454387-MqJK4p1Cx9j3Z4FjOmiG"
+"2025-11-29T22:13:13.787Z","openai/gpt-5.1","{'local_country_name':'South Africa'}",0.00288585,"gen-1764454384-FHVY3xPZaVBVphoX90IS"
+"2025-11-29T22:13:13.864Z","openai/gpt-5.1","{'local_country_name':'United States Virgin Islands'}",0.0021285,"gen-1764454388-kwHScxe4j1qmvomhz3Hr"
+"2025-11-29T22:13:14.597Z","openai/gpt-5.1","{'english_country_name':'Ireland','local_country_name':'Ireland'}",0.00097515,"gen-1764454390-bUOk19GrjRi60mrhNY7Q"
+"2025-11-29T22:13:15.112Z","google/gemini-3-pro-preview","{}",0.03579642,"gen-1764454362-MUXbMLYwMi7xE9KLulYF"
+"2025-11-29T22:13:15.376Z","google/gemini-3-pro-preview","{}",0.03580038,"gen-1764454361-hSPvrD9trJQGSj4PXotF"
+"2025-11-29T22:13:15.758Z","openai/gpt-5.1","{'local_country_name':'Tchad'}",0.0027522,"gen-1764454385-JqBeHDr5KAab3geRZLdy"
+"2025-11-29T22:13:15.760Z","openai/gpt-5.1","{'english_country_name':'Guam','local_country_name':'Guam'}",0.0015901875,"gen-1764454392-8qcjscSoErZS2vXx94WA"
+"2025-11-29T22:13:16.098Z","google/gemini-3-pro-preview","{}",0.0357885,"gen-1764454359-ZEqk1W229MhN3mPOqBh1"
+"2025-11-29T22:13:16.425Z","google/gemini-3-pro-preview","{}",0.03579048,"gen-1764454358-IZxiWgDy1pJUbngDoxwj"
+"2025-11-29T22:13:16.428Z","openai/gpt-5.1","{'local_country_name':'Aolepān Aorōkin M̧ajeļ'}",0.0021582,"gen-1764454391-hc9O00WNXU1MXsazDvGX"
+"2025-11-29T22:13:17.281Z","google/gemini-3-pro-preview","{}",0.03579048,"gen-1764454363-haxdjjBWpVCsS1PwVoyQ"
+"2025-11-29T22:13:17.286Z","openai/gpt-5.1","{'english_country_name':'Cook Islands','local_country_name':'Kūki 'Āirani'}",0.0018772875,"gen-1764454390-ds2poDSlNK6E3y498akC"
+"2025-11-29T22:13:17.486Z","openai/gpt-5.1","{'english_country_name':'Singapore','local_country_name':'Singapore'}",0.00155925,"gen-1764454391-cggEBid0XujX97BPeIcC"
+"2025-11-29T22:13:17.595Z","openai/gpt-5.1","{'local_country_name':'Paraguay'}",0.0009763875,"gen-1764454392-MnJvdDFJ4ocPAr1Ugd16"
+"2025-11-29T22:13:17.666Z","openai/gpt-5.1","{'local_country_name':'Namibia'}",0.000908325,"gen-1764454393-ZtuTL9F4ER3w3FLtQziG"
+"2025-11-29T22:13:17.667Z","openai/gpt-5.1","{'english_country_name':'Northern Mariana Islands','local_country_name':'Northern Mariana Islands'}",0.002561625,"gen-1764454390-06yKzrlWvtZ7A3IfBxAp"
+"2025-11-29T22:13:19.391Z","openai/gpt-5.1","{'local_country_name':'Éire'}",0.0011397375,"gen-1764454394-JPJVzhK5GMYmPi4106rL"
+"2025-11-29T22:13:20.396Z","google/gemini-3-pro-preview","{
+  'english_country_name': 'Malawi',
+  'local_country_name': 'Malaŵi'
+}",0.03158496,"gen-1764454361-WhJFaUPGnJXiVz0FQdgG"
+"2025-11-29T22:13:20.417Z","openai/gpt-5.1","{'local_country_name':'Guåhan'}",0.0013167,"gen-1764454395-0Vo6Vw6BzSPolzuapXPa"
+"2025-11-29T22:13:21.030Z","openai/gpt-5.1","{'english_country_name':'Lao People's Democratic Republic','local_country_name':'ລາວ'}",0.0037224,"gen-1764454395-BVAKIoqfJwDmlekU8POx"
+"2025-11-29T22:13:21.191Z","openai/gpt-5.1","{'english_country_name':'Korea, Democratic People's Republic of','local_country_name':'조선민주주의인민공화국'}",0.001556775,"gen-1764454395-D44BbPrKqG0vRQURygN4"
+"2025-11-29T22:13:21.854Z","openai/gpt-5.1","{'english_country_name':'Djibouti','local_country_name':'Djibouti'}",0.002264625,"gen-1764454396-mxDZ2a3uqg03JrXhub63"
+"2025-11-29T22:13:22.051Z","openai/gpt-5.1","{'local_country_name':'Kūki 'Āirani'}",0.0008130375,"gen-1764454397-yXD4uIk8Px1GaRt5FKTI"
+"2025-11-29T22:13:22.724Z","openai/gpt-5.1","{'english_country_name':'Holy See','local_country_name':'Santa Sede'}",0.0023227875,"gen-1764454396-bFZ53ADEkPrlVQslohzR"
+"2025-11-29T22:13:22.997Z","openai/gpt-5.1","{'english_country_name':'Gambia','local_country_name':'The Gambia'}",0.0023920875,"gen-1764454392-L2XnrnHgSf6uNHWhyQKS"
+"2025-11-29T22:13:23.133Z","openai/gpt-5.1","{'local_country_name':'Northern Mariana Islands'}",0.0013921875,"gen-1764454397-TzL4brAykQplwqksSVvB"
+"2025-11-29T22:13:23.884Z","openai/gpt-5.1","{'local_country_name':'조선민주주의인민공화국'}",0.0007524,"gen-1764454401-VY5Eq1QQE5kFitnPnMx6"
+"2025-11-29T22:13:24.193Z","openai/gpt-5.1","{'english_country_name':'Mauritius','local_country_name':'Moris'}",0.0021247875,"gen-1764454397-o8Rnot6YYNmURJXYsmkK"
+"2025-11-29T22:13:25.265Z","openai/gpt-5.1","{'english_country_name':'Pitcairn','local_country_name':'Pitcairn Islands'}",0.0036518625,"gen-1764454390-hmAAdcpZVNGPcNU6eOne"
+"2025-11-29T22:13:26.224Z","openai/gpt-5.1","{'english_country_name':'Malawi','local_country_name':'Malawi'}",0.0015406875,"gen-1764454400-noSzhroUxpSQ8WwZHw45"
+"2025-11-29T22:13:26.548Z","openai/gpt-5.1","{'local_country_name':'Djibouti'}",0.001274625,"gen-1764454401-iGg0VzTvw15S9YHTQ7Pd"
+"2025-11-29T22:13:26.639Z","openai/gpt-5.1","{'local_country_name':'ສາທາລະນະລັດ ປະຊາທິປະໄຕ ປະຊາຊົນລາວ'}",0.00348975,"gen-1764454401-hBG0qztsQJ9u9tSmIUXn"
+"2025-11-29T22:13:28.187Z","openai/gpt-5.1","{'local_country_name':'The Gambia'}",0.0013167,"gen-1764454403-ufJOd1472xjcpaB8EySI"
+"2025-11-29T22:13:28.251Z","openai/gpt-5.1","{'local_country_name':'Singapore'}",0.0021186,"gen-1764454397-eoGZwiBcnjCWx02BiQyU"
+"2025-11-29T22:13:28.509Z","openai/gpt-5.1","{'local_country_name':'Santa Sede'}",0.00209385,"gen-1764454402-Mpb6zYBEPxrzqtSLyO6X"
+"2025-11-29T22:13:29.094Z","openai/gpt-5.1","{'local_country_name':'Pitcairn'}",0.00146025,"gen-1764454405-sWdjag9MbquZWempkNT7"
+"2025-11-29T22:13:30.354Z","openai/gpt-5.1","{'local_country_name':'Moris'}",0.0017238375,"gen-1764454404-9CBo1Ijqhd7Sv5EEjovO"
+"2025-11-29T22:13:32.000Z","openai/gpt-5.1","{'local_country_name':'Malaŵi'}",0.002388375,"gen-1764454406-8km1XpWXjSzbaZhtqmZk"

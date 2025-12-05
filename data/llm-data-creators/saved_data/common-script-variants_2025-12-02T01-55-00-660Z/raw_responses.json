@@ -1,0 +1,1393 @@
+{
+  "models": [
+    {
+      "name": "GPT-5.1",
+      "model": "openai/gpt-5.1",
+      "cost": 0.0696947625,
+      "variants": [
+        {
+          "language": "Chinese",
+          "script_code": "Hans",
+          "locale_code": "zh-Hans"
+        },
+        {
+          "language": "Chinese",
+          "script_code": "Hant",
+          "locale_code": "zh-Hant"
+        },
+        {
+          "language": "Serbian",
+          "script_code": "Cyrl",
+          "locale_code": "sr-Cyrl"
+        },
+        {
+          "language": "Serbian",
+          "script_code": "Latn",
+          "locale_code": "sr-Latn"
+        },
+        {
+          "language": "Punjabi",
+          "script_code": "Guru",
+          "locale_code": "pa-Guru"
+        },
+        {
+          "language": "Punjabi",
+          "script_code": "Arab",
+          "locale_code": "pa-Arab"
+        },
+        {
+          "language": "Malay",
+          "script_code": "Latn",
+          "locale_code": "ms-Latn"
+        },
+        {
+          "language": "Malay (Jawi)",
+          "script_code": "Arab",
+          "locale_code": "ms-Arab"
+        },
+        {
+          "language": "Uzbek",
+          "script_code": "Latn",
+          "locale_code": "uz-Latn"
+        },
+        {
+          "language": "Uzbek",
+          "script_code": "Cyrl",
+          "locale_code": "uz-Cyrl"
+        },
+        {
+          "language": "Uzbek",
+          "script_code": "Arab",
+          "locale_code": "uz-Arab"
+        },
+        {
+          "language": "Azerbaijani",
+          "script_code": "Latn",
+          "locale_code": "az-Latn"
+        },
+        {
+          "language": "Azerbaijani",
+          "script_code": "Cyrl",
+          "locale_code": "az-Cyrl"
+        },
+        {
+          "language": "Azerbaijani",
+          "script_code": "Arab",
+          "locale_code": "az-Arab"
+        },
+        {
+          "language": "Kazakh",
+          "script_code": "Cyrl",
+          "locale_code": "kk-Cyrl"
+        },
+        {
+          "language": "Kazakh",
+          "script_code": "Latn",
+          "locale_code": "kk-Latn"
+        },
+        {
+          "language": "Kazakh",
+          "script_code": "Arab",
+          "locale_code": "kk-Arab"
+        },
+        {
+          "language": "Hausa",
+          "script_code": "Latn",
+          "locale_code": "ha-Latn"
+        },
+        {
+          "language": "Hausa (Ajami)",
+          "script_code": "Arab",
+          "locale_code": "ha-Arab"
+        },
+        {
+          "language": "Fulah / Fula / Fulani",
+          "script_code": "Latn",
+          "locale_code": "ff-Latn"
+        },
+        {
+          "language": "Fulah (Adlam)",
+          "script_code": "Adlm",
+          "locale_code": "ff-Adlm"
+        },
+        {
+          "language": "Fulah (Ajami)",
+          "script_code": "Arab",
+          "locale_code": "ff-Arab"
+        },
+        {
+          "language": "Kurdish",
+          "script_code": "Arab",
+          "locale_code": "ku-Arab"
+        },
+        {
+          "language": "Kurdish",
+          "script_code": "Latn",
+          "locale_code": "ku-Latn"
+        },
+        {
+          "language": "Kurdish",
+          "script_code": "Cyrl",
+          "locale_code": "ku-Cyrl"
+        },
+        {
+          "language": "Sindhi",
+          "script_code": "Arab",
+          "locale_code": "sd-Arab"
+        },
+        {
+          "language": "Sindhi",
+          "script_code": "Deva",
+          "locale_code": "sd-Deva"
+        },
+        {
+          "language": "Kashmiri",
+          "script_code": "Arab",
+          "locale_code": "ks-Arab"
+        },
+        {
+          "language": "Kashmiri",
+          "script_code": "Deva",
+          "locale_code": "ks-Deva"
+        },
+        {
+          "language": "Santali",
+          "script_code": "Olck",
+          "locale_code": "sat-Olck"
+        },
+        {
+          "language": "Santali",
+          "script_code": "Deva",
+          "locale_code": "sat-Deva"
+        },
+        {
+          "language": "Santali",
+          "script_code": "Latn",
+          "locale_code": "sat-Latn"
+        },
+        {
+          "language": "Uyghur",
+          "script_code": "Arab",
+          "locale_code": "ug-Arab"
+        },
+        {
+          "language": "Uyghur",
+          "script_code": "Latn",
+          "locale_code": "ug-Latn"
+        },
+        {
+          "language": "Uyghur",
+          "script_code": "Cyrl",
+          "locale_code": "ug-Cyrl"
+        },
+        {
+          "language": "Mongolian",
+          "script_code": "Cyrl",
+          "locale_code": "mn-Cyrl"
+        },
+        {
+          "language": "Mongolian (traditional)",
+          "script_code": "Mong",
+          "locale_code": "mn-Mong"
+        },
+        {
+          "language": "Tajik",
+          "script_code": "Cyrl",
+          "locale_code": "tg-Cyrl"
+        },
+        {
+          "language": "Tajik",
+          "script_code": "Arab",
+          "locale_code": "tg-Arab"
+        },
+        {
+          "language": "Kyrgyz",
+          "script_code": "Cyrl",
+          "locale_code": "ky-Cyrl"
+        },
+        {
+          "language": "Kyrgyz",
+          "script_code": "Arab",
+          "locale_code": "ky-Arab"
+        },
+        {
+          "language": "Turkmen",
+          "script_code": "Latn",
+          "locale_code": "tk-Latn"
+        },
+        {
+          "language": "Turkmen",
+          "script_code": "Arab",
+          "locale_code": "tk-Arab"
+        },
+        {
+          "language": "Turkmen",
+          "script_code": "Cyrl",
+          "locale_code": "tk-Cyrl"
+        },
+        {
+          "language": "Bosnian",
+          "script_code": "Latn",
+          "locale_code": "bs-Latn"
+        },
+        {
+          "language": "Bosnian",
+          "script_code": "Cyrl",
+          "locale_code": "bs-Cyrl"
+        },
+        {
+          "language": "Montenegrin",
+          "script_code": "Latn",
+          "locale_code": "cnr-Latn"
+        },
+        {
+          "language": "Montenegrin",
+          "script_code": "Cyrl",
+          "locale_code": "cnr-Cyrl"
+        },
+        {
+          "language": "Belarusian",
+          "script_code": "Cyrl",
+          "locale_code": "be-Cyrl"
+        },
+        {
+          "language": "Belarusian (Łacinka)",
+          "script_code": "Latn",
+          "locale_code": "be-Latn"
+        },
+        {
+          "language": "Inuktitut",
+          "script_code": "Cans",
+          "locale_code": "iu-Cans"
+        },
+        {
+          "language": "Inuktitut",
+          "script_code": "Latn",
+          "locale_code": "iu-Latn"
+        },
+        {
+          "language": "Cree",
+          "script_code": "Cans",
+          "locale_code": "cr-Cans"
+        },
+        {
+          "language": "Cree",
+          "script_code": "Latn",
+          "locale_code": "cr-Latn"
+        },
+        {
+          "language": "Ojibwe / Anishinaabemowin",
+          "script_code": "Cans",
+          "locale_code": "oj-Cans"
+        },
+        {
+          "language": "Ojibwe / Anishinaabemowin",
+          "script_code": "Latn",
+          "locale_code": "oj-Latn"
+        },
+        {
+          "language": "Wolof",
+          "script_code": "Latn",
+          "locale_code": "wo-Latn"
+        },
+        {
+          "language": "Wolof (Ajami)",
+          "script_code": "Arab",
+          "locale_code": "wo-Arab"
+        },
+        {
+          "language": "Somali",
+          "script_code": "Latn",
+          "locale_code": "so-Latn"
+        },
+        {
+          "language": "Somali (Ajami)",
+          "script_code": "Arab",
+          "locale_code": "so-Arab"
+        },
+        {
+          "language": "Mandinka / Manding (in N’Ko)",
+          "script_code": "Nkoo",
+          "locale_code": "man-Nkoo"
+        },
+        {
+          "language": "Mandinka / Manding",
+          "script_code": "Latn",
+          "locale_code": "man-Latn"
+        },
+        {
+          "language": "Konkani",
+          "script_code": "Deva",
+          "locale_code": "kok-Deva"
+        },
+        {
+          "language": "Konkani",
+          "script_code": "Latn",
+          "locale_code": "kok-Latn"
+        },
+        {
+          "language": "Konkani",
+          "script_code": "Arab",
+          "locale_code": "kok-Arab"
+        },
+        {
+          "language": "Rohingya",
+          "script_code": "Rohg",
+          "locale_code": "rhg-Rohg"
+        },
+        {
+          "language": "Rohingya",
+          "script_code": "Arab",
+          "locale_code": "rhg-Arab"
+        },
+        {
+          "language": "Rohingya",
+          "script_code": "Latn",
+          "locale_code": "rhg-Latn"
+        },
+        {
+          "language": "Vai",
+          "script_code": "Vaii",
+          "locale_code": "vai-Vaii"
+        },
+        {
+          "language": "Vai",
+          "script_code": "Latn",
+          "locale_code": "vai-Latn"
+        },
+        {
+          "language": "Syriac (Classical / Neo-Aramaic varieties)",
+          "script_code": "Syrc",
+          "locale_code": "syr-Syrc"
+        },
+        {
+          "language": "Syriac (Latin transcription)",
+          "script_code": "Latn",
+          "locale_code": "syr-Latn"
+        }
+      ]
+    },
+    {
+      "name": "Claude Opus 4.5",
+      "model": "anthropic/claude-opus-4.5",
+      "cost": 0.0527274,
+      "variants": [
+        {
+          "language": "Chinese (Simplified)",
+          "script_code": "Hans",
+          "locale_code": "zh-Hans"
+        },
+        {
+          "language": "Chinese (Traditional)",
+          "script_code": "Hant",
+          "locale_code": "zh-Hant"
+        },
+        {
+          "language": "Serbian (Cyrillic)",
+          "script_code": "Cyrl",
+          "locale_code": "sr-Cyrl"
+        },
+        {
+          "language": "Serbian (Latin)",
+          "script_code": "Latn",
+          "locale_code": "sr-Latn"
+        },
+        {
+          "language": "Uzbek (Latin)",
+          "script_code": "Latn",
+          "locale_code": "uz-Latn"
+        },
+        {
+          "language": "Uzbek (Cyrillic)",
+          "script_code": "Cyrl",
+          "locale_code": "uz-Cyrl"
+        },
+        {
+          "language": "Kazakh (Cyrillic)",
+          "script_code": "Cyrl",
+          "locale_code": "kk-Cyrl"
+        },
+        {
+          "language": "Kazakh (Latin)",
+          "script_code": "Latn",
+          "locale_code": "kk-Latn"
+        },
+        {
+          "language": "Kazakh (Arabic)",
+          "script_code": "Arab",
+          "locale_code": "kk-Arab"
+        },
+        {
+          "language": "Mongolian (Cyrillic)",
+          "script_code": "Cyrl",
+          "locale_code": "mn-Cyrl"
+        },
+        {
+          "language": "Mongolian (Traditional)",
+          "script_code": "Mong",
+          "locale_code": "mn-Mong"
+        },
+        {
+          "language": "Azerbaijani (Latin)",
+          "script_code": "Latn",
+          "locale_code": "az-Latn"
+        },
+        {
+          "language": "Azerbaijani (Cyrillic)",
+          "script_code": "Cyrl",
+          "locale_code": "az-Cyrl"
+        },
+        {
+          "language": "Azerbaijani (Arabic)",
+          "script_code": "Arab",
+          "locale_code": "az-Arab"
+        },
+        {
+          "language": "Bosnian (Latin)",
+          "script_code": "Latn",
+          "locale_code": "bs-Latn"
+        },
+        {
+          "language": "Bosnian (Cyrillic)",
+          "script_code": "Cyrl",
+          "locale_code": "bs-Cyrl"
+        },
+        {
+          "language": "Tajik (Cyrillic)",
+          "script_code": "Cyrl",
+          "locale_code": "tg-Cyrl"
+        },
+        {
+          "language": "Tajik (Latin)",
+          "script_code": "Latn",
+          "locale_code": "tg-Latn"
+        },
+        {
+          "language": "Tajik (Arabic)",
+          "script_code": "Arab",
+          "locale_code": "tg-Arab"
+        },
+        {
+          "language": "Turkmen (Latin)",
+          "script_code": "Latn",
+          "locale_code": "tk-Latn"
+        },
+        {
+          "language": "Turkmen (Cyrillic)",
+          "script_code": "Cyrl",
+          "locale_code": "tk-Cyrl"
+        },
+        {
+          "language": "Kurdish (Latin)",
+          "script_code": "Latn",
+          "locale_code": "ku-Latn"
+        },
+        {
+          "language": "Kurdish (Arabic)",
+          "script_code": "Arab",
+          "locale_code": "ku-Arab"
+        },
+        {
+          "language": "Punjabi (Gurmukhi)",
+          "script_code": "Guru",
+          "locale_code": "pa-Guru"
+        },
+        {
+          "language": "Punjabi (Arabic/Shahmukhi)",
+          "script_code": "Arab",
+          "locale_code": "pa-Arab"
+        },
+        {
+          "language": "Sindhi (Arabic)",
+          "script_code": "Arab",
+          "locale_code": "sd-Arab"
+        },
+        {
+          "language": "Sindhi (Devanagari)",
+          "script_code": "Deva",
+          "locale_code": "sd-Deva"
+        },
+        {
+          "language": "Konkani (Devanagari)",
+          "script_code": "Deva",
+          "locale_code": "kok-Deva"
+        },
+        {
+          "language": "Konkani (Latin)",
+          "script_code": "Latn",
+          "locale_code": "kok-Latn"
+        },
+        {
+          "language": "Kashmiri (Arabic)",
+          "script_code": "Arab",
+          "locale_code": "ks-Arab"
+        },
+        {
+          "language": "Kashmiri (Devanagari)",
+          "script_code": "Deva",
+          "locale_code": "ks-Deva"
+        },
+        {
+          "language": "Japanese (Kanji)",
+          "script_code": "Jpan",
+          "locale_code": "ja-Jpan"
+        },
+        {
+          "language": "Japanese (Hiragana)",
+          "script_code": "Hira",
+          "locale_code": "ja-Hira"
+        },
+        {
+          "language": "Japanese (Katakana)",
+          "script_code": "Kana",
+          "locale_code": "ja-Kana"
+        },
+        {
+          "language": "Inuktitut (Syllabics)",
+          "script_code": "Cans",
+          "locale_code": "iu-Cans"
+        },
+        {
+          "language": "Inuktitut (Latin)",
+          "script_code": "Latn",
+          "locale_code": "iu-Latn"
+        },
+        {
+          "language": "Cherokee (Cherokee)",
+          "script_code": "Cher",
+          "locale_code": "chr-Cher"
+        },
+        {
+          "language": "Cherokee (Latin)",
+          "script_code": "Latn",
+          "locale_code": "chr-Latn"
+        },
+        {
+          "language": "Vai (Vai)",
+          "script_code": "Vaii",
+          "locale_code": "vai-Vaii"
+        },
+        {
+          "language": "Vai (Latin)",
+          "script_code": "Latn",
+          "locale_code": "vai-Latn"
+        },
+        {
+          "language": "Yiddish (Hebrew)",
+          "script_code": "Hebr",
+          "locale_code": "yi-Hebr"
+        },
+        {
+          "language": "Malay (Latin)",
+          "script_code": "Latn",
+          "locale_code": "ms-Latn"
+        },
+        {
+          "language": "Malay (Arabic/Jawi)",
+          "script_code": "Arab",
+          "locale_code": "ms-Arab"
+        },
+        {
+          "language": "Hausa (Latin)",
+          "script_code": "Latn",
+          "locale_code": "ha-Latn"
+        },
+        {
+          "language": "Hausa (Arabic/Ajami)",
+          "script_code": "Arab",
+          "locale_code": "ha-Arab"
+        },
+        {
+          "language": "Fulah (Latin)",
+          "script_code": "Latn",
+          "locale_code": "ff-Latn"
+        },
+        {
+          "language": "Fulah (Adlam)",
+          "script_code": "Adlm",
+          "locale_code": "ff-Adlm"
+        },
+        {
+          "language": "Tatar (Cyrillic)",
+          "script_code": "Cyrl",
+          "locale_code": "tt-Cyrl"
+        },
+        {
+          "language": "Tatar (Latin)",
+          "script_code": "Latn",
+          "locale_code": "tt-Latn"
+        },
+        {
+          "language": "Kyrgyz (Cyrillic)",
+          "script_code": "Cyrl",
+          "locale_code": "ky-Cyrl"
+        },
+        {
+          "language": "Kyrgyz (Latin)",
+          "script_code": "Latn",
+          "locale_code": "ky-Latn"
+        },
+        {
+          "language": "Kyrgyz (Arabic)",
+          "script_code": "Arab",
+          "locale_code": "ky-Arab"
+        },
+        {
+          "language": "Berber (Latin)",
+          "script_code": "Latn",
+          "locale_code": "ber-Latn"
+        },
+        {
+          "language": "Berber (Tifinagh)",
+          "script_code": "Tfng",
+          "locale_code": "ber-Tfng"
+        },
+        {
+          "language": "Tamazight (Latin)",
+          "script_code": "Latn",
+          "locale_code": "tzm-Latn"
+        },
+        {
+          "language": "Tamazight (Tifinagh)",
+          "script_code": "Tfng",
+          "locale_code": "tzm-Tfng"
+        },
+        {
+          "language": "N'Ko (N'Ko)",
+          "script_code": "Nkoo",
+          "locale_code": "nqo-Nkoo"
+        },
+        {
+          "language": "Mandinka (Latin)",
+          "script_code": "Latn",
+          "locale_code": "mnk-Latn"
+        },
+        {
+          "language": "Mandinka (N'Ko)",
+          "script_code": "Nkoo",
+          "locale_code": "mnk-Nkoo"
+        },
+        {
+          "language": "Javanese (Latin)",
+          "script_code": "Latn",
+          "locale_code": "jv-Latn"
+        },
+        {
+          "language": "Javanese (Javanese)",
+          "script_code": "Java",
+          "locale_code": "jv-Java"
+        },
+        {
+          "language": "Sundanese (Latin)",
+          "script_code": "Latn",
+          "locale_code": "su-Latn"
+        },
+        {
+          "language": "Sundanese (Sundanese)",
+          "script_code": "Sund",
+          "locale_code": "su-Sund"
+        },
+        {
+          "language": "Santali (Ol Chiki)",
+          "script_code": "Olck",
+          "locale_code": "sat-Olck"
+        },
+        {
+          "language": "Santali (Devanagari)",
+          "script_code": "Deva",
+          "locale_code": "sat-Deva"
+        },
+        {
+          "language": "Santali (Bengali)",
+          "script_code": "Beng",
+          "locale_code": "sat-Beng"
+        },
+        {
+          "language": "Manipuri (Bengali)",
+          "script_code": "Beng",
+          "locale_code": "mni-Beng"
+        },
+        {
+          "language": "Manipuri (Meitei Mayek)",
+          "script_code": "Mtei",
+          "locale_code": "mni-Mtei"
+        },
+        {
+          "language": "Dogri (Devanagari)",
+          "script_code": "Deva",
+          "locale_code": "doi-Deva"
+        },
+        {
+          "language": "Bodo (Devanagari)",
+          "script_code": "Deva",
+          "locale_code": "brx-Deva"
+        }
+      ]
+    },
+    {
+      "name": "Gemini 3 Pro",
+      "model": "google/gemini-3-pro-preview",
+      "cost": 0.05393916,
+      "variants": [
+        {
+          "language": "Chinese (Simplified)",
+          "script_code": "Hans",
+          "locale_code": "zh-Hans"
+        },
+        {
+          "language": "Chinese (Traditional)",
+          "script_code": "Hant",
+          "locale_code": "zh-Hant"
+        },
+        {
+          "language": "Serbian (Cyrillic)",
+          "script_code": "Cyrl",
+          "locale_code": "sr-Cyrl"
+        },
+        {
+          "language": "Serbian (Latin)",
+          "script_code": "Latn",
+          "locale_code": "sr-Latn"
+        },
+        {
+          "language": "Azerbaijani (Latin)",
+          "script_code": "Latn",
+          "locale_code": "az-Latn"
+        },
+        {
+          "language": "Azerbaijani (Cyrillic)",
+          "script_code": "Cyrl",
+          "locale_code": "az-Cyrl"
+        },
+        {
+          "language": "Uzbek (Latin)",
+          "script_code": "Latn",
+          "locale_code": "uz-Latn"
+        },
+        {
+          "language": "Uzbek (Cyrillic)",
+          "script_code": "Cyrl",
+          "locale_code": "uz-Cyrl"
+        },
+        {
+          "language": "Bosnian (Latin)",
+          "script_code": "Latn",
+          "locale_code": "bs-Latn"
+        },
+        {
+          "language": "Bosnian (Cyrillic)",
+          "script_code": "Cyrl",
+          "locale_code": "bs-Cyrl"
+        },
+        {
+          "language": "Punjabi (Gurmukhi)",
+          "script_code": "Guru",
+          "locale_code": "pa-Guru"
+        },
+        {
+          "language": "Punjabi (Shahmukhi)",
+          "script_code": "Arab",
+          "locale_code": "pa-Arab"
+        },
+        {
+          "language": "Mongolian (Cyrillic)",
+          "script_code": "Cyrl",
+          "locale_code": "mn-Cyrl"
+        },
+        {
+          "language": "Mongolian (Traditional)",
+          "script_code": "Mong",
+          "locale_code": "mn-Mong"
+        },
+        {
+          "language": "Kazakh (Cyrillic)",
+          "script_code": "Cyrl",
+          "locale_code": "kk-Cyrl"
+        },
+        {
+          "language": "Kazakh (Arabic)",
+          "script_code": "Arab",
+          "locale_code": "kk-Arab"
+        },
+        {
+          "language": "Sindhi (Arabic)",
+          "script_code": "Arab",
+          "locale_code": "sd-Arab"
+        },
+        {
+          "language": "Sindhi (Devanagari)",
+          "script_code": "Deva",
+          "locale_code": "sd-Deva"
+        },
+        {
+          "language": "Kashmiri (Arabic)",
+          "script_code": "Arab",
+          "locale_code": "ks-Arab"
+        },
+        {
+          "language": "Kashmiri (Devanagari)",
+          "script_code": "Deva",
+          "locale_code": "ks-Deva"
+        },
+        {
+          "language": "Konkani (Devanagari)",
+          "script_code": "Deva",
+          "locale_code": "kok-Deva"
+        },
+        {
+          "language": "Konkani (Latin)",
+          "script_code": "Latn",
+          "locale_code": "kok-Latn"
+        },
+        {
+          "language": "Inuktitut (Syllabics)",
+          "script_code": "Cans",
+          "locale_code": "iu-Cans"
+        },
+        {
+          "language": "Inuktitut (Latin)",
+          "script_code": "Latn",
+          "locale_code": "iu-Latn"
+        },
+        {
+          "language": "Malay (Latin)",
+          "script_code": "Latn",
+          "locale_code": "ms-Latn"
+        },
+        {
+          "language": "Malay (Jawi)",
+          "script_code": "Arab",
+          "locale_code": "ms-Arab"
+        },
+        {
+          "language": "Hausa (Latin)",
+          "script_code": "Latn",
+          "locale_code": "ha-Latn"
+        },
+        {
+          "language": "Hausa (Arabic)",
+          "script_code": "Arab",
+          "locale_code": "ha-Arab"
+        },
+        {
+          "language": "Belarusian (Cyrillic)",
+          "script_code": "Cyrl",
+          "locale_code": "be-Cyrl"
+        },
+        {
+          "language": "Belarusian (Latin)",
+          "script_code": "Latn",
+          "locale_code": "be-Latn"
+        },
+        {
+          "language": "Turkmen (Latin)",
+          "script_code": "Latn",
+          "locale_code": "tk-Latn"
+        },
+        {
+          "language": "Turkmen (Cyrillic)",
+          "script_code": "Cyrl",
+          "locale_code": "tk-Cyrl"
+        }
+      ]
+    }
+  ],
+  "grader": {
+    "name": "GPT-5.1 (Grader)",
+    "model": "openai/gpt-5.1",
+    "cost": 0.069198525,
+    "variants": [
+      {
+        "language": "Chinese",
+        "script_code": "Hans",
+        "locale_code": "zh-Hans"
+      },
+      {
+        "language": "Chinese",
+        "script_code": "Hant",
+        "locale_code": "zh-Hant"
+      },
+      {
+        "language": "Japanese",
+        "script_code": "Jpan",
+        "locale_code": "ja-Jpan"
+      },
+      {
+        "language": "Japanese (Hiragana)",
+        "script_code": "Hira",
+        "locale_code": "ja-Hira"
+      },
+      {
+        "language": "Japanese (Katakana)",
+        "script_code": "Kana",
+        "locale_code": "ja-Kana"
+      },
+      {
+        "language": "Serbian",
+        "script_code": "Cyrl",
+        "locale_code": "sr-Cyrl"
+      },
+      {
+        "language": "Serbian",
+        "script_code": "Latn",
+        "locale_code": "sr-Latn"
+      },
+      {
+        "language": "Punjabi",
+        "script_code": "Guru",
+        "locale_code": "pa-Guru"
+      },
+      {
+        "language": "Punjabi (Shahmukhi)",
+        "script_code": "Arab",
+        "locale_code": "pa-Arab"
+      },
+      {
+        "language": "Malay",
+        "script_code": "Latn",
+        "locale_code": "ms-Latn"
+      },
+      {
+        "language": "Malay (Jawi)",
+        "script_code": "Arab",
+        "locale_code": "ms-Arab"
+      },
+      {
+        "language": "Uzbek",
+        "script_code": "Latn",
+        "locale_code": "uz-Latn"
+      },
+      {
+        "language": "Uzbek",
+        "script_code": "Cyrl",
+        "locale_code": "uz-Cyrl"
+      },
+      {
+        "language": "Uzbek",
+        "script_code": "Arab",
+        "locale_code": "uz-Arab"
+      },
+      {
+        "language": "Azerbaijani",
+        "script_code": "Latn",
+        "locale_code": "az-Latn"
+      },
+      {
+        "language": "Azerbaijani",
+        "script_code": "Cyrl",
+        "locale_code": "az-Cyrl"
+      },
+      {
+        "language": "Azerbaijani",
+        "script_code": "Arab",
+        "locale_code": "az-Arab"
+      },
+      {
+        "language": "Kazakh",
+        "script_code": "Cyrl",
+        "locale_code": "kk-Cyrl"
+      },
+      {
+        "language": "Kazakh",
+        "script_code": "Latn",
+        "locale_code": "kk-Latn"
+      },
+      {
+        "language": "Kazakh",
+        "script_code": "Arab",
+        "locale_code": "kk-Arab"
+      },
+      {
+        "language": "Kurdish",
+        "script_code": "Arab",
+        "locale_code": "ku-Arab"
+      },
+      {
+        "language": "Kurdish",
+        "script_code": "Latn",
+        "locale_code": "ku-Latn"
+      },
+      {
+        "language": "Kurdish",
+        "script_code": "Cyrl",
+        "locale_code": "ku-Cyrl"
+      },
+      {
+        "language": "Bosnian",
+        "script_code": "Latn",
+        "locale_code": "bs-Latn"
+      },
+      {
+        "language": "Bosnian",
+        "script_code": "Cyrl",
+        "locale_code": "bs-Cyrl"
+      },
+      {
+        "language": "Belarusian",
+        "script_code": "Cyrl",
+        "locale_code": "be-Cyrl"
+      },
+      {
+        "language": "Belarusian (Łacinka)",
+        "script_code": "Latn",
+        "locale_code": "be-Latn"
+      },
+      {
+        "language": "Kyrgyz",
+        "script_code": "Cyrl",
+        "locale_code": "ky-Cyrl"
+      },
+      {
+        "language": "Kyrgyz",
+        "script_code": "Latn",
+        "locale_code": "ky-Latn"
+      },
+      {
+        "language": "Kyrgyz",
+        "script_code": "Arab",
+        "locale_code": "ky-Arab"
+      },
+      {
+        "language": "Tajik",
+        "script_code": "Cyrl",
+        "locale_code": "tg-Cyrl"
+      },
+      {
+        "language": "Tajik",
+        "script_code": "Latn",
+        "locale_code": "tg-Latn"
+      },
+      {
+        "language": "Tajik",
+        "script_code": "Arab",
+        "locale_code": "tg-Arab"
+      },
+      {
+        "language": "Turkmen",
+        "script_code": "Latn",
+        "locale_code": "tk-Latn"
+      },
+      {
+        "language": "Turkmen",
+        "script_code": "Cyrl",
+        "locale_code": "tk-Cyrl"
+      },
+      {
+        "language": "Turkmen",
+        "script_code": "Arab",
+        "locale_code": "tk-Arab"
+      },
+      {
+        "language": "Mongolian",
+        "script_code": "Cyrl",
+        "locale_code": "mn-Cyrl"
+      },
+      {
+        "language": "Mongolian (traditional)",
+        "script_code": "Mong",
+        "locale_code": "mn-Mong"
+      },
+      {
+        "language": "Sindhi",
+        "script_code": "Arab",
+        "locale_code": "sd-Arab"
+      },
+      {
+        "language": "Sindhi",
+        "script_code": "Deva",
+        "locale_code": "sd-Deva"
+      },
+      {
+        "language": "Kashmiri",
+        "script_code": "Arab",
+        "locale_code": "ks-Arab"
+      },
+      {
+        "language": "Kashmiri",
+        "script_code": "Deva",
+        "locale_code": "ks-Deva"
+      },
+      {
+        "language": "Santali",
+        "script_code": "Olck",
+        "locale_code": "sat-Olck"
+      },
+      {
+        "language": "Santali",
+        "script_code": "Deva",
+        "locale_code": "sat-Deva"
+      },
+      {
+        "language": "Santali",
+        "script_code": "Beng",
+        "locale_code": "sat-Beng"
+      },
+      {
+        "language": "Santali",
+        "script_code": "Latn",
+        "locale_code": "sat-Latn"
+      },
+      {
+        "language": "Fulah / Fula / Fulani",
+        "script_code": "Latn",
+        "locale_code": "ff-Latn"
+      },
+      {
+        "language": "Fulah / Fula / Fulani",
+        "script_code": "Adlm",
+        "locale_code": "ff-Adlm"
+      },
+      {
+        "language": "Fulah / Fula / Fulani (Ajami)",
+        "script_code": "Arab",
+        "locale_code": "ff-Arab"
+      },
+      {
+        "language": "Hausa",
+        "script_code": "Latn",
+        "locale_code": "ha-Latn"
+      },
+      {
+        "language": "Hausa (Ajami)",
+        "script_code": "Arab",
+        "locale_code": "ha-Arab"
+      },
+      {
+        "language": "Yiddish",
+        "script_code": "Hebr",
+        "locale_code": "yi-Hebr"
+      },
+      {
+        "language": "Javanese",
+        "script_code": "Latn",
+        "locale_code": "jv-Latn"
+      },
+      {
+        "language": "Javanese",
+        "script_code": "Java",
+        "locale_code": "jv-Java"
+      },
+      {
+        "language": "Sundanese",
+        "script_code": "Latn",
+        "locale_code": "su-Latn"
+      },
+      {
+        "language": "Sundanese",
+        "script_code": "Sund",
+        "locale_code": "su-Sund"
+      },
+      {
+        "language": "Inuktitut",
+        "script_code": "Cans",
+        "locale_code": "iu-Cans"
+      },
+      {
+        "language": "Inuktitut",
+        "script_code": "Latn",
+        "locale_code": "iu-Latn"
+      },
+      {
+        "language": "Cree",
+        "script_code": "Cans",
+        "locale_code": "cr-Cans"
+      },
+      {
+        "language": "Cree",
+        "script_code": "Latn",
+        "locale_code": "cr-Latn"
+      },
+      {
+        "language": "Ojibwe / Anishinaabemowin",
+        "script_code": "Cans",
+        "locale_code": "oj-Cans"
+      },
+      {
+        "language": "Ojibwe / Anishinaabemowin",
+        "script_code": "Latn",
+        "locale_code": "oj-Latn"
+      },
+      {
+        "language": "Wolof",
+        "script_code": "Latn",
+        "locale_code": "wo-Latn"
+      },
+      {
+        "language": "Wolof (Ajami)",
+        "script_code": "Arab",
+        "locale_code": "wo-Arab"
+      },
+      {
+        "language": "Somali",
+        "script_code": "Latn",
+        "locale_code": "so-Latn"
+      },
+      {
+        "language": "Somali (Ajami)",
+        "script_code": "Arab",
+        "locale_code": "so-Arab"
+      },
+      {
+        "language": "Central Atlas Tamazight",
+        "script_code": "Latn",
+        "locale_code": "tzm-Latn"
+      },
+      {
+        "language": "Central Atlas Tamazight",
+        "script_code": "Tfng",
+        "locale_code": "tzm-Tfng"
+      },
+      {
+        "language": "Berber (macrolanguage)",
+        "script_code": "Latn",
+        "locale_code": "ber-Latn"
+      },
+      {
+        "language": "Berber (macrolanguage)",
+        "script_code": "Tfng",
+        "locale_code": "ber-Tfng"
+      },
+      {
+        "language": "N’Ko",
+        "script_code": "Nkoo",
+        "locale_code": "nqo-Nkoo"
+      },
+      {
+        "language": "Mandinka / Manding (macrolanguage man)",
+        "script_code": "Latn",
+        "locale_code": "man-Latn"
+      },
+      {
+        "language": "Mandinka / Manding (macrolanguage man)",
+        "script_code": "Nkoo",
+        "locale_code": "man-Nkoo"
+      },
+      {
+        "language": "Mandinka (mnk)",
+        "script_code": "Latn",
+        "locale_code": "mnk-Latn"
+      },
+      {
+        "language": "Mandinka (mnk)",
+        "script_code": "Nkoo",
+        "locale_code": "mnk-Nkoo"
+      },
+      {
+        "language": "Uyghur",
+        "script_code": "Arab",
+        "locale_code": "ug-Arab"
+      },
+      {
+        "language": "Uyghur",
+        "script_code": "Latn",
+        "locale_code": "ug-Latn"
+      },
+      {
+        "language": "Uyghur",
+        "script_code": "Cyrl",
+        "locale_code": "ug-Cyrl"
+      },
+      {
+        "language": "Tatar",
+        "script_code": "Cyrl",
+        "locale_code": "tt-Cyrl"
+      },
+      {
+        "language": "Tatar",
+        "script_code": "Latn",
+        "locale_code": "tt-Latn"
+      },
+      {
+        "language": "Rohingya",
+        "script_code": "Rohg",
+        "locale_code": "rhg-Rohg"
+      },
+      {
+        "language": "Rohingya",
+        "script_code": "Arab",
+        "locale_code": "rhg-Arab"
+      },
+      {
+        "language": "Rohingya",
+        "script_code": "Latn",
+        "locale_code": "rhg-Latn"
+      },
+      {
+        "language": "Vai",
+        "script_code": "Vaii",
+        "locale_code": "vai-Vaii"
+      },
+      {
+        "language": "Vai",
+        "script_code": "Latn",
+        "locale_code": "vai-Latn"
+      },
+      {
+        "language": "Syriac / Neo-Aramaic varieties",
+        "script_code": "Syrc",
+        "locale_code": "syr-Syrc"
+      },
+      {
+        "language": "Syriac (Latin transcription)",
+        "script_code": "Latn",
+        "locale_code": "syr-Latn"
+      },
+      {
+        "language": "Konkani",
+        "script_code": "Deva",
+        "locale_code": "kok-Deva"
+      },
+      {
+        "language": "Konkani",
+        "script_code": "Latn",
+        "locale_code": "kok-Latn"
+      },
+      {
+        "language": "Konkani",
+        "script_code": "Arab",
+        "locale_code": "kok-Arab"
+      },
+      {
+        "language": "Montenegrin",
+        "script_code": "Latn",
+        "locale_code": "cnr-Latn"
+      },
+      {
+        "language": "Montenegrin",
+        "script_code": "Cyrl",
+        "locale_code": "cnr-Cyrl"
+      },
+      {
+        "language": "Manipuri / Meitei",
+        "script_code": "Beng",
+        "locale_code": "mni-Beng"
+      },
+      {
+        "language": "Manipuri / Meitei",
+        "script_code": "Mtei",
+        "locale_code": "mni-Mtei"
+      },
+      {
+        "language": "Dogri",
+        "script_code": "Deva",
+        "locale_code": "doi-Deva"
+      },
+      {
+        "language": "Bodo",
+        "script_code": "Deva",
+        "locale_code": "brx-Deva"
+      },
+      {
+        "language": "Cherokee",
+        "script_code": "Cher",
+        "locale_code": "chr-Cher"
+      },
+      {
+        "language": "Cherokee",
+        "script_code": "Latn",
+        "locale_code": "chr-Latn"
+      }
+    ]
+  },
+  "totalCost": 0.24555984749999998
+}

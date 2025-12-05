@@ -1,0 +1,47 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Orthographic Spacing System Classification",
+  "description": "A taxonomy of writing systems based on their spacing and segmentation behaviors.",
+  "type": "object",
+  "properties": {
+    "classification": {
+      "type": "string",
+      "enum": [
+        "explicit_word_separated",
+        "explicit_syllable_separated",
+        "phrase_separated",
+        "morphographic_character_based",
+        "mixed_script_cued"
+      ],
+      "description": "The high-level category of the spacing system."
+    },
+    "attributes": {
+      "type": "object",
+      "properties": {
+        "boundary_marker": {
+          "type": "string",
+          "enum": ["whitespace", "visible_symbol", "script_switch", "none"],
+          "description": "The physical visual cue that signals a boundary."
+        },
+        "segmentation_unit": {
+          "type": "string",
+          "enum": ["lexical_word", "syllable", "phrase_clause", "morpheme_char"],
+          "description": "The linguistic unit enclosed by the boundary marker."
+        },
+        "breaking_basis": {
+          "type": "string",
+          "enum": ["boundary", "syllable", "character", "morphological"],
+          "description": "Where it is legally permissible to break a line of text."
+        },
+        "spacing_necessity": {
+          "type": "string",
+          "enum": ["mandatory", "contextual", "pedagogical"],
+          "description": "Whether spacing is required for legibility."
+        }
+      },
+      "required": ["boundary_marker", "segmentation_unit", "breaking_basis"]
+    }
+  },
+  "required": ["classification", "attributes"]
+}
+

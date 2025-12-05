@@ -1,0 +1,1 @@
+I gave 3 top AI models the same task and had them complete it in cursor to gain some different ideas about how to structure spacing parameters for languages.

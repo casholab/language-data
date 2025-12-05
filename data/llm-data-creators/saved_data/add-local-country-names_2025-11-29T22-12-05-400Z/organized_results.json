@@ -1,0 +1,5729 @@
+[
+  {
+    "country_english": "Chile",
+    "alpha2": "cl",
+    "final_local_name": "Chile",
+    "cost": 0.0048834225,
+    "details": {
+      "translations": [
+        {
+          "model": "anthropic/claude-opus-4.5",
+          "response": "{\"english_country_name\":\"Chile\",\"local_country_name\":\"Chile\"}"
+        },
+        {
+          "model": "google/gemini-3-pro-preview",
+          "response": "{\n  \"english_country_name\": \"Chile\",\n  \"local_country_name\": \"Chile\"\n}"
+        },
+        {
+          "model": "openai/gpt-5.1",
+          "response": "{\"english_country_name\":\"Chile\",\"local_country_name\":\"Chile\"}"
+        }
+      ],
+      "grader": "{\"local_country_name\":\"Chile\"}"
+    }
+  },
+  {
+    "country_english": "Azerbaijan",
+    "alpha2": "az",
+    "final_local_name": "Azərbaycan",
+    "cost": 0.007579935,
+    "details": {
+      "translations": [
+        {
+          "model": "anthropic/claude-opus-4.5",
+          "response": "{\"english_country_name\":\"Azerbaijan\",\"local_country_name\":\"Azərbaycan\"}"
+        },
+        {
+          "model": "google/gemini-3-pro-preview",
+          "response": "{\n  \"english_country_name\": \"Azerbaijan\",\n  \"local_country_name\": \"Azərbaycan\"\n}"
+        },
+        {
+          "model": "openai/gpt-5.1",
+          "response": "{\"english_country_name\":\"Azerbaijan\",\"local_country_name\":\"Azərbaycan\"}"
+        }
+      ],
+      "grader": "{\"local_country_name\":\"Azərbaycan\"}"
+    }
+  },
+  {
+    "country_english": "Czechia",
+    "alpha2": "cz",
+    "final_local_name": "Česko",
+    "cost": 0.0069337125,
+    "details": {
+      "translations": [
+        {
+          "model": "anthropic/claude-opus-4.5",
+          "response": "{\"english_country_name\":\"Czechia\",\"local_country_name\":\"Česko\"}"
+        },
+        {
+          "model": "google/gemini-3-pro-preview",
+          "response": "{\n  \"english_country_name\": \"Czechia\",\n  \"local_country_name\": \"Česko\"\n}"
+        },
+        {
+          "model": "openai/gpt-5.1",
+          "response": "{\"english_country_name\":\"Czechia\",\"local_country_name\":\"Česko\"}"
+        }
+      ],
+      "grader": "{\"local_country_name\":\"Česko\"}"
+    }
+  },
+  {
+    "country_english": "Cayman Islands",
+    "alpha2": "ky",
+    "final_local_name": "Cayman Islands",
+    "cost": 0.004839862499999999,
+    "details": {
+      "translations": [
+        {
+          "model": "anthropic/claude-opus-4.5",
+          "response": "{\"english_country_name\":\"Cayman Islands\",\"local_country_name\":\"Cayman Islands\"}"
+        },
+        {
+          "model": "google/gemini-3-pro-preview",
+          "response": "{\n  \"english_country_name\": \"Cayman Islands\",\n  \"local_country_name\": \"Cayman Islands\"\n}"
+        },
+        {
+          "model": "openai/gpt-5.1",
+          "response": "{\"english_country_name\":\"Cayman Islands\",\"local_country_name\":\"Cayman Islands\"}"
+        }
+      ],
+      "grader": "{\"local_country_name\":\"Cayman Islands\"}"
+    }
+  },
+  {
+    "country_english": "Bangladesh",
+    "alpha2": "bd",
+    "final_local_name": "বাংলাদেশ",
+    "cost": 0.0057645225,
+    "details": {
+      "translations": [
+        {
+          "model": "anthropic/claude-opus-4.5",
+          "response": "{\"english_country_name\":\"Bangladesh\",\"local_country_name\":\"বাংলাদেশ\"}"
+        },
+        {
+          "model": "google/gemini-3-pro-preview",
+          "response": "{\n  \"english_country_name\": \"Bangladesh\",\n  \"local_country_name\": \"বাংলাদেশ\"\n}"
+        },
+        {
+          "model": "openai/gpt-5.1",
+          "response": "{\"english_country_name\":\"Bangladesh\",\"local_country_name\":\"বাংলাদেশ\"}"
+        }
+      ],
+      "grader": "{\"local_country_name\":\"বাংলাদেশ\"}"
+    }
+  },
+  {
+    "country_english": "Algeria",
+    "alpha2": "dz",
+    "final_local_name": "الجزائر",
+    "cost": 0.0053893125,
+    "details": {
+      "translations": [
+        {
+          "model": "anthropic/claude-opus-4.5",
+          "response": "{\"english_country_name\":\"Algeria\",\"local_country_name\":\"الجزائر\"}"
+        },
+        {
+          "model": "google/gemini-3-pro-preview",
+          "response": "{\n  \"english_country_name\": \"Algeria\",\n  \"local_country_name\": \"الجزائر\"\n}"
+        },
+        {
+          "model": "openai/gpt-5.1",
+          "response": "{\"english_country_name\":\"Algeria\",\"local_country_name\":\"الجزائر\"}"
+        }
+      ],
+      "grader": "{\"local_country_name\":\"الجزائر\"}"
+    }
+  },
+  {
+    "country_english": "Afghanistan",
+    "alpha2": "af",
+    "final_local_name": "افغانستان",
+    "cost": 0.0060060825,
+    "details": {
+      "translations": [
+        {
+          "model": "anthropic/claude-opus-4.5",
+          "response": "{\"english_country_name\":\"Afghanistan\",\"local_country_name\":\"افغانستان\"}"
+        },
+        {
+          "model": "google/gemini-3-pro-preview",
+          "response": "{\n  \"english_country_name\": \"Afghanistan\",\n  \"local_country_name\": \"افغانستان\"\n}"
+        },
+        {
+          "model": "openai/gpt-5.1",
+          "response": "{\"english_country_name\":\"Afghanistan\",\"local_country_name\":\"افغانستان\"}"
+        }
+      ],
+      "grader": "{\"local_country_name\":\"افغانستان\"}"
+    }
+  },
+  {
+    "country_english": "Bahrain",
+    "alpha2": "bh",
+    "final_local_name": "البحرين",
+    "cost": 0.006088747499999999,
+    "details": {
+      "translations": [
+        {
+          "model": "anthropic/claude-opus-4.5",
+          "response": "{\"english_country_name\":\"Bahrain\",\"local_country_name\":\"البحرين\"}"
+        },
+        {
+          "model": "google/gemini-3-pro-preview",
+          "response": "{\n\"english_country_name\": \"Bahrain\",\n\"local_country_name\": \"البحرين\"\n}"
+        },
+        {
+          "model": "openai/gpt-5.1",
+          "response": "{\"english_country_name\":\"Bahrain\",\"local_country_name\":\"البحرين\"}"
+        }
+      ],
+      "grader": "{\"local_country_name\":\"البحرين\"}"
+    }
+  },
+  {
+    "country_english": "Canada",
+    "alpha2": "ca",
+    "final_local_name": "Canada",
+    "cost": 0.0058061025,
+    "details": {
+      "translations": [
+        {
+          "model": "anthropic/claude-opus-4.5",
+          "response": "{\"english_country_name\":\"Canada\",\"local_country_name\":\"Canada\"}"
+        },
+        {
+          "model": "google/gemini-3-pro-preview",
+          "response": "{\n  \"english_country_name\": \"Canada\",\n  \"local_country_name\": \"Canada\"\n}"
+        },
+        {
+          "model": "openai/gpt-5.1",
+          "response": "{\"english_country_name\":\"Canada\",\"local_country_name\":\"Canada\"}"
+        }
+      ],
+      "grader": "{\"local_country_name\":\"Canada\"}"
+    }
+  },
+  {
+    "country_english": "Brazil",
+    "alpha2": "br",
+    "final_local_name": "Brasil",
+    "cost": 0.0073742625,
+    "details": {
+      "translations": [
+        {
+          "model": "anthropic/claude-opus-4.5",
+          "response": "{\"english_country_name\":\"Brazil\",\"local_country_name\":\"Brasil\"}"
+        },
+        {
+          "model": "google/gemini-3-pro-preview",
+          "response": "{\n  \"english_country_name\": \"Brazil\",\n  \"local_country_name\": \"Brasil\"\n}"
+        },
+        {
+          "model": "openai/gpt-5.1",
+          "response": "{\"english_country_name\":\"Brazil\",\"local_country_name\":\"Brasil\"}"
+        }
+      ],
+      "grader": "{\"local_country_name\":\"Brasil\"}"
+    }
+  },
+  {
+    "country_english": "Andorra",
+    "alpha2": "ad",
+    "final_local_name": "Andorra",
+    "cost": 0.0053328824999999995,
+    "details": {
+      "translations": [
+        {
+          "model": "anthropic/claude-opus-4.5",
+          "response": "{\"english_country_name\":\"Andorra\",\"local_country_name\":\"Andorra\"}"
+        },
+        {
+          "model": "google/gemini-3-pro-preview",
+          "response": "{\n  \"english_country_name\": \"Andorra\",\n  \"local_country_name\": \"Andorra\"\n}"
+        },
+        {
+          "model": "openai/gpt-5.1",
+          "response": "{\"english_country_name\":\"Andorra\",\"local_country_name\":\"Andorra\"}"
+        }
+      ],
+      "grader": "{\"local_country_name\":\"Andorra\"}"
+    }
+  },
+  {
+    "country_english": "El Salvador",
+    "alpha2": "sv",
+    "final_local_name": "El Salvador",
+    "cost": 0.0052229925,
+    "details": {
+      "translations": [
+        {
+          "model": "anthropic/claude-opus-4.5",
+          "response": "{\"english_country_name\":\"El Salvador\",\"local_country_name\":\"El Salvador\"}"
+        },
+        {
+          "model": "google/gemini-3-pro-preview",
+          "response": "{\n  \"english_country_name\": \"El Salvador\",\n  \"local_country_name\": \"El Salvador\"\n}"
+        },
+        {
+          "model": "openai/gpt-5.1",
+          "response": "{\"english_country_name\":\"El Salvador\",\"local_country_name\":\"El Salvador\"}"
+        }
+      ],
+      "grader": "{\"local_country_name\":\"El Salvador\"}"
+    }
+  },
+  {
+    "country_english": "Cuba",
+    "alpha2": "cu",
+    "final_local_name": "Cuba",
+    "cost": 0.0050319225,
+    "details": {
+      "translations": [
+        {
+          "model": "anthropic/claude-opus-4.5",
+          "response": "{\"english_country_name\":\"Cuba\",\"local_country_name\":\"Cuba\"}"
+        },
+        {
+          "model": "google/gemini-3-pro-preview",
+          "response": "{\n  \"english_country_name\": \"Cuba\",\n  \"local_country_name\": \"Cuba\"\n}"
+        },
+        {
+          "model": "openai/gpt-5.1",
+          "response": "{\"english_country_name\":\"Cuba\",\"local_country_name\":\"Cuba\"}"
+        }
+      ],
+      "grader": "{\"local_country_name\":\"Cuba\"}"
+    }
+  },
+  {
+    "country_english": "Argentina",
+    "alpha2": "ar",
+    "final_local_name": "Argentina",
+    "cost": 0.0046992825,
+    "details": {
+      "translations": [
+        {
+          "model": "anthropic/claude-opus-4.5",
+          "response": "{\"english_country_name\":\"Argentina\",\"local_country_name\":\"Argentina\"}"
+        },
+        {
+          "model": "google/gemini-3-pro-preview",
+          "response": "{\n  \"english_country_name\": \"Argentina\",\n  \"local_country_name\": \"Argentina\"\n}"
+        },
+        {
+          "model": "openai/gpt-5.1",
+          "response": "{\"english_country_name\":\"Argentina\",\"local_country_name\":\"Argentina\"}"
+        }
+      ],
+      "grader": "{\"local_country_name\":\"Argentina\"}"
+    }
+  },
+  {
+    "country_english": "Latvia",
+    "alpha2": "lv",
+    "final_local_name": "Latvija",
+    "cost": 0.0048802049999999994,
+    "details": {
+      "translations": [
+        {
+          "model": "anthropic/claude-opus-4.5",
+          "response": "{\"english_country_name\":\"Latvia\",\"local_country_name\":\"Latvija\"}"
+        },
+        {
+          "model": "google/gemini-3-pro-preview",
+          "response": "{\n  \"english_country_name\": \"Latvia\",\n  \"local_country_name\": \"Latvija\"\n}"
+        },
+        {
+          "model": "openai/gpt-5.1",
+          "response": "{\"english_country_name\":\"Latvia\",\"local_country_name\":\"Latvija\"}"
+        }
+      ],
+      "grader": "{\"local_country_name\":\"Latvija\"}"
+    }
+  },
+  {
+    "country_english": "Ecuador",
+    "alpha2": "ec",
+    "final_local_name": "Ecuador",
+    "cost": 0.0076871025,
+    "details": {
+      "translations": [
+        {
+          "model": "anthropic/claude-opus-4.5",
+          "response": "{\"english_country_name\":\"Ecuador\",\"local_country_name\":\"Ecuador\"}"
+        },
+        {
+          "model": "google/gemini-3-pro-preview",
+          "response": "{\n  \"english_country_name\": \"Ecuador\",\n  \"local_country_name\": \"Ecuador\"\n}"
+        },
+        {
+          "model": "openai/gpt-5.1",
+          "response": "{\"english_country_name\":\"Ecuador\",\"local_country_name\":\"Ecuador\"}"
+        }
+      ],
+      "grader": "{\"local_country_name\":\"Ecuador\"}"
+    }
+  },
+  {
+    "country_english": "Cyprus",
+    "alpha2": "cy",
+    "final_local_name": "Κύπρος",
+    "cost": 0.0067134375,
+    "details": {
+      "translations": [
+        {
+          "model": "anthropic/claude-opus-4.5",
+          "response": "{\"english_country_name\":\"Cyprus\",\"local_country_name\":\"Κύπρος\"}"
+        },
+        {
+          "model": "google/gemini-3-pro-preview",
+          "response": "{\n  \"english_country_name\": \"Cyprus\",\n  \"local_country_name\": \"Κύπρος\"\n}"
+        },
+        {
+          "model": "openai/gpt-5.1",
+          "response": "{\"english_country_name\":\"Cyprus\",\"local_country_name\":\"Κύπρος\"}"
+        }
+      ],
+      "grader": "{\"local_country_name\":\"Κύπρος\"}"
+    }
+  },
+  {
+    "country_english": "Croatia",
+    "alpha2": "hr",
+    "final_local_name": "Hrvatska",
+    "cost": 0.006794865,
+    "details": {
+      "translations": [
+        {
+          "model": "anthropic/claude-opus-4.5",
+          "response": "{\"english_country_name\":\"Croatia\",\"local_country_name\":\"Hrvatska\"}"
+        },
+        {
+          "model": "google/gemini-3-pro-preview",
+          "response": "{\n  \"english_country_name\": \"Croatia\",\n  \"local_country_name\": \"Hrvatska\"\n}"
+        },
+        {
+          "model": "openai/gpt-5.1",
+          "response": "{\"english_country_name\":\"Croatia\",\"local_country_name\":\"Hrvatska\"}"
+        }
+      ],
+      "grader": "{\"local_country_name\":\"Hrvatska\"}"
+    }
+  },
+  {
+    "country_english": "Romania",
+    "alpha2": "ro",
+    "final_local_name": "România",
+    "cost": 0.004366642499999999,
+    "details": {
+      "translations": [
+        {
+          "model": "anthropic/claude-opus-4.5",
+          "response": "{\"english_country_name\":\"Romania\",\"local_country_name\":\"România\"}"
+        },
+        {
+          "model": "google/gemini-3-pro-preview",
+          "response": "{\n  \"english_country_name\": \"Romania\",\n  \"local_country_name\": \"România\"\n}"
+        },
+        {
+          "model": "openai/gpt-5.1",
+          "response": "{\"english_country_name\":\"Romania\",\"local_country_name\":\"România\"}"
+        }
+      ],
+      "grader": "{\"local_country_name\":\"România\"}"
+    }
+  },
+  {
+    "country_english": "Kyrgyzstan",
+    "alpha2": "kg",
+    "final_local_name": "Кыргызстан",
+    "cost": 0.0070836975,
+    "details": {
+      "translations": [
+        {
+          "model": "anthropic/claude-opus-4.5",
+          "response": "{\"english_country_name\":\"Kyrgyzstan\",\"local_country_name\":\"Кыргызстан\"}"
+        },
+        {
+          "model": "google/gemini-3-pro-preview",
+          "response": "{\n  \"english_country_name\": \"Kyrgyzstan\",\n  \"local_country_name\": \"Кыргызстан\"\n}"
+        },
+        {
+          "model": "openai/gpt-5.1",
+          "response": "{\"english_country_name\":\"Kyrgyzstan\",\"local_country_name\":\"Кыргызстан\"}"
+        }
+      ],
+      "grader": "{\"local_country_name\":\"Кыргызстан\"}"
+    }
+  },
+  {
+    "country_english": "Dominican Republic",
+    "alpha2": "do",
+    "final_local_name": "República Dominicana",
+    "cost": 0.0060199425,
+    "details": {
+      "translations": [
+        {
+          "model": "anthropic/claude-opus-4.5",
+          "response": "{\"english_country_name\":\"Dominican Republic\",\"local_country_name\":\"República Dominicana\"}"
+        },
+        {
+          "model": "google/gemini-3-pro-preview",
+          "response": "{\n  \"english_country_name\": \"Dominican Republic\",\n  \"local_country_name\": \"República Dominicana\"\n}"
+        },
+        {
+          "model": "openai/gpt-5.1",
+          "response": "{\"english_country_name\":\"Dominican Republic\",\"local_country_name\":\"República Dominicana\"}"
+        }
+      ],
+      "grader": "{\"local_country_name\":\"República Dominicana\"}"
+    }
+  },
+  {
+    "country_english": "Bouvet Island",
+    "alpha2": "bv",
+    "final_local_name": "Bouvetøya",
+    "cost": 0.005826645,
+    "details": {
+      "translations": [
+        {
+          "model": "anthropic/claude-opus-4.5",
+          "response": "{\"english_country_name\":\"Bouvet Island\",\"local_country_name\":\"Bouvetøya\"}"
+        },
+        {
+          "model": "google/gemini-3-pro-preview",
+          "response": "{\n  \"english_country_name\": \"Bouvet Island\",\n  \"local_country_name\": \"Bouvetøya\"\n}"
+        },
+        {
+          "model": "openai/gpt-5.1",
+          "response": "{\"english_country_name\":\"Bouvet Island\",\"local_country_name\":\"Bouvetøya\"}"
+        }
+      ],
+      "grader": "{\"local_country_name\":\"Bouvetøya\"}"
+    }
+  },
+  {
+    "country_english": "Greenland",
+    "alpha2": "gl",
+    "final_local_name": "Kalaallit Nunaat",
+    "cost": 0.005924655,
+    "details": {
+      "translations": [
+        {
+          "model": "anthropic/claude-opus-4.5",
+          "response": "{\"english_country_name\":\"Greenland\",\"local_country_name\":\"Kalaallit Nunaat\"}"
+        },
+        {
+          "model": "google/gemini-3-pro-preview",
+          "response": "{\n  \"english_country_name\": \"Greenland\",\n  \"local_country_name\": \"Kalaallit Nunaat\"\n}"
+        },
+        {
+          "model": "openai/gpt-5.1",
+          "response": "{\"english_country_name\":\"Greenland\",\"local_country_name\":\"Kalaallit Nunaat\"}"
+        }
+      ],
+      "grader": "{\"local_country_name\":\"Kalaallit Nunaat\"}"
+    }
+  },
+  {
+    "country_english": "Guatemala",
+    "alpha2": "gt",
+    "final_local_name": "Guatemala",
+    "cost": 0.004782442499999999,
+    "details": {
+      "translations": [
+        {
+          "model": "anthropic/claude-opus-4.5",
+          "response": "{\"english_country_name\":\"Guatemala\",\"local_country_name\":\"Guatemala\"}"
+        },
+        {
+          "model": "google/gemini-3-pro-preview",
+          "response": "{\n  \"english_country_name\": \"Guatemala\",\n  \"local_country_name\": \"Guatemala\"\n}"
+        },
+        {
+          "model": "openai/gpt-5.1",
+          "response": "{\"english_country_name\":\"Guatemala\",\"local_country_name\":\"Guatemala\"}"
+        }
+      ],
+      "grader": "{\"local_country_name\":\"Guatemala\"}"
+    }
+  },
+  {
+    "country_english": "Faroe Islands",
+    "alpha2": "fo",
+    "final_local_name": "Føroyar",
+    "cost": 0.005032665,
+    "details": {
+      "translations": [
+        {
+          "model": "anthropic/claude-opus-4.5",
+          "response": "{\"english_country_name\":\"Faroe Islands\",\"local_country_name\":\"Føroyar\"}"
+        },
+        {
+          "model": "google/gemini-3-pro-preview",
+          "response": "{\n  \"english_country_name\": \"Faroe Islands\",\n  \"local_country_name\": \"Føroyar\"\n}"
+        },
+        {
+          "model": "openai/gpt-5.1",
+          "response": "{\"english_country_name\":\"Faroe Islands\",\"local_country_name\":\"Føroyar\"}"
+        }
+      ],
+      "grader": "{\"local_country_name\":\"Føroyar\"}"
+    }
+  },
+  {
+    "country_english": "Angola",
+    "alpha2": "ao",
+    "final_local_name": "Angola",
+    "cost": 0.0051546825000000004,
+    "details": {
+      "translations": [
+        {
+          "model": "anthropic/claude-opus-4.5",
+          "response": "{\"english_country_name\":\"Angola\",\"local_country_name\":\"Angola\"}"
+        },
+        {
+          "model": "google/gemini-3-pro-preview",
+          "response": "{\n  \"english_country_name\": \"Angola\",\n  \"local_country_name\": \"Angola\"\n}"
+        },
+        {
+          "model": "openai/gpt-5.1",
+          "response": "{\"english_country_name\":\"Angola\",\"local_country_name\":\"Angola\"}"
+        }
+      ],
+      "grader": "{\"local_country_name\":\"Angola\"}"
+    }
+  },
+  {
+    "country_english": "Panama",
+    "alpha2": "pa",
+    "final_local_name": "Panamá",
+    "cost": 0.0046131525,
+    "details": {
+      "translations": [
+        {
+          "model": "anthropic/claude-opus-4.5",
+          "response": "{\"english_country_name\":\"Panama\",\"local_country_name\":\"Panamá\"}"
+        },
+        {
+          "model": "google/gemini-3-pro-preview",
+          "response": "{\n  \"english_country_name\": \"Panama\",\n  \"local_country_name\": \"Panamá\"\n}"
+        },
+        {
+          "model": "openai/gpt-5.1",
+          "response": "{\"english_country_name\":\"Panama\",\"local_country_name\":\"Panamá\"}"
+        }
+      ],
+      "grader": "{\"local_country_name\":\"Panamá\"}"
+    }
+  },
+  {
+    "country_english": "Colombia",
+    "alpha2": "co",
+    "final_local_name": "Colombia",
+    "cost": 0.0078197625,
+    "details": {
+      "translations": [
+        {
+          "model": "anthropic/claude-opus-4.5",
+          "response": "{\"english_country_name\":\"Colombia\",\"local_country_name\":\"Colombia\"}"
+        },
+        {
+          "model": "google/gemini-3-pro-preview",
+          "response": "{\n  \"english_country_name\": \"Colombia\",\n  \"local_country_name\": \"Colombia\"\n}"
+        },
+        {
+          "model": "openai/gpt-5.1",
+          "response": "{\"english_country_name\":\"Colombia\",\"local_country_name\":\"Colombia\"}"
+        }
+      ],
+      "grader": "{\"local_country_name\":\"Colombia\"}"
+    }
+  },
+  {
+    "country_english": "Bermuda",
+    "alpha2": "bm",
+    "final_local_name": "Bermuda",
+    "cost": 0.0083692125,
+    "details": {
+      "translations": [
+        {
+          "model": "anthropic/claude-opus-4.5",
+          "response": "{\"english_country_name\":\"Bermuda\",\"local_country_name\":\"Bermuda\"}"
+        },
+        {
+          "model": "google/gemini-3-pro-preview",
+          "response": "{\n  \"english_country_name\": \"Bermuda\",\n  \"local_country_name\": \"Bermuda\"\n}"
+        },
+        {
+          "model": "openai/gpt-5.1",
+          "response": "{\"english_country_name\":\"Bermuda\",\"local_country_name\":\"Bermuda\"}"
+        }
+      ],
+      "grader": "{\"local_country_name\":\"Bermuda\"}"
+    }
+  },
+  {
+    "country_english": "Eritrea",
+    "alpha2": "er",
+    "final_local_name": "ኤርትራ",
+    "cost": 0.006816645,
+    "details": {
+      "translations": [
+        {
+          "model": "anthropic/claude-opus-4.5",
+          "response": "{\"english_country_name\":\"Eritrea\",\"local_country_name\":\"ኤርትራ\"}"
+        },
+        {
+          "model": "google/gemini-3-pro-preview",
+          "response": "{\n  \"english_country_name\": \"Eritrea\",\n  \"local_country_name\": \"ኤርትራ\"\n}"
+        },
+        {
+          "model": "openai/gpt-5.1",
+          "response": "{\"english_country_name\":\"Eritrea\",\"local_country_name\":\"ኤርትራ\"}"
+        }
+      ],
+      "grader": "{\"local_country_name\":\"ኤርትራ\"}"
+    }
+  },
+  {
+    "country_english": "Armenia",
+    "alpha2": "am",
+    "final_local_name": "Հայաստան",
+    "cost": 0.005243535,
+    "details": {
+      "translations": [
+        {
+          "model": "anthropic/claude-opus-4.5",
+          "response": "{\"english_country_name\":\"Armenia\",\"local_country_name\":\"Հայաստdelays\"}"
+        },
+        {
+          "model": "google/gemini-3-pro-preview",
+          "response": "{\n  \"english_country_name\": \"Armenia\",\n  \"local_country_name\": \"Հայաստան\"\n}"
+        },
+        {
+          "model": "openai/gpt-5.1",
+          "response": "{\"english_country_name\":\"Armenia\",\"local_country_name\":\"Հայաստան\"}"
+        }
+      ],
+      "grader": "{\"local_country_name\":\"Հայաստան\"}"
+    }
+  },
+  {
+    "country_english": "Italy",
+    "alpha2": "it",
+    "final_local_name": "Italia",
+    "cost": 0.005778382499999999,
+    "details": {
+      "translations": [
+        {
+          "model": "anthropic/claude-opus-4.5",
+          "response": "{\"english_country_name\":\"Italy\",\"local_country_name\":\"Italia\"}"
+        },
+        {
+          "model": "google/gemini-3-pro-preview",
+          "response": "{\n  \"english_country_name\": \"Italy\",\n  \"local_country_name\": \"Italia\"\n}"
+        },
+        {
+          "model": "openai/gpt-5.1",
+          "response": "{\"english_country_name\":\"Italy\",\"local_country_name\":\"Italia\"}"
+        }
+      ],
+      "grader": "{\"local_country_name\":\"Italia\"}"
+    }
+  },
+  {
+    "country_english": "Jordan",
+    "alpha2": "jo",
+    "final_local_name": "الأردن",
+    "cost": 0.0079786575,
+    "details": {
+      "translations": [
+        {
+          "model": "anthropic/claude-opus-4.5",
+          "response": "{\"english_country_name\":\"Jordan\",\"local_country_name\":\"الأردن\"}"
+        },
+        {
+          "model": "google/gemini-3-pro-preview",
+          "response": "{\n  \"english_country_name\": \"Jordan\",\n  \"local_country_name\": \"الأردن\"\n}"
+        },
+        {
+          "model": "openai/gpt-5.1",
+          "response": "{\"english_country_name\":\"Jordan\",\"local_country_name\":\"الأردن\"}"
+        }
+      ],
+      "grader": "{\"local_country_name\":\"الأردن\"}"
+    }
+  },
+  {
+    "country_english": "Martinique",
+    "alpha2": "mq",
+    "final_local_name": "Martinique",
+    "cost": 0.0059793525,
+    "details": {
+      "translations": [
+        {
+          "model": "anthropic/claude-opus-4.5",
+          "response": "{\"english_country_name\":\"Martinique\",\"local_country_name\":\"Martinique\"}"
+        },
+        {
+          "model": "google/gemini-3-pro-preview",
+          "response": "{\n  \"english_country_name\": \"Martinique\",\n  \"local_country_name\": \"Martinique\"\n}"
+        },
+        {
+          "model": "openai/gpt-5.1",
+          "response": "{\"english_country_name\":\"Martinique\",\"local_country_name\":\"Martinique\"}"
+        }
+      ],
+      "grader": "{\"local_country_name\":\"Martinique\"}"
+    }
+  },
+  {
+    "country_english": "Australia",
+    "alpha2": "au",
+    "final_local_name": "Australia",
+    "cost": 0.0074930625,
+    "details": {
+      "translations": [
+        {
+          "model": "anthropic/claude-opus-4.5",
+          "response": "{\"english_country_name\":\"Australia\",\"local_country_name\":\"Australia\"}"
+        },
+        {
+          "model": "google/gemini-3-pro-preview",
+          "response": "{\n  \"english_country_name\": \"Australia\",\n  \"local_country_name\": \"Australia\"\n}"
+        },
+        {
+          "model": "openai/gpt-5.1",
+          "response": "{\"english_country_name\":\"Australia\",\"local_country_name\":\"Australia\"}"
+        }
+      ],
+      "grader": "{\"local_country_name\":\"Australia\"}"
+    }
+  },
+  {
+    "country_english": "Qatar",
+    "alpha2": "qa",
+    "final_local_name": "قطر",
+    "cost": 0.0075108825,
+    "details": {
+      "translations": [
+        {
+          "model": "anthropic/claude-opus-4.5",
+          "response": "{\"english_country_name\":\"Qatar\",\"local_country_name\":\"قطر\"}"
+        },
+        {
+          "model": "google/gemini-3-pro-preview",
+          "response": "{\n  \"english_country_name\": \"Qatar\",\n  \"local_country_name\": \"قطر\"\n}"
+        },
+        {
+          "model": "openai/gpt-5.1",
+          "response": "{\"english_country_name\":\"Qatar\",\"local_country_name\":\"قطر\"}"
+        }
+      ],
+      "grader": "{\"local_country_name\":\"قطر\"}"
+    }
+  },
+  {
+    "country_english": "Bulgaria",
+    "alpha2": "bg",
+    "final_local_name": "България",
+    "cost": 0.007778182499999999,
+    "details": {
+      "translations": [
+        {
+          "model": "anthropic/claude-opus-4.5",
+          "response": "{\"english_country_name\":\"Bulgaria\",\"local_country_name\":\"България\"}"
+        },
+        {
+          "model": "google/gemini-3-pro-preview",
+          "response": "{\n  \"english_country_name\": \"Bulgaria\",\n  \"local_country_name\": \"България\"\n}"
+        },
+        {
+          "model": "openai/gpt-5.1",
+          "response": "{\"english_country_name\":\"Bulgaria\",\"local_country_name\":\"България\"}"
+        }
+      ],
+      "grader": "{\"local_country_name\":\"България\"}"
+    }
+  },
+  {
+    "country_english": "Korea, Republic of",
+    "alpha2": "kr",
+    "final_local_name": "대한민국",
+    "cost": 0.005659335000000001,
+    "details": {
+      "translations": [
+        {
+          "model": "anthropic/claude-opus-4.5",
+          "response": "{\"english_country_name\":\"Korea, Republic of\",\"local_country_name\":\"대한민국\"}"
+        },
+        {
+          "model": "google/gemini-3-pro-preview",
+          "response": "{\n  \"english_country_name\": \"Korea, Republic of\",\n  \"local_country_name\": \"대한민국\"\n}"
+        },
+        {
+          "model": "openai/gpt-5.1",
+          "response": "{\"english_country_name\":\"Korea, Republic of\",\"local_country_name\":\"대한민국\"}"
+        }
+      ],
+      "grader": "{\"local_country_name\":\"대한민국\"}"
+    }
+  },
+  {
+    "country_english": "Iraq",
+    "alpha2": "iq",
+    "final_local_name": "العراق",
+    "cost": 0.0060545925,
+    "details": {
+      "translations": [
+        {
+          "model": "anthropic/claude-opus-4.5",
+          "response": "{\"english_country_name\":\"Iraq\",\"local_country_name\":\"العراق\"}"
+        },
+        {
+          "model": "google/gemini-3-pro-preview",
+          "response": "{\n  \"english_country_name\": \"Iraq\",\n  \"local_country_name\": \"العراق\"\n}"
+        },
+        {
+          "model": "openai/gpt-5.1",
+          "response": "{\"english_country_name\":\"Iraq\",\"local_country_name\":\"العراق\"}"
+        }
+      ],
+      "grader": "{\"local_country_name\":\"العراق\"}"
+    }
+  },
+  {
+    "country_english": "Nicaragua",
+    "alpha2": "ni",
+    "final_local_name": "Nicaragua",
+    "cost": 0.0044696025,
+    "details": {
+      "translations": [
+        {
+          "model": "anthropic/claude-opus-4.5",
+          "response": "{\"english_country_name\":\"Nicaragua\",\"local_country_name\":\"Nicaragua\"}"
+        },
+        {
+          "model": "google/gemini-3-pro-preview",
+          "response": "{\n  \"english_country_name\": \"Nicaragua\",\n  \"local_country_name\": \"Nicaragua\"\n}"
+        },
+        {
+          "model": "openai/gpt-5.1",
+          "response": "{\"english_country_name\":\"Nicaragua\",\"local_country_name\":\"Nicaragua\"}"
+        }
+      ],
+      "grader": "{\"local_country_name\":\"Nicaragua\"}"
+    }
+  },
+  {
+    "country_english": "Benin",
+    "alpha2": "bj",
+    "final_local_name": "Bénin",
+    "cost": 0.007221554999999999,
+    "details": {
+      "translations": [
+        {
+          "model": "anthropic/claude-opus-4.5",
+          "response": "{\"english_country_name\":\"Benin\",\"local_country_name\":\"Bénin\"}"
+        },
+        {
+          "model": "google/gemini-3-pro-preview",
+          "response": "{\n  \"english_country_name\": \"Benin\",\n  \"local_country_name\": \"Bénin\"\n}"
+        },
+        {
+          "model": "openai/gpt-5.1",
+          "response": "{\"english_country_name\":\"Benin\",\"local_country_name\":\"Bénin\"}"
+        }
+      ],
+      "grader": "{\"local_country_name\":\"Bénin\"}"
+    }
+  },
+  {
+    "country_english": "Austria",
+    "alpha2": "at",
+    "final_local_name": "Österreich",
+    "cost": 0.0069683625,
+    "details": {
+      "translations": [
+        {
+          "model": "anthropic/claude-opus-4.5",
+          "response": "{\"english_country_name\":\"Austria\",\"local_country_name\":\"Österreich\"}"
+        },
+        {
+          "model": "google/gemini-3-pro-preview",
+          "response": "{\n  \"english_country_name\": \"Austria\",\n  \"local_country_name\": \"Österreich\"\n}"
+        },
+        {
+          "model": "openai/gpt-5.1",
+          "response": "{\"english_country_name\":\"Austria\",\"local_country_name\":\"Österreich\"}"
+        }
+      ],
+      "grader": "{\"local_country_name\":\"Österreich\"}"
+    }
+  },
+  {
+    "country_english": "French Polynesia",
+    "alpha2": "pf",
+    "final_local_name": "Polynésie française",
+    "cost": 0.006680025,
+    "details": {
+      "translations": [
+        {
+          "model": "anthropic/claude-opus-4.5",
+          "response": "{\"english_country_name\":\"French Polynesia\",\"local_country_name\":\"Polynésie française\"}"
+        },
+        {
+          "model": "google/gemini-3-pro-preview",
+          "response": "{\n  \"english_country_name\": \"French Polynesia\",\n  \"local_country_name\": \"Polynésie française\"\n}"
+        },
+        {
+          "model": "openai/gpt-5.1",
+          "response": "{\"english_country_name\":\"French Polynesia\",\"local_country_name\":\"Polynésie française\"}"
+        }
+      ],
+      "grader": "{\"local_country_name\":\"Polynésie française\"}"
+    }
+  },
+  {
+    "country_english": "Kuwait",
+    "alpha2": "kw",
+    "final_local_name": "الكويت",
+    "cost": 0.00494901,
+    "details": {
+      "translations": [
+        {
+          "model": "anthropic/claude-opus-4.5",
+          "response": "{\"english_country_name\":\"Kuwait\",\"local_country_name\":\"الكويت\"}"
+        },
+        {
+          "model": "google/gemini-3-pro-preview",
+          "response": "{\n  \"english_country_name\": \"Kuwait\",\n  \"local_country_name\": \"الكويت\"\n}"
+        },
+        {
+          "model": "openai/gpt-5.1",
+          "response": "{\"english_country_name\":\"Kuwait\",\"local_country_name\":\"الكويت\"}"
+        }
+      ],
+      "grader": "{\"local_country_name\":\"الكويت\"}"
+    }
+  },
+  {
+    "country_english": "Barbados",
+    "alpha2": "bb",
+    "final_local_name": "Barbados",
+    "cost": 0.0083682225,
+    "details": {
+      "translations": [
+        {
+          "model": "anthropic/claude-opus-4.5",
+          "response": "{\"english_country_name\":\"Barbados\",\"local_country_name\":\"Barbados\"}"
+        },
+        {
+          "model": "google/gemini-3-pro-preview",
+          "response": "{\n  \"english_country_name\": \"Barbados\",\n  \"local_country_name\": \"Barbados\"\n}"
+        },
+        {
+          "model": "openai/gpt-5.1",
+          "response": "{\"english_country_name\":\"Barbados\",\"local_country_name\":\"Barbados\"}"
+        }
+      ],
+      "grader": "{\"local_country_name\":\"Barbados\"}"
+    }
+  },
+  {
+    "country_english": "Botswana",
+    "alpha2": "bw",
+    "final_local_name": "Botswana",
+    "cost": 0.0060496425,
+    "details": {
+      "translations": [
+        {
+          "model": "anthropic/claude-opus-4.5",
+          "response": "{\"english_country_name\":\"Botswana\",\"local_country_name\":\"Botswana\"}"
+        },
+        {
+          "model": "google/gemini-3-pro-preview",
+          "response": "{\n  \"english_country_name\": \"Botswana\",\n  \"local_country_name\": \"Botswana\"\n}"
+        },
+        {
+          "model": "openai/gpt-5.1",
+          "response": "{\"english_country_name\":\"Botswana\",\"local_country_name\":\"Botswana\"}"
+        }
+      ],
+      "grader": "{\"local_country_name\":\"Botswana\"}"
+    }
+  },
+  {
+    "country_english": "Oman",
+    "alpha2": "om",
+    "final_local_name": "عُمان",
+    "cost": 0.0062345249999999994,
+    "details": {
+      "translations": [
+        {
+          "model": "anthropic/claude-opus-4.5",
+          "response": "{\"english_country_name\":\"Oman\",\"local_country_name\":\"عُمان\"}"
+        },
+        {
+          "model": "google/gemini-3-pro-preview",
+          "response": "{\n  \"english_country_name\": \"Oman\",\n  \"local_country_name\": \"عُمان\"\n}"
+        },
+        {
+          "model": "openai/gpt-5.1",
+          "response": "{\"english_country_name\":\"Oman\",\"local_country_name\":\"عُمان\"}"
+        }
+      ],
+      "grader": "{\"local_country_name\":\"عُمان\"}"
+    }
+  },
+  {
+    "country_english": "Lebanon",
+    "alpha2": "lb",
+    "final_local_name": "لبنان",
+    "cost": 0.0054784125,
+    "details": {
+      "translations": [
+        {
+          "model": "anthropic/claude-opus-4.5",
+          "response": "{\"english_country_name\":\"Lebanon\",\"local_country_name\":\"لبنان\"}"
+        },
+        {
+          "model": "google/gemini-3-pro-preview",
+          "response": "{\n  \"english_country_name\": \"Lebanon\",\n  \"local_country_name\": \"لبنان\"\n}"
+        },
+        {
+          "model": "openai/gpt-5.1",
+          "response": "{\"english_country_name\":\"Lebanon\",\"local_country_name\":\"لبنان\"}"
+        }
+      ],
+      "grader": "{\"local_country_name\":\"لبنان\"}"
+    }
+  },
+  {
+    "country_english": "Hungary",
+    "alpha2": "hu",
+    "final_local_name": "Magyarország",
+    "cost": 0.006813675,
+    "details": {
+      "translations": [
+        {
+          "model": "anthropic/claude-opus-4.5",
+          "response": "{\"english_country_name\":\"Hungary\",\"local_country_name\":\"Magyarország\"}"
+        },
+        {
+          "model": "google/gemini-3-pro-preview",
+          "response": "{\n  \"english_country_name\": \"Hungary\",\n  \"local_country_name\": \"Magyarország\"\n}"
+        },
+        {
+          "model": "openai/gpt-5.1",
+          "response": "{\"english_country_name\":\"Hungary\",\"local_country_name\":\"Magyarország\"}"
+        }
+      ],
+      "grader": "{\"local_country_name\":\"Magyarország\"}"
+    }
+  },
+  {
+    "country_english": "Antigua and Barbuda",
+    "alpha2": "ag",
+    "final_local_name": "Antigua and Barbuda",
+    "cost": 0.0055298924999999995,
+    "details": {
+      "translations": [
+        {
+          "model": "anthropic/claude-opus-4.5",
+          "response": "{\"english_country_name\":\"Antigua and Barbuda\",\"local_country_name\":\"Antigua and Barbuda\"}"
+        },
+        {
+          "model": "google/gemini-3-pro-preview",
+          "response": "{\n  \"english_country_name\": \"Antigua and Barbuda\",\n  \"local_country_name\": \"Antigua and Barbuda\"\n}"
+        },
+        {
+          "model": "openai/gpt-5.1",
+          "response": "{\"english_country_name\":\"Antigua and Barbuda\",\"local_country_name\":\"Antigua and Barbuda\"}"
+        }
+      ],
+      "grader": "{\"local_country_name\":\"Antigua and Barbuda\"}"
+    }
+  },
+  {
+    "country_english": "Liberia",
+    "alpha2": "lr",
+    "final_local_name": "Liberia",
+    "cost": 0.006724822500000001,
+    "details": {
+      "translations": [
+        {
+          "model": "anthropic/claude-opus-4.5",
+          "response": "{\"english_country_name\":\"Liberia\",\"local_country_name\":\"Liberia\"}"
+        },
+        {
+          "model": "google/gemini-3-pro-preview",
+          "response": "{\n  \"english_country_name\": \"Liberia\",\n  \"local_country_name\": \"Liberia\"\n}"
+        },
+        {
+          "model": "openai/gpt-5.1",
+          "response": "{\"english_country_name\":\"Liberia\",\"local_country_name\":\"Liberia\"}"
+        }
+      ],
+      "grader": "{\"local_country_name\":\"Liberia\"}"
+    }
+  },
+  {
+    "country_english": "Libya",
+    "alpha2": "ly",
+    "final_local_name": "ليبيا",
+    "cost": 0.0054021825,
+    "details": {
+      "translations": [
+        {
+          "model": "anthropic/claude-opus-4.5",
+          "response": "{\"english_country_name\":\"Libya\",\"local_country_name\":\"ليبيا\"}"
+        },
+        {
+          "model": "google/gemini-3-pro-preview",
+          "response": "{\n  \"english_country_name\": \"Libya\",\n  \"local_country_name\": \"ليبيا\"\n}"
+        },
+        {
+          "model": "openai/gpt-5.1",
+          "response": "{\"english_country_name\":\"Libya\",\"local_country_name\":\"ليبيا\"}"
+        }
+      ],
+      "grader": "{\"local_country_name\":\"ليبيا\"}"
+    }
+  },
+  {
+    "country_english": "France",
+    "alpha2": "fr",
+    "final_local_name": "France",
+    "cost": 0.0083068425,
+    "details": {
+      "translations": [
+        {
+          "model": "anthropic/claude-opus-4.5",
+          "response": "{\"english_country_name\":\"France\",\"local_country_name\":\"France\"}"
+        },
+        {
+          "model": "google/gemini-3-pro-preview",
+          "response": "{\n  \"english_country_name\": \"France\",\n  \"local_country_name\": \"France\"\n}"
+        },
+        {
+          "model": "openai/gpt-5.1",
+          "response": "{\"english_country_name\":\"France\",\"local_country_name\":\"France\"}"
+        }
+      ],
+      "grader": "{\"local_country_name\":\"France\"}"
+    }
+  },
+  {
+    "country_english": "Falkland Islands (Malvinas)",
+    "alpha2": "fk",
+    "final_local_name": "Falkland Islands",
+    "cost": 0.0107664975,
+    "details": {
+      "translations": [
+        {
+          "model": "anthropic/claude-opus-4.5",
+          "response": "{\"english_country_name\":\"Falkland Islands (Malvinas)\",\"local_country_name\":\"Falkland Islands\"}"
+        },
+        {
+          "model": "google/gemini-3-pro-preview",
+          "response": "{\n  \"english_country_name\": \"Falkland Islands\",\n  \"local_country_name\": \"Falkland Islands\"\n}"
+        },
+        {
+          "model": "openai/gpt-5.1",
+          "response": "{\"english_country_name\":\"Falkland Islands (Malvinas)\",\"local_country_name\":\"Falkland Islands\"}"
+        }
+      ],
+      "grader": "{\"local_country_name\":\"Falkland Islands\"}"
+    }
+  },
+  {
+    "country_english": "Cameroon",
+    "alpha2": "cm",
+    "final_local_name": "Cameroun",
+    "cost": 0.006706755,
+    "details": {
+      "translations": [
+        {
+          "model": "anthropic/claude-opus-4.5",
+          "response": "{\"english_country_name\":\"Cameroon\",\"local_country_name\":\"Cameroun\"}"
+        },
+        {
+          "model": "google/gemini-3-pro-preview",
+          "response": "{\n  \"english_country_name\": \"Cameroon\",\n  \"local_country_name\": \"Cameroun\"\n}"
+        },
+        {
+          "model": "openai/gpt-5.1",
+          "response": "{\"english_country_name\":\"Cameroon\",\"local_country_name\":\"Cameroun\"}"
+        }
+      ],
+      "grader": "{\"local_country_name\":\"Cameroun\"}"
+    }
+  },
+  {
+    "country_english": "Nepal",
+    "alpha2": "np",
+    "final_local_name": "नेपाल",
+    "cost": 0.007241849999999999,
+    "details": {
+      "translations": [
+        {
+          "model": "anthropic/claude-opus-4.5",
+          "response": "{\"english_country_name\":\"Nepal\",\"local_country_name\":\"नेपाल\"}"
+        },
+        {
+          "model": "google/gemini-3-pro-preview",
+          "response": "{\n  \"english_country_name\": \"Nepal\",\n  \"local_country_name\": \"नेपाल\"\n}"
+        },
+        {
+          "model": "openai/gpt-5.1",
+          "response": "{\"english_country_name\":\"Nepal\",\"local_country_name\":\"नेपाल\"}"
+        }
+      ],
+      "grader": "{\"local_country_name\":\"नेपाल\"}"
+    }
+  },
+  {
+    "country_english": "Yemen",
+    "alpha2": "ye",
+    "final_local_name": "اليمن",
+    "cost": 0.0053833725,
+    "details": {
+      "translations": [
+        {
+          "model": "anthropic/claude-opus-4.5",
+          "response": "{\"english_country_name\":\"Yemen\",\"local_country_name\":\"اليمن\"}"
+        },
+        {
+          "model": "google/gemini-3-pro-preview",
+          "response": "{\n  \"english_country_name\": \"Yemen\",\n  \"local_country_name\": \"اليمن\"\n}"
+        },
+        {
+          "model": "openai/gpt-5.1",
+          "response": "{\"english_country_name\":\"Yemen\",\"local_country_name\":\"اليمن\"}"
+        }
+      ],
+      "grader": "{\"local_country_name\":\"اليمن\"}"
+    }
+  },
+  {
+    "country_english": "Virgin Islands (British)",
+    "alpha2": "vg",
+    "final_local_name": "British Virgin Islands",
+    "cost": 0.009082507499999998,
+    "details": {
+      "translations": [
+        {
+          "model": "anthropic/claude-opus-4.5",
+          "response": "{\"english_country_name\":\"Virgin Islands (British)\",\"local_country_name\":\"British Virgin Islands\"}"
+        },
+        {
+          "model": "google/gemini-3-pro-preview",
+          "response": "{\n  \"english_country_name\": \"British Virgin Islands\",\n  \"local_country_name\": \"British Virgin Islands\"\n}"
+        },
+        {
+          "model": "openai/gpt-5.1",
+          "response": "{\"english_country_name\":\"Virgin Islands (British)\",\"local_country_name\":\"British Virgin Islands\"}"
+        }
+      ],
+      "grader": "{\"local_country_name\":\"British Virgin Islands\"}"
+    }
+  },
+  {
+    "country_english": "China",
+    "alpha2": "cn",
+    "final_local_name": "中国",
+    "cost": 0.0080464725,
+    "details": {
+      "translations": [
+        {
+          "model": "anthropic/claude-opus-4.5",
+          "response": "{\"english_country_name\":\"China\",\"local_country_name\":\"中国\"}"
+        },
+        {
+          "model": "google/gemini-3-pro-preview",
+          "response": "{\n  \"english_country_name\": \"China\",\n  \"local_country_name\": \"中国\"\n}"
+        },
+        {
+          "model": "openai/gpt-5.1",
+          "response": "{\"english_country_name\":\"China\",\"local_country_name\":\"中国\"}"
+        }
+      ],
+      "grader": "{\"local_country_name\":\"中国\"}"
+    }
+  },
+  {
+    "country_english": "Malaysia",
+    "alpha2": "my",
+    "final_local_name": "Malaysia",
+    "cost": 0.005265562499999999,
+    "details": {
+      "translations": [
+        {
+          "model": "anthropic/claude-opus-4.5",
+          "response": "{\"english_country_name\":\"Malaysia\",\"local_country_name\":\"Malaysia\"}"
+        },
+        {
+          "model": "google/gemini-3-pro-preview",
+          "response": "{\n  \"english_country_name\": \"Malaysia\",\n  \"local_country_name\": \"Malaysia\"\n}"
+        },
+        {
+          "model": "openai/gpt-5.1",
+          "response": "{\"english_country_name\":\"Malaysia\",\"local_country_name\":\"Malaysia\"}"
+        }
+      ],
+      "grader": "{\"local_country_name\":\"Malaysia\"}"
+    }
+  },
+  {
+    "country_english": "Montserrat",
+    "alpha2": "ms",
+    "final_local_name": "Montserrat",
+    "cost": 0.0049200525,
+    "details": {
+      "translations": [
+        {
+          "model": "anthropic/claude-opus-4.5",
+          "response": "{\"english_country_name\":\"Montserrat\",\"local_country_name\":\"Montserrat\"}"
+        },
+        {
+          "model": "google/gemini-3-pro-preview",
+          "response": "{\n  \"english_country_name\": \"Montserrat\",\n  \"local_country_name\": \"Montserrat\"\n}"
+        },
+        {
+          "model": "openai/gpt-5.1",
+          "response": "{\"english_country_name\":\"Montserrat\",\"local_country_name\":\"Montserrat\"}"
+        }
+      ],
+      "grader": "{\"local_country_name\":\"Montserrat\"}"
+    }
+  },
+  {
+    "country_english": "Estonia",
+    "alpha2": "ee",
+    "final_local_name": "Eesti",
+    "cost": 0.0053071425000000005,
+    "details": {
+      "translations": [
+        {
+          "model": "anthropic/claude-opus-4.5",
+          "response": "{\"english_country_name\":\"Estonia\",\"local_country_name\":\"Eesti\"}"
+        },
+        {
+          "model": "google/gemini-3-pro-preview",
+          "response": "{\n  \"english_country_name\": \"Estonia\",\n  \"local_country_name\": \"Eesti\"\n}"
+        },
+        {
+          "model": "openai/gpt-5.1",
+          "response": "{\"english_country_name\":\"Estonia\",\"local_country_name\":\"Eesti\"}"
+        }
+      ],
+      "grader": "{\"local_country_name\":\"Eesti\"}"
+    }
+  },
+  {
+    "country_english": "Guinea",
+    "alpha2": "gn",
+    "final_local_name": "Guinée",
+    "cost": 0.007178985,
+    "details": {
+      "translations": [
+        {
+          "model": "anthropic/claude-opus-4.5",
+          "response": "{\"english_country_name\":\"Guinea\",\"local_country_name\":\"Guinée\"}"
+        },
+        {
+          "model": "google/gemini-3-pro-preview",
+          "response": "{\n  \"english_country_name\": \"Guinea\",\n  \"local_country_name\": \"Guinée\"\n}"
+        },
+        {
+          "model": "openai/gpt-5.1",
+          "response": "{\"english_country_name\":\"Guinea\",\"local_country_name\":\"Guinée\"}"
+        }
+      ],
+      "grader": "{\"local_country_name\":\"Guinée\"}"
+    }
+  },
+  {
+    "country_english": "Peru",
+    "alpha2": "pe",
+    "final_local_name": "Perú",
+    "cost": 0.005313082500000001,
+    "details": {
+      "translations": [
+        {
+          "model": "anthropic/claude-opus-4.5",
+          "response": "{\"english_country_name\":\"Peru\",\"local_country_name\":\"Perú\"}"
+        },
+        {
+          "model": "google/gemini-3-pro-preview",
+          "response": "{\n  \"english_country_name\": \"Peru\",\n  \"local_country_name\": \"Perú\"\n}"
+        },
+        {
+          "model": "openai/gpt-5.1",
+          "response": "{\"english_country_name\":\"Peru\",\"local_country_name\":\"Perú\"}"
+        }
+      ],
+      "grader": "{\"local_country_name\":\"Perú\"}"
+    }
+  },
+  {
+    "country_english": "Tunisia",
+    "alpha2": "tn",
+    "final_local_name": "تونس",
+    "cost": 0.005005192500000001,
+    "details": {
+      "translations": [
+        {
+          "model": "anthropic/claude-opus-4.5",
+          "response": "{\"english_country_name\":\"Tunisia\",\"local_country_name\":\"تونس\"}"
+        },
+        {
+          "model": "google/gemini-3-pro-preview",
+          "response": "{\n  \"english_country_name\": \"Tunisia\",\n  \"local_country_name\": \"تونس\"\n}"
+        },
+        {
+          "model": "openai/gpt-5.1",
+          "response": "{\"english_country_name\":\"Tunisia\",\"local_country_name\":\"تونس\"}"
+        }
+      ],
+      "grader": "{\"local_country_name\":\"تونس\"}"
+    }
+  },
+  {
+    "country_english": "Gabon",
+    "alpha2": "ga",
+    "final_local_name": "Gabon",
+    "cost": 0.0072970425,
+    "details": {
+      "translations": [
+        {
+          "model": "anthropic/claude-opus-4.5",
+          "response": "{\"english_country_name\":\"Gabon\",\"local_country_name\":\"Gabon\"}"
+        },
+        {
+          "model": "google/gemini-3-pro-preview",
+          "response": "{\n  \"english_country_name\": \"Gabon\",\n  \"local_country_name\": \"Gabon\"\n}"
+        },
+        {
+          "model": "openai/gpt-5.1",
+          "response": "{\"english_country_name\":\"Gabon\",\"local_country_name\":\"Gabon\"}"
+        }
+      ],
+      "grader": "{\"local_country_name\":\"Gabon\"}"
+    }
+  },
+  {
+    "country_english": "British Indian Ocean Territory",
+    "alpha2": "io",
+    "final_local_name": "British Indian Ocean Territory",
+    "cost": 0.0085434525,
+    "details": {
+      "translations": [
+        {
+          "model": "anthropic/claude-opus-4.5",
+          "response": "{\"english_country_name\":\"British Indian Ocean Territory\",\"local_country_name\":\"British Indian Ocean Territory\"}"
+        },
+        {
+          "model": "google/gemini-3-pro-preview",
+          "response": "{\n  \"english_country_name\": \"British Indian Ocean Territory\",\n  \"local_country_name\": \"British Indian Ocean Territory\"\n}"
+        },
+        {
+          "model": "openai/gpt-5.1",
+          "response": "{\"english_country_name\":\"British Indian Ocean Territory\",\"local_country_name\":\"British Indian Ocean Territory\"}"
+        }
+      ],
+      "grader": "{\"local_country_name\":\"British Indian Ocean Territory\"}"
+    }
+  },
+  {
+    "country_english": "Belgium",
+    "alpha2": "be",
+    "final_local_name": "België",
+    "cost": 0.0070119225,
+    "details": {
+      "translations": [
+        {
+          "model": "anthropic/claude-opus-4.5",
+          "response": "{\"english_country_name\":\"Belgium\",\"local_country_name\":\"België\"}"
+        },
+        {
+          "model": "google/gemini-3-pro-preview",
+          "response": "{\n  \"english_country_name\": \"Belgium\",\n  \"local_country_name\": \"België\"\n}"
+        },
+        {
+          "model": "openai/gpt-5.1",
+          "response": "{\"english_country_name\":\"Belgium\",\"local_country_name\":\"België\"}"
+        }
+      ],
+      "grader": "{\"local_country_name\":\"België\"}"
+    }
+  },
+  {
+    "country_english": "Gibraltar",
+    "alpha2": "gi",
+    "final_local_name": "Gibraltar",
+    "cost": 0.008617702500000001,
+    "details": {
+      "translations": [
+        {
+          "model": "anthropic/claude-opus-4.5",
+          "response": "{\"english_country_name\":\"Gibraltar\",\"local_country_name\":\"Gibraltar\"}"
+        },
+        {
+          "model": "google/gemini-3-pro-preview",
+          "response": "{\n  \"english_country_name\": \"Gibraltar\",\n  \"local_country_name\": \"Gibraltar\"\n}"
+        },
+        {
+          "model": "openai/gpt-5.1",
+          "response": "{\"english_country_name\":\"Gibraltar\",\"local_country_name\":\"Gibraltar\"}"
+        }
+      ],
+      "grader": "{\"local_country_name\":\"Gibraltar\"}"
+    }
+  },
+  {
+    "country_english": "Japan",
+    "alpha2": "jp",
+    "final_local_name": "日本",
+    "cost": 0.0049022325,
+    "details": {
+      "translations": [
+        {
+          "model": "anthropic/claude-opus-4.5",
+          "response": "{\"english_country_name\":\"Japan\",\"local_country_name\":\"日本\"}"
+        },
+        {
+          "model": "google/gemini-3-pro-preview",
+          "response": "{\n  \"english_country_name\": \"Japan\",\n  \"local_country_name\": \"日本\"\n}"
+        },
+        {
+          "model": "openai/gpt-5.1",
+          "response": "{\"english_country_name\":\"Japan\",\"local_country_name\":\"日本\"}"
+        }
+      ],
+      "grader": "{\"local_country_name\":\"日本\"}"
+    }
+  },
+  {
+    "country_english": "India",
+    "alpha2": "in",
+    "final_local_name": "भारत",
+    "cost": 0.0089127225,
+    "details": {
+      "translations": [
+        {
+          "model": "anthropic/claude-opus-4.5",
+          "response": "{\"english_country_name\":\"India\",\"local_country_name\":\"भारत\"}"
+        },
+        {
+          "model": "google/gemini-3-pro-preview",
+          "response": "{\n  \"english_country_name\": \"India\",\n  \"local_country_name\": \"भारत\"\n}"
+        },
+        {
+          "model": "openai/gpt-5.1",
+          "response": "{\"english_country_name\":\"India\",\"local_country_name\":\"भारत\"}"
+        }
+      ],
+      "grader": "{\"local_country_name\":\"भारत\"}"
+    }
+  },
+  {
+    "country_english": "Malta",
+    "alpha2": "mt",
+    "final_local_name": "Malta",
+    "cost": 0.0057942225,
+    "details": {
+      "translations": [
+        {
+          "model": "anthropic/claude-opus-4.5",
+          "response": "{\"english_country_name\":\"Malta\",\"local_country_name\":\"Malta\"}"
+        },
+        {
+          "model": "google/gemini-3-pro-preview",
+          "response": "{\n  \"english_country_name\": \"Malta\",\n  \"local_country_name\": \"Malta\"\n}"
+        },
+        {
+          "model": "openai/gpt-5.1",
+          "response": "{\"english_country_name\":\"Malta\",\"local_country_name\":\"Malta\"}"
+        }
+      ],
+      "grader": "{\"local_country_name\":\"Malta\"}"
+    }
+  },
+  {
+    "country_english": "French Guiana",
+    "alpha2": "gf",
+    "final_local_name": "Guyane",
+    "cost": 0.00681021,
+    "details": {
+      "translations": [
+        {
+          "model": "anthropic/claude-opus-4.5",
+          "response": "{\"english_country_name\":\"French Guiana\",\"local_country_name\":\"Guyane\"}"
+        },
+        {
+          "model": "google/gemini-3-pro-preview",
+          "response": "{\n  \"english_country_name\": \"French Guiana\",\n  \"local_country_name\": \"Guyane\"\n}"
+        },
+        {
+          "model": "openai/gpt-5.1",
+          "response": "{\"english_country_name\":\"French Guiana\",\"local_country_name\":\"Guyane\"}"
+        }
+      ],
+      "grader": "{\"local_country_name\":\"Guyane\"}"
+    }
+  },
+  {
+    "country_english": "Cambodia",
+    "alpha2": "kh",
+    "final_local_name": "កម្ពុជា",
+    "cost": 0.0069327225,
+    "details": {
+      "translations": [
+        {
+          "model": "anthropic/claude-opus-4.5",
+          "response": "{\"english_country_name\":\"Cambodia\",\"local_country_name\":\"កម្ពុជា\"}"
+        },
+        {
+          "model": "google/gemini-3-pro-preview",
+          "response": "{\n  \"english_country_name\": \"Cambodia\",\n  \"local_country_name\": \"កម្ពុជា\"\n}"
+        },
+        {
+          "model": "openai/gpt-5.1",
+          "response": "{\"english_country_name\":\"Cambodia\",\"local_country_name\":\"កម្ពុជា\"}"
+        }
+      ],
+      "grader": "{\"local_country_name\":\"កម្ពុជា\"}"
+    }
+  },
+  {
+    "country_english": "Costa Rica",
+    "alpha2": "cr",
+    "final_local_name": "Costa Rica",
+    "cost": 0.0070723125000000005,
+    "details": {
+      "translations": [
+        {
+          "model": "anthropic/claude-opus-4.5",
+          "response": "{\"english_country_name\":\"Costa Rica\",\"local_country_name\":\"Costa Rica\"}"
+        },
+        {
+          "model": "google/gemini-3-pro-preview",
+          "response": "{\n  \"english_country_name\": \"Costa Rica\",\n  \"local_country_name\": \"Costa Rica\"\n}"
+        },
+        {
+          "model": "openai/gpt-5.1",
+          "response": "{\"english_country_name\":\"Costa Rica\",\"local_country_name\":\"Costa Rica\"}"
+        }
+      ],
+      "grader": "{\"local_country_name\":\"Costa Rica\"}"
+    }
+  },
+  {
+    "country_english": "Hong Kong",
+    "alpha2": "hk",
+    "final_local_name": "香港",
+    "cost": 0.006479550000000001,
+    "details": {
+      "translations": [
+        {
+          "model": "anthropic/claude-opus-4.5",
+          "response": "{\"english_country_name\":\"Hong Kong\",\"local_country_name\":\"香港\"}"
+        },
+        {
+          "model": "google/gemini-3-pro-preview",
+          "response": "{\n  \"english_country_name\": \"Hong Kong\",\n  \"local_country_name\": \"香港\"\n}"
+        },
+        {
+          "model": "openai/gpt-5.1",
+          "response": "{\"english_country_name\":\"Hong Kong\",\"local_country_name\":\"香港\"}"
+        }
+      ],
+      "grader": "{\"local_country_name\":\"香港\"}"
+    }
+  },
+  {
+    "country_english": "Lithuania",
+    "alpha2": "lt",
+    "final_local_name": "Lietuva",
+    "cost": 0.0073178324999999995,
+    "details": {
+      "translations": [
+        {
+          "model": "anthropic/claude-opus-4.5",
+          "response": "{\"english_country_name\":\"Lithuania\",\"local_country_name\":\"Lietuva\"}"
+        },
+        {
+          "model": "google/gemini-3-pro-preview",
+          "response": "{\n  \"english_country_name\": \"Lithuania\",\n  \"local_country_name\": \"Lietuva\"\n}"
+        },
+        {
+          "model": "openai/gpt-5.1",
+          "response": "{\"english_country_name\":\"Lithuania\",\"local_country_name\":\"Lietuva\"}"
+        }
+      ],
+      "grader": "{\"local_country_name\":\"Lietuva\"}"
+    }
+  },
+  {
+    "country_english": "Greece",
+    "alpha2": "gr",
+    "final_local_name": "Ελλάδα",
+    "cost": 0.007803675,
+    "details": {
+      "translations": [
+        {
+          "model": "anthropic/claude-opus-4.5",
+          "response": "{\"english_country_name\":\"Greece\",\"local_country_name\":\"Ελλάδα\"}"
+        },
+        {
+          "model": "google/gemini-3-pro-preview",
+          "response": "{\n  \"english_country_name\": \"Greece\",\n  \"local_country_name\": \"Ελλάδα\"\n}"
+        },
+        {
+          "model": "openai/gpt-5.1",
+          "response": "{\"english_country_name\":\"Greece\",\"local_country_name\":\"Ελλάδα\"}"
+        }
+      ],
+      "grader": "{\"local_country_name\":\"Ελλάδα\"}"
+    }
+  },
+  {
+    "country_english": "Portugal",
+    "alpha2": "pt",
+    "final_local_name": "Portugal",
+    "cost": 0.0071010225,
+    "details": {
+      "translations": [
+        {
+          "model": "anthropic/claude-opus-4.5",
+          "response": "{\"english_country_name\":\"Portugal\",\"local_country_name\":\"Portugal\"}"
+        },
+        {
+          "model": "google/gemini-3-pro-preview",
+          "response": "{\n  \"english_country_name\": \"Portugal\",\n  \"local_country_name\": \"Portugal\"\n}"
+        },
+        {
+          "model": "openai/gpt-5.1",
+          "response": "{\"english_country_name\":\"Portugal\",\"local_country_name\":\"Portugal\"}"
+        }
+      ],
+      "grader": "{\"local_country_name\":\"Portugal\"}"
+    }
+  },
+  {
+    "country_english": "Trinidad and Tobago",
+    "alpha2": "tt",
+    "final_local_name": "Trinidad and Tobago",
+    "cost": 0.0054398025,
+    "details": {
+      "translations": [
+        {
+          "model": "anthropic/claude-opus-4.5",
+          "response": "{\"english_country_name\":\"Trinidad and Tobago\",\"local_country_name\":\"Trinidad and Tobago\"}"
+        },
+        {
+          "model": "google/gemini-3-pro-preview",
+          "response": "{\n  \"english_country_name\": \"Trinidad and Tobago\",\n  \"local_country_name\": \"Trinidad and Tobago\"\n}"
+        },
+        {
+          "model": "openai/gpt-5.1",
+          "response": "{\"english_country_name\":\"Trinidad and Tobago\",\"local_country_name\":\"Trinidad and Tobago\"}"
+        }
+      ],
+      "grader": "{\"local_country_name\":\"Trinidad and Tobago\"}"
+    }
+  },
+  {
+    "country_english": "United Arab Emirates",
+    "alpha2": "ae",
+    "final_local_name": "الإمارات العربية المتحدة",
+    "cost": 0.005280907499999999,
+    "details": {
+      "translations": [
+        {
+          "model": "anthropic/claude-opus-4.5",
+          "response": "{\"english_country_name\":\"United Arab Emirates\",\"local_country_name\":\"الإمارات العربية المتحدة\"}"
+        },
+        {
+          "model": "google/gemini-3-pro-preview",
+          "response": "{\n  \"english_country_name\": \"United Arab Emirates\",\n  \"local_country_name\": \"الإمارات العربية المتحدة\"\n}"
+        },
+        {
+          "model": "openai/gpt-5.1",
+          "response": "{\"english_country_name\":\"United Arab Emirates\",\"local_country_name\":\"الإمارات العربية المتحدة\"}"
+        }
+      ],
+      "grader": "{\"local_country_name\":\"الإمارات العربية المتحدة\"}"
+    }
+  },
+  {
+    "country_english": "Poland",
+    "alpha2": "pl",
+    "final_local_name": "Polska",
+    "cost": 0.006717892499999999,
+    "details": {
+      "translations": [
+        {
+          "model": "anthropic/claude-opus-4.5",
+          "response": "{\"english_country_name\":\"Poland\",\"local_country_name\":\"Polska\"}"
+        },
+        {
+          "model": "google/gemini-3-pro-preview",
+          "response": "{\n  \"english_country_name\": \"Poland\",\n  \"local_country_name\": \"Polska\"\n}"
+        },
+        {
+          "model": "openai/gpt-5.1",
+          "response": "{\"english_country_name\":\"Poland\",\"local_country_name\":\"Polska\"}"
+        }
+      ],
+      "grader": "{\"local_country_name\":\"Polska\"}"
+    }
+  },
+  {
+    "country_english": "Indonesia",
+    "alpha2": "id",
+    "final_local_name": "Indonesia",
+    "cost": 0.0081524025,
+    "details": {
+      "translations": [
+        {
+          "model": "anthropic/claude-opus-4.5",
+          "response": "{\"english_country_name\":\"Indonesia\",\"local_country_name\":\"Indonesia\"}"
+        },
+        {
+          "model": "google/gemini-3-pro-preview",
+          "response": "{\n  \"english_country_name\": \"Indonesia\",\n  \"local_country_name\": \"Indonesia\"\n}"
+        },
+        {
+          "model": "openai/gpt-5.1",
+          "response": "{\"english_country_name\":\"Indonesia\",\"local_country_name\":\"Indonesia\"}"
+        }
+      ],
+      "grader": "{\"local_country_name\":\"Indonesia\"}"
+    }
+  },
+  {
+    "country_english": "Vanuatu",
+    "alpha2": "vu",
+    "final_local_name": "Vanuatu",
+    "cost": 0.007328722500000001,
+    "details": {
+      "translations": [
+        {
+          "model": "anthropic/claude-opus-4.5",
+          "response": "{\"english_country_name\":\"Vanuatu\",\"local_country_name\":\"Vanuatu\"}"
+        },
+        {
+          "model": "google/gemini-3-pro-preview",
+          "response": "{\n  \"english_country_name\": \"Vanuatu\",\n  \"local_country_name\": \"Vanuatu\"\n}"
+        },
+        {
+          "model": "openai/gpt-5.1",
+          "response": "{\"english_country_name\":\"Vanuatu\",\"local_country_name\":\"Vanuatu\"}"
+        }
+      ],
+      "grader": "{\"local_country_name\":\"Vanuatu\"}"
+    }
+  },
+  {
+    "country_english": "Uruguay",
+    "alpha2": "uy",
+    "final_local_name": "Uruguay",
+    "cost": 0.0050388525000000005,
+    "details": {
+      "translations": [
+        {
+          "model": "anthropic/claude-opus-4.5",
+          "response": "{\"english_country_name\":\"Uruguay\",\"local_country_name\":\"Uruguay\"}"
+        },
+        {
+          "model": "google/gemini-3-pro-preview",
+          "response": "{\n  \"english_country_name\": \"Uruguay\",\n  \"local_country_name\": \"Uruguay\"\n}"
+        },
+        {
+          "model": "openai/gpt-5.1",
+          "response": "{\"english_country_name\":\"Uruguay\",\"local_country_name\":\"Uruguay\"}"
+        }
+      ],
+      "grader": "{\"local_country_name\":\"Uruguay\"}"
+    }
+  },
+  {
+    "country_english": "Guyana",
+    "alpha2": "gy",
+    "final_local_name": "Guyana",
+    "cost": 0.0056566125,
+    "details": {
+      "translations": [
+        {
+          "model": "anthropic/claude-opus-4.5",
+          "response": "{\"english_country_name\":\"Guyana\",\"local_country_name\":\"Guyana\"}"
+        },
+        {
+          "model": "google/gemini-3-pro-preview",
+          "response": "{\n  \"english_country_name\": \"Guyana\",\n  \"local_country_name\": \"Guyana\"\n}"
+        },
+        {
+          "model": "openai/gpt-5.1",
+          "response": "{\"english_country_name\":\"Guyana\",\"local_country_name\":\"Guyana\"}"
+        }
+      ],
+      "grader": "{\"local_country_name\":\"Guyana\"}"
+    }
+  },
+  {
+    "country_english": "Anguilla",
+    "alpha2": "ai",
+    "final_local_name": "Anguilla",
+    "cost": 0.0058209525000000005,
+    "details": {
+      "translations": [
+        {
+          "model": "anthropic/claude-opus-4.5",
+          "response": "{\"english_country_name\":\"Anguilla\",\"local_country_name\":\"Anguilla\"}"
+        },
+        {
+          "model": "google/gemini-3-pro-preview",
+          "response": "{\n  \"english_country_name\": \"Anguilla\",\n  \"local_country_name\": \"Anguilla\"\n}"
+        },
+        {
+          "model": "openai/gpt-5.1",
+          "response": "{\"english_country_name\":\"Anguilla\",\"local_country_name\":\"Anguilla\"}"
+        }
+      ],
+      "grader": "{\"local_country_name\":\"Anguilla\"}"
+    }
+  },
+  {
+    "country_english": "Slovakia",
+    "alpha2": "sk",
+    "final_local_name": "Slovensko",
+    "cost": 0.0055328625,
+    "details": {
+      "translations": [
+        {
+          "model": "anthropic/claude-opus-4.5",
+          "response": "{\"english_country_name\":\"Slovakia\",\"local_country_name\":\"Slovensko\"}"
+        },
+        {
+          "model": "google/gemini-3-pro-preview",
+          "response": "{\n  \"english_country_name\": \"Slovakia\",\n  \"local_country_name\": \"Slovensko\"\n}"
+        },
+        {
+          "model": "openai/gpt-5.1",
+          "response": "{\"english_country_name\":\"Slovakia\",\"local_country_name\":\"Slovensko\"}"
+        }
+      ],
+      "grader": "{\"local_country_name\":\"Slovensko\"}"
+    }
+  },
+  {
+    "country_english": "Saint Barthélemy",
+    "alpha2": "bl",
+    "final_local_name": "Saint-Barthélemy",
+    "cost": 0.006050385,
+    "details": {
+      "translations": [
+        {
+          "model": "anthropic/claude-opus-4.5",
+          "response": "{\"english_country_name\":\"Saint Barthélemy\",\"local_country_name\":\"Saint-Barthélemy\"}"
+        },
+        {
+          "model": "google/gemini-3-pro-preview",
+          "response": "{\n  \"english_country_name\": \"Saint Barthélemy\",\n  \"local_country_name\": \"Saint-Barthélemy\"\n}"
+        },
+        {
+          "model": "openai/gpt-5.1",
+          "response": "{\"english_country_name\":\"Saint Barthélemy\",\"local_country_name\":\"Saint-Barthélemy\"}"
+        }
+      ],
+      "grader": "{\"local_country_name\":\"Saint-Barthélemy\"}"
+    }
+  },
+  {
+    "country_english": "Grenada",
+    "alpha2": "gd",
+    "final_local_name": "Grenada",
+    "cost": 0.0076247325,
+    "details": {
+      "translations": [
+        {
+          "model": "anthropic/claude-opus-4.5",
+          "response": "{\"english_country_name\":\"Grenada\",\"local_country_name\":\"Grenada\"}"
+        },
+        {
+          "model": "google/gemini-3-pro-preview",
+          "response": "{\n  \"english_country_name\": \"Grenada\",\n  \"local_country_name\": \"Grenada\"\n}"
+        },
+        {
+          "model": "openai/gpt-5.1",
+          "response": "{\"english_country_name\":\"Grenada\",\"local_country_name\":\"Grenada\"}"
+        }
+      ],
+      "grader": "{\"local_country_name\":\"Grenada\"}"
+    }
+  },
+  {
+    "country_english": "Ethiopia",
+    "alpha2": "et",
+    "final_local_name": "ኢትዮጵያ",
+    "cost": 0.00940302,
+    "details": {
+      "translations": [
+        {
+          "model": "anthropic/claude-opus-4.5",
+          "response": "{\"english_country_name\":\"Ethiopia\",\"local_country_name\":\"ኢትዮጵያ\"}"
+        },
+        {
+          "model": "google/gemini-3-pro-preview",
+          "response": "{\n  \"english_country_name\": \"Ethiopia\",\n  \"local_country_name\": \"ኢትዮጵያ\"\n}"
+        },
+        {
+          "model": "openai/gpt-5.1",
+          "response": "{\"english_country_name\":\"Ethiopia\",\"local_country_name\":\"ኢትዮጵያ\"}"
+        }
+      ],
+      "grader": "{\"local_country_name\":\"ኢትዮጵያ\"}"
+    }
+  },
+  {
+    "country_english": "Turks and Caicos Islands",
+    "alpha2": "tc",
+    "final_local_name": "Turks and Caicos Islands",
+    "cost": 0.0060130125,
+    "details": {
+      "translations": [
+        {
+          "model": "anthropic/claude-opus-4.5",
+          "response": "{\"english_country_name\":\"Turks and Caicos Islands\",\"local_country_name\":\"Turks and Caicos Islands\"}"
+        },
+        {
+          "model": "google/gemini-3-pro-preview",
+          "response": "{\n  \"english_country_name\": \"Turks and Caicos Islands\",\n  \"local_country_name\": \"Turks and Caicos Islands\"\n}"
+        },
+        {
+          "model": "openai/gpt-5.1",
+          "response": "{\"english_country_name\":\"Turks and Caicos Islands\",\"local_country_name\":\"Turks and Caicos Islands\"}"
+        }
+      ],
+      "grader": "{\"local_country_name\":\"Turks and Caicos Islands\"}"
+    }
+  },
+  {
+    "country_english": "Western Sahara",
+    "alpha2": "eh",
+    "final_local_name": "الصحراء الغربية",
+    "cost": 0.007528207499999999,
+    "details": {
+      "translations": [
+        {
+          "model": "anthropic/claude-opus-4.5",
+          "response": "{\"english_country_name\":\"Western Sahara\",\"local_country_name\":\"الصحراء الغربية\"}"
+        },
+        {
+          "model": "google/gemini-3-pro-preview",
+          "response": "{\n  \"english_country_name\": \"Western Sahara\",\n  \"local_country_name\": \"الصحراء الغربية\"\n}"
+        },
+        {
+          "model": "openai/gpt-5.1",
+          "response": "{\"english_country_name\":\"Western Sahara\",\"local_country_name\":\"الصحراء الغربية\"}"
+        }
+      ],
+      "grader": "{\"local_country_name\":\"الصحراء الغربية\"}"
+    }
+  },
+  {
+    "country_english": "Mexico",
+    "alpha2": "mx",
+    "final_local_name": "México",
+    "cost": 0.0070572149999999995,
+    "details": {
+      "translations": [
+        {
+          "model": "anthropic/claude-opus-4.5",
+          "response": "{\"english_country_name\":\"Mexico\",\"local_country_name\":\"México\"}"
+        },
+        {
+          "model": "google/gemini-3-pro-preview",
+          "response": "{\n  \"english_country_name\": \"Mexico\",\n  \"local_country_name\": \"México\"\n}"
+        },
+        {
+          "model": "openai/gpt-5.1",
+          "response": "{\"english_country_name\":\"Mexico\",\"local_country_name\":\"México\"}"
+        }
+      ],
+      "grader": "{\"local_country_name\":\"México\"}"
+    }
+  },
+  {
+    "country_english": "Belarus",
+    "alpha2": "by",
+    "final_local_name": "Беларусь",
+    "cost": 0.011747835000000002,
+    "details": {
+      "translations": [
+        {
+          "model": "anthropic/claude-opus-4.5",
+          "response": "{\"english_country_name\":\"Belarus\",\"local_country_name\":\"Беларусь\"}"
+        },
+        {
+          "model": "google/gemini-3-pro-preview",
+          "response": "{\n  \"english_country_name\": \"Belarus\",\n  \"local_country_name\": \"Беларусь\"\n}"
+        },
+        {
+          "model": "openai/gpt-5.1",
+          "response": "{\"english_country_name\":\"Belarus\",\"local_country_name\":\"Беларусь\"}"
+        }
+      ],
+      "grader": "{\"local_country_name\":\"Беларусь\"}"
+    }
+  },
+  {
+    "country_english": "Dominica",
+    "alpha2": "dm",
+    "final_local_name": "Dominica",
+    "cost": 0.0085682025,
+    "details": {
+      "translations": [
+        {
+          "model": "anthropic/claude-opus-4.5",
+          "response": "{\"english_country_name\":\"Dominica\",\"local_country_name\":\"Dominica\"}"
+        },
+        {
+          "model": "google/gemini-3-pro-preview",
+          "response": "{\n  \"english_country_name\": \"Dominica\",\n  \"local_country_name\": \"Dominica\"\n}"
+        },
+        {
+          "model": "openai/gpt-5.1",
+          "response": "{\"english_country_name\":\"Dominica\",\"local_country_name\":\"Dominica\"}"
+        }
+      ],
+      "grader": "{\"local_country_name\":\"Dominica\"}"
+    }
+  },
+  {
+    "country_english": "Macao",
+    "alpha2": "mo",
+    "final_local_name": "澳門",
+    "cost": 0.0078395625,
+    "details": {
+      "translations": [
+        {
+          "model": "anthropic/claude-opus-4.5",
+          "response": "{\"english_country_name\":\"Macao\",\"local_country_name\":\"澳門\"}"
+        },
+        {
+          "model": "google/gemini-3-pro-preview",
+          "response": "{\n  \"english_country_name\": \"Macao\",\n  \"local_country_name\": \"澳門\"\n}"
+        },
+        {
+          "model": "openai/gpt-5.1",
+          "response": "{\"english_country_name\":\"Macao\",\"local_country_name\":\"澳門\"}"
+        }
+      ],
+      "grader": "{\"local_country_name\":\"澳門\"}"
+    }
+  },
+  {
+    "country_english": "Sweden",
+    "alpha2": "se",
+    "final_local_name": "Sverige",
+    "cost": 0.0080053875,
+    "details": {
+      "translations": [
+        {
+          "model": "anthropic/claude-opus-4.5",
+          "response": "{\"english_country_name\":\"Sweden\",\"local_country_name\":\"Sverige\"}"
+        },
+        {
+          "model": "google/gemini-3-pro-preview",
+          "response": "{\n\"english_country_name\": \"Sweden\",\n\"local_country_name\": \"Sverige\"\n}"
+        },
+        {
+          "model": "openai/gpt-5.1",
+          "response": "{\"english_country_name\":\"Sweden\",\"local_country_name\":\"Sverige\"}"
+        }
+      ],
+      "grader": "{\"local_country_name\":\"Sverige\"}"
+    }
+  },
+  {
+    "country_english": "Togo",
+    "alpha2": "tg",
+    "final_local_name": "Togo",
+    "cost": 0.006806992499999999,
+    "details": {
+      "translations": [
+        {
+          "model": "anthropic/claude-opus-4.5",
+          "response": "{\"english_country_name\":\"Togo\",\"local_country_name\":\"Togo\"}"
+        },
+        {
+          "model": "google/gemini-3-pro-preview",
+          "response": "{\n  \"english_country_name\": \"Togo\",\n  \"local_country_name\": \"Togo\"\n}"
+        },
+        {
+          "model": "openai/gpt-5.1",
+          "response": "{\"english_country_name\":\"Togo\",\"local_country_name\":\"Togo\"}"
+        }
+      ],
+      "grader": "{\"local_country_name\":\"Togo\"}"
+    }
+  },
+  {
+    "country_english": "Heard Island and McDonald Islands",
+    "alpha2": "hm",
+    "final_local_name": "Heard Island and McDonald Islands",
+    "cost": 0.010375942500000002,
+    "details": {
+      "translations": [
+        {
+          "model": "anthropic/claude-opus-4.5",
+          "response": "{\"english_country_name\":\"Heard Island and McDonald Islands\",\"local_country_name\":\"Heard Island and McDonald Islands\"}"
+        },
+        {
+          "model": "google/gemini-3-pro-preview",
+          "response": "{\n  \"english_country_name\": \"Heard Island and McDonald Islands\",\n  \"local_country_name\": \"Heard Island and McDonald Islands\"\n}"
+        },
+        {
+          "model": "openai/gpt-5.1",
+          "response": "{\"english_country_name\":\"Heard Island and McDonald Islands\",\"local_country_name\":\"Heard Island and McDonald Islands\"}"
+        }
+      ],
+      "grader": "{\"local_country_name\":\"Heard Island and McDonald Islands\"}"
+    }
+  },
+  {
+    "country_english": "Bosnia and Herzegovina",
+    "alpha2": "ba",
+    "final_local_name": "Bosna i Hercegovina",
+    "cost": 0.00804177,
+    "details": {
+      "translations": [
+        {
+          "model": "anthropic/claude-opus-4.5",
+          "response": "{\"english_country_name\":\"Bosnia and Herzegovina\",\"local_country_name\":\"Bosna i Hercegovina\"}"
+        },
+        {
+          "model": "google/gemini-3-pro-preview",
+          "response": "{\n  \"english_country_name\": \"Bosnia and Herzegovina\",\n  \"local_country_name\": \"Bosna i Hercegovina\"\n}"
+        },
+        {
+          "model": "openai/gpt-5.1",
+          "response": "{\"english_country_name\":\"Bosnia and Herzegovina\",\"local_country_name\":\"Bosna i Hercegovina\"}"
+        }
+      ],
+      "grader": "{\"local_country_name\":\"Bosna i Hercegovina\"}"
+    }
+  },
+  {
+    "country_english": "Saint Vincent and the Grenadines",
+    "alpha2": "vc",
+    "final_local_name": "Saint Vincent and the Grenadines",
+    "cost": 0.006677302499999999,
+    "details": {
+      "translations": [
+        {
+          "model": "anthropic/claude-opus-4.5",
+          "response": "{\"english_country_name\":\"Saint Vincent and the Grenadines\",\"local_country_name\":\"Saint Vincent and the Grenadines\"}"
+        },
+        {
+          "model": "google/gemini-3-pro-preview",
+          "response": "{\n  \"english_country_name\": \"Saint Vincent and the Grenadines\",\n  \"local_country_name\": \"Saint Vincent and the Grenadines\"\n}"
+        },
+        {
+          "model": "openai/gpt-5.1",
+          "response": "{\"english_country_name\":\"Saint Vincent and the Grenadines\",\"local_country_name\":\"Saint Vincent and the Grenadines\"}"
+        }
+      ],
+      "grader": "{\"local_country_name\":\"Saint Vincent and the Grenadines\"}"
+    }
+  },
+  {
+    "country_english": "Luxembourg",
+    "alpha2": "lu",
+    "final_local_name": "Lëtzebuerg",
+    "cost": 0.010264815,
+    "details": {
+      "translations": [
+        {
+          "model": "anthropic/claude-opus-4.5",
+          "response": "{\"english_country_name\":\"Luxembourg\",\"local_country_name\":\"Lëtzebuerg\"}"
+        },
+        {
+          "model": "google/gemini-3-pro-preview",
+          "response": "{\n  \"english_country_name\": \"Luxembourg\",\n  \"local_country_name\": \"Lëtzebuerg\"\n}"
+        },
+        {
+          "model": "openai/gpt-5.1",
+          "response": "{\"english_country_name\":\"Luxembourg\",\"local_country_name\":\"Lëtzebuerg\"}"
+        }
+      ],
+      "grader": "{\"local_country_name\":\"Lëtzebuerg\"}"
+    }
+  },
+  {
+    "country_english": "Nauru",
+    "alpha2": "nr",
+    "final_local_name": "Naoero",
+    "cost": 0.00648648,
+    "details": {
+      "translations": [
+        {
+          "model": "anthropic/claude-opus-4.5",
+          "response": "{\"english_country_name\":\"Nauru\",\"local_country_name\":\"Naoero\"}"
+        },
+        {
+          "model": "google/gemini-3-pro-preview",
+          "response": "{\n  \"english_country_name\": \"Nauru\",\n  \"local_country_name\": \"Naoero\"\n}"
+        },
+        {
+          "model": "openai/gpt-5.1",
+          "response": "{\"english_country_name\":\"Nauru\",\"local_country_name\":\"Naoero\"}"
+        }
+      ],
+      "grader": "{\"local_country_name\":\"Naoero\"}"
+    }
+  },
+  {
+    "country_english": "Maldives",
+    "alpha2": "mv",
+    "final_local_name": "ދިވެހިރާއްޖެ",
+    "cost": 0.0103130775,
+    "details": {
+      "translations": [
+        {
+          "model": "anthropic/claude-opus-4.5",
+          "response": "{\"english_country_name\":\"Maldives\",\"local_country_name\":\"ދިވެހިރާއްޖެ\"}"
+        },
+        {
+          "model": "google/gemini-3-pro-preview",
+          "response": "{\n  \"english_country_name\": \"Maldives\",\n  \"local_country_name\": \"ދިވެހިރާއްޖެ\"\n}"
+        },
+        {
+          "model": "openai/gpt-5.1",
+          "response": "{\"english_country_name\":\"Maldives\",\"local_country_name\":\"ދިވެހިރާއްޖެ\"}"
+        }
+      ],
+      "grader": "{\"local_country_name\":\"ދިވެހިރާއްޖެ\"}"
+    }
+  },
+  {
+    "country_english": "Albania",
+    "alpha2": "al",
+    "final_local_name": "Shqipëria",
+    "cost": 0.009388417500000001,
+    "details": {
+      "translations": [
+        {
+          "model": "anthropic/claude-opus-4.5",
+          "response": "{\"english_country_name\":\"Albania\",\"local_country_name\":\"Shqipëria\"}"
+        },
+        {
+          "model": "google/gemini-3-pro-preview",
+          "response": "{\n  \"english_country_name\": \"Albania\",\n  \"local_country_name\": \"Shqipëria\"\n}"
+        },
+        {
+          "model": "openai/gpt-5.1",
+          "response": "{\"english_country_name\":\"Albania\",\"local_country_name\":\"Shqipëria\"}"
+        }
+      ],
+      "grader": "{\"local_country_name\":\"Shqipëria\"}"
+    }
+  },
+  {
+    "country_english": "Mali",
+    "alpha2": "ml",
+    "final_local_name": "Mali",
+    "cost": 0.006798082499999999,
+    "details": {
+      "translations": [
+        {
+          "model": "anthropic/claude-opus-4.5",
+          "response": "{\"english_country_name\":\"Mali\",\"local_country_name\":\"Mali\"}"
+        },
+        {
+          "model": "google/gemini-3-pro-preview",
+          "response": "{\n  \"english_country_name\": \"Mali\",\n  \"local_country_name\": \"Mali\"\n}"
+        },
+        {
+          "model": "openai/gpt-5.1",
+          "response": "{\"english_country_name\":\"Mali\",\"local_country_name\":\"Mali\"}"
+        }
+      ],
+      "grader": "{\"local_country_name\":\"Mali\"}"
+    }
+  },
+  {
+    "country_english": "North Macedonia",
+    "alpha2": "mk",
+    "final_local_name": "Северна Македонија",
+    "cost": 0.00749925,
+    "details": {
+      "translations": [
+        {
+          "model": "anthropic/claude-opus-4.5",
+          "response": "{\"english_country_name\":\"North Macedonia\",\"local_country_name\":\"Северна Македонија\"}"
+        },
+        {
+          "model": "google/gemini-3-pro-preview",
+          "response": "{\n  \"english_country_name\": \"North Macedonia\",\n  \"local_country_name\": \"Северна Македонија\"\n}"
+        },
+        {
+          "model": "openai/gpt-5.1",
+          "response": "{\"english_country_name\":\"North Macedonia\",\"local_country_name\":\"Северна Македонија\"}"
+        }
+      ],
+      "grader": "{\"local_country_name\":\"Северна Македонија\"}"
+    }
+  },
+  {
+    "country_english": "Antarctica",
+    "alpha2": "aq",
+    "final_local_name": "Antarctica",
+    "cost": 0.0083830725,
+    "details": {
+      "translations": [
+        {
+          "model": "anthropic/claude-opus-4.5",
+          "response": "{\"english_country_name\":\"Antarctica\",\"local_country_name\":\"Antarctica\"}"
+        },
+        {
+          "model": "google/gemini-3-pro-preview",
+          "response": "{\n  \"english_country_name\": \"Antarctica\",\n  \"local_country_name\": \"Antarctica\"\n}"
+        },
+        {
+          "model": "openai/gpt-5.1",
+          "response": "{\"english_country_name\":\"Antarctica\",\"local_country_name\":\"Antarctica\"}"
+        }
+      ],
+      "grader": "{\"local_country_name\":\"Antarctica\"}"
+    }
+  },
+  {
+    "country_english": "Turkmenistan",
+    "alpha2": "tm",
+    "final_local_name": "Türkmenistan",
+    "cost": 0.00605979,
+    "details": {
+      "translations": [
+        {
+          "model": "anthropic/claude-opus-4.5",
+          "response": "{\"english_country_name\":\"Turkmenistan\",\"local_country_name\":\"Türkmenistan\"}"
+        },
+        {
+          "model": "google/gemini-3-pro-preview",
+          "response": "{\n  \"english_country_name\": \"Turkmenistan\",\n  \"local_country_name\": \"Türkmenistan\"\n}"
+        },
+        {
+          "model": "openai/gpt-5.1",
+          "response": "{\"english_country_name\":\"Turkmenistan\",\"local_country_name\":\"Türkmenistan\"}"
+        }
+      ],
+      "grader": "{\"local_country_name\":\"Türkmenistan\"}"
+    }
+  },
+  {
+    "country_english": "Burundi",
+    "alpha2": "bi",
+    "final_local_name": "Uburundi",
+    "cost": 0.008267737499999999,
+    "details": {
+      "translations": [
+        {
+          "model": "anthropic/claude-opus-4.5",
+          "response": "{\"english_country_name\":\"Burundi\",\"local_country_name\":\"Burundi\"}"
+        },
+        {
+          "model": "google/gemini-3-pro-preview",
+          "response": "{\n  \"english_country_name\": \"Burundi\",\n  \"local_country_name\": \"Uburundi\"\n}"
+        },
+        {
+          "model": "openai/gpt-5.1",
+          "response": "{\"english_country_name\":\"Burundi\",\"local_country_name\":\"Uburundi\"}"
+        }
+      ],
+      "grader": "{\"local_country_name\":\"Uburundi\"}"
+    }
+  },
+  {
+    "country_english": "Georgia",
+    "alpha2": "ge",
+    "final_local_name": "საქართველო",
+    "cost": 0.006859215,
+    "details": {
+      "translations": [
+        {
+          "model": "anthropic/claude-opus-4.5",
+          "response": "{\"english_country_name\":\"Georgia\",\"local_country_name\":\"საქართველო\"}"
+        },
+        {
+          "model": "google/gemini-3-pro-preview",
+          "response": "{\n  \"english_country_name\": \"Georgia\",\n  \"local_country_name\": \"საქართველო\"\n}"
+        },
+        {
+          "model": "openai/gpt-5.1",
+          "response": "{\"english_country_name\":\"Georgia\",\"local_country_name\":\"საქართველო\"}"
+        }
+      ],
+      "grader": "{\"local_country_name\":\"საქართველო\"}"
+    }
+  },
+  {
+    "country_english": "New Caledonia",
+    "alpha2": "nc",
+    "final_local_name": "Nouvelle-Calédonie",
+    "cost": 0.008540234999999998,
+    "details": {
+      "translations": [
+        {
+          "model": "anthropic/claude-opus-4.5",
+          "response": "{\"english_country_name\":\"New Caledonia\",\"local_country_name\":\"Nouvelle-Calédonie\"}"
+        },
+        {
+          "model": "google/gemini-3-pro-preview",
+          "response": "{\n  \"english_country_name\": \"New Caledonia\",\n  \"local_country_name\": \"Nouvelle-Calédonie\"\n}"
+        },
+        {
+          "model": "openai/gpt-5.1",
+          "response": "{\"english_country_name\":\"New Caledonia\",\"local_country_name\":\"Nouvelle-Calédonie\"}"
+        }
+      ],
+      "grader": "{\"local_country_name\":\"Nouvelle-Calédonie\"}"
+    }
+  },
+  {
+    "country_english": "Egypt",
+    "alpha2": "eg",
+    "final_local_name": "مصر",
+    "cost": 0.007845254999999999,
+    "details": {
+      "translations": [
+        {
+          "model": "anthropic/claude-opus-4.5",
+          "response": "{\"english_country_name\":\"Egypt\",\"local_country_name\":\"مصر\"}"
+        },
+        {
+          "model": "google/gemini-3-pro-preview",
+          "response": "{\n  \"english_country_name\": \"Egypt\",\n  \"local_country_name\": \"مصر\"\n}"
+        },
+        {
+          "model": "openai/gpt-5.1",
+          "response": "{\"english_country_name\":\"Egypt\",\"local_country_name\":\"مصر\"}"
+        }
+      ],
+      "grader": "{\"local_country_name\":\"مصر\"}"
+    }
+  },
+  {
+    "country_english": "Netherlands",
+    "alpha2": "nl",
+    "final_local_name": "Nederland",
+    "cost": 0.007669529999999999,
+    "details": {
+      "translations": [
+        {
+          "model": "anthropic/claude-opus-4.5",
+          "response": "{\"english_country_name\":\"Netherlands\",\"local_country_name\":\"Nederland\"}"
+        },
+        {
+          "model": "google/gemini-3-pro-preview",
+          "response": "{\n  \"english_country_name\": \"Netherlands\",\n  \"local_country_name\": \"Nederland\"\n}"
+        },
+        {
+          "model": "openai/gpt-5.1",
+          "response": "{\"english_country_name\":\"Netherlands\",\"local_country_name\":\"Nederland\"}"
+        }
+      ],
+      "grader": "{\"local_country_name\":\"Nederland\"}"
+    }
+  },
+  {
+    "country_english": "Samoa",
+    "alpha2": "ws",
+    "final_local_name": "Sāmoa",
+    "cost": 0.006267937500000001,
+    "details": {
+      "translations": [
+        {
+          "model": "anthropic/claude-opus-4.5",
+          "response": "{\"english_country_name\":\"Samoa\",\"local_country_name\":\"Sāmoa\"}"
+        },
+        {
+          "model": "google/gemini-3-pro-preview",
+          "response": "{\n  \"english_country_name\": \"Samoa\",\n  \"local_country_name\": \"Sāmoa\"\n}"
+        },
+        {
+          "model": "openai/gpt-5.1",
+          "response": "{\"english_country_name\":\"Samoa\",\"local_country_name\":\"Samoa\"}"
+        }
+      ],
+      "grader": "{\"local_country_name\":\"Sāmoa\"}"
+    }
+  },
+  {
+    "country_english": "Norway",
+    "alpha2": "no",
+    "final_local_name": "Norge",
+    "cost": 0.0073604025,
+    "details": {
+      "translations": [
+        {
+          "model": "anthropic/claude-opus-4.5",
+          "response": "{\"english_country_name\":\"Norway\",\"local_country_name\":\"Norge\"}"
+        },
+        {
+          "model": "google/gemini-3-pro-preview",
+          "response": "{\n  \"english_country_name\": \"Norway\",\n  \"local_country_name\": \"Norge\"\n}"
+        },
+        {
+          "model": "openai/gpt-5.1",
+          "response": "{\"english_country_name\":\"Norway\",\"local_country_name\":\"Norge\"}"
+        }
+      ],
+      "grader": "{\"local_country_name\":\"Norge\"}"
+    }
+  },
+  {
+    "country_english": "Ghana",
+    "alpha2": "gh",
+    "final_local_name": "Ghana",
+    "cost": 0.006811942499999999,
+    "details": {
+      "translations": [
+        {
+          "model": "anthropic/claude-opus-4.5",
+          "response": "{\"english_country_name\":\"Ghana\",\"local_country_name\":\"Ghana\"}"
+        },
+        {
+          "model": "google/gemini-3-pro-preview",
+          "response": "{\n  \"english_country_name\": \"Ghana\",\n  \"local_country_name\": \"Ghana\"\n}"
+        },
+        {
+          "model": "openai/gpt-5.1",
+          "response": "{\"english_country_name\":\"Ghana\",\"local_country_name\":\"Ghana\"}"
+        }
+      ],
+      "grader": "{\"local_country_name\":\"Ghana\"}"
+    }
+  },
+  {
+    "country_english": "Somalia",
+    "alpha2": "so",
+    "final_local_name": "Soomaaliya",
+    "cost": 0.0050928075,
+    "details": {
+      "translations": [
+        {
+          "model": "anthropic/claude-opus-4.5",
+          "response": "{\"english_country_name\":\"Somalia\",\"local_country_name\":\"Soomaaliya\"}"
+        },
+        {
+          "model": "google/gemini-3-pro-preview",
+          "response": "{\n  \"english_country_name\": \"Somalia\",\n  \"local_country_name\": \"Soomaaliya\"\n}"
+        },
+        {
+          "model": "openai/gpt-5.1",
+          "response": "{\"english_country_name\":\"Somalia\",\"local_country_name\":\"Soomaaliya\"}"
+        }
+      ],
+      "grader": "{\"local_country_name\":\"Soomaaliya\"}"
+    }
+  },
+  {
+    "country_english": "Kiribati",
+    "alpha2": "ki",
+    "final_local_name": "Kiribati",
+    "cost": 0.0088226325,
+    "details": {
+      "translations": [
+        {
+          "model": "anthropic/claude-opus-4.5",
+          "response": "{\"english_country_name\":\"Kiribati\",\"local_country_name\":\"Kiribati\"}"
+        },
+        {
+          "model": "google/gemini-3-pro-preview",
+          "response": "{\n  \"english_country_name\": \"Kiribati\",\n  \"local_country_name\": \"Kiribati\"\n}"
+        },
+        {
+          "model": "openai/gpt-5.1",
+          "response": "{\"english_country_name\":\"Kiribati\",\"local_country_name\":\"Kiribati\"}"
+        }
+      ],
+      "grader": "{\"local_country_name\":\"Kiribati\"}"
+    }
+  },
+  {
+    "country_english": "Saint Kitts and Nevis",
+    "alpha2": "kn",
+    "final_local_name": "Saint Kitts and Nevis",
+    "cost": 0.007079242499999999,
+    "details": {
+      "translations": [
+        {
+          "model": "anthropic/claude-opus-4.5",
+          "response": "{\"english_country_name\":\"Saint Kitts and Nevis\",\"local_country_name\":\"Saint Kitts and Nevis\"}"
+        },
+        {
+          "model": "google/gemini-3-pro-preview",
+          "response": "{\n  \"english_country_name\": \"Saint Kitts and Nevis\",\n  \"local_country_name\": \"Saint Kitts and Nevis\"\n}"
+        },
+        {
+          "model": "openai/gpt-5.1",
+          "response": "{\"english_country_name\":\"Saint Kitts and Nevis\",\"local_country_name\":\"Saint Kitts and Nevis\"}"
+        }
+      ],
+      "grader": "{\"local_country_name\":\"Saint Kitts and Nevis\"}"
+    }
+  },
+  {
+    "country_english": "Aruba",
+    "alpha2": "aw",
+    "final_local_name": "Aruba",
+    "cost": 0.0097017525,
+    "details": {
+      "translations": [
+        {
+          "model": "anthropic/claude-opus-4.5",
+          "response": "{\"english_country_name\":\"Aruba\",\"local_country_name\":\"Aruba\"}"
+        },
+        {
+          "model": "google/gemini-3-pro-preview",
+          "response": "{\n  \"english_country_name\": \"Aruba\",\n  \"local_country_name\": \"Aruba\"\n}"
+        },
+        {
+          "model": "openai/gpt-5.1",
+          "response": "{\"english_country_name\":\"Aruba\",\"local_country_name\":\"Aruba\"}"
+        }
+      ],
+      "grader": "{\"local_country_name\":\"Aruba\"}"
+    }
+  },
+  {
+    "country_english": "Curaçao",
+    "alpha2": "cw",
+    "final_local_name": "Kòrsou",
+    "cost": 0.009331245000000002,
+    "details": {
+      "translations": [
+        {
+          "model": "anthropic/claude-opus-4.5",
+          "response": "{\"english_country_name\":\"Curaçao\",\"local_country_name\":\"Kòrsou\"}"
+        },
+        {
+          "model": "google/gemini-3-pro-preview",
+          "response": "{\n  \"english_country_name\": \"Curaçao\",\n  \"local_country_name\": \"Kòrsou\"\n}"
+        },
+        {
+          "model": "openai/gpt-5.1",
+          "response": "{\"english_country_name\":\"Curaçao\",\"local_country_name\":\"Kòrsou\"}"
+        }
+      ],
+      "grader": "{\"local_country_name\":\"Kòrsou\"}"
+    }
+  },
+  {
+    "country_english": "Sudan",
+    "alpha2": "sd",
+    "final_local_name": "السودان",
+    "cost": 0.008377875,
+    "details": {
+      "translations": [
+        {
+          "model": "anthropic/claude-opus-4.5",
+          "response": "{\"english_country_name\":\"Sudan\",\"local_country_name\":\"السودان\"}"
+        },
+        {
+          "model": "google/gemini-3-pro-preview",
+          "response": "{\n  \"english_country_name\": \"Sudan\",\n  \"local_country_name\": \"السودان\"\n}"
+        },
+        {
+          "model": "openai/gpt-5.1",
+          "response": "{\"english_country_name\":\"Sudan\",\"local_country_name\":\"السودان\"}"
+        }
+      ],
+      "grader": "{\"local_country_name\":\"السودان\"}"
+    }
+  },
+  {
+    "country_english": "Svalbard and Jan Mayen",
+    "alpha2": "sj",
+    "final_local_name": "Svalbard og Jan Mayen",
+    "cost": 0.006628792499999999,
+    "details": {
+      "translations": [
+        {
+          "model": "anthropic/claude-opus-4.5",
+          "response": "{\"english_country_name\":\"Svalbard and Jan Mayen\",\"local_country_name\":\"Svalbard og Jan Mayen\"}"
+        },
+        {
+          "model": "google/gemini-3-pro-preview",
+          "response": "{\n  \"english_country_name\": \"Svalbard and Jan Mayen\",\n  \"local_country_name\": \"Svalbard og Jan Mayen\"\n}"
+        },
+        {
+          "model": "openai/gpt-5.1",
+          "response": "{\"english_country_name\":\"Svalbard and Jan Mayen\",\"local_country_name\":\"Svalbard og Jan Mayen\"}"
+        }
+      ],
+      "grader": "{\"local_country_name\":\"Svalbard og Jan Mayen\"}"
+    }
+  },
+  {
+    "country_english": "Israel",
+    "alpha2": "il",
+    "final_local_name": "ישראל",
+    "cost": 0.0080123175,
+    "details": {
+      "translations": [
+        {
+          "model": "anthropic/claude-opus-4.5",
+          "response": "{\"english_country_name\":\"Israel\",\"local_country_name\":\"ישראל\"}"
+        },
+        {
+          "model": "google/gemini-3-pro-preview",
+          "response": "{\n\"english_country_name\": \"Israel\",\n\"local_country_name\": \"ישראל\"\n}"
+        },
+        {
+          "model": "openai/gpt-5.1",
+          "response": "{\"english_country_name\":\"Israel\",\"local_country_name\":\"ישראל\"}"
+        }
+      ],
+      "grader": "{\"local_country_name\":\"ישראל\"}"
+    }
+  },
+  {
+    "country_english": "Palestine, State of",
+    "alpha2": "ps",
+    "final_local_name": "فلسطين",
+    "cost": 0.0120143925,
+    "details": {
+      "translations": [
+        {
+          "model": "anthropic/claude-opus-4.5",
+          "response": "{\"english_country_name\":\"Palestine, State of\",\"local_country_name\":\"فلسطين\"}"
+        },
+        {
+          "model": "google/gemini-3-pro-preview",
+          "response": "{\n  \"english_country_name\": \"Palestine\",\n  \"local_country_name\": \"فلسطين\"\n}"
+        },
+        {
+          "model": "openai/gpt-5.1",
+          "response": "{\"english_country_name\":\"Palestine, State of\",\"local_country_name\":\"فلسطين\"}"
+        }
+      ],
+      "grader": "{\"local_country_name\":\"فلسطين\"}"
+    }
+  },
+  {
+    "country_english": "Sint Maarten (Dutch part)",
+    "alpha2": "sx",
+    "final_local_name": "Sint Maarten",
+    "cost": 0.0079281675,
+    "details": {
+      "translations": [
+        {
+          "model": "anthropic/claude-opus-4.5",
+          "response": "{\"english_country_name\":\"Sint Maarten (Dutch part)\",\"local_country_name\":\"Sint Maarten\"}"
+        },
+        {
+          "model": "google/gemini-3-pro-preview",
+          "response": "{\n  \"english_country_name\": \"Sint Maarten\",\n  \"local_country_name\": \"Sint Maarten\"\n}"
+        },
+        {
+          "model": "openai/gpt-5.1",
+          "response": "{\"english_country_name\":\"Sint Maarten (Dutch part)\",\"local_country_name\":\"Sint Maarten\"}"
+        }
+      ],
+      "grader": "{\"local_country_name\":\"Sint Maarten\"}"
+    }
+  },
+  {
+    "country_english": "Kenya",
+    "alpha2": "ke",
+    "final_local_name": "Kenya",
+    "cost": 0.0089246025,
+    "details": {
+      "translations": [
+        {
+          "model": "anthropic/claude-opus-4.5",
+          "response": "{\"english_country_name\":\"Kenya\",\"local_country_name\":\"Kenya\"}"
+        },
+        {
+          "model": "google/gemini-3-pro-preview",
+          "response": "{\n  \"english_country_name\": \"Kenya\",\n  \"local_country_name\": \"Kenya\"\n}"
+        },
+        {
+          "model": "openai/gpt-5.1",
+          "response": "{\"english_country_name\":\"Kenya\",\"local_country_name\":\"Kenya\"}"
+        }
+      ],
+      "grader": "{\"local_country_name\":\"Kenya\"}"
+    }
+  },
+  {
+    "country_english": "Ukraine",
+    "alpha2": "ua",
+    "final_local_name": "Україна",
+    "cost": 0.007165867500000001,
+    "details": {
+      "translations": [
+        {
+          "model": "anthropic/claude-opus-4.5",
+          "response": "{\"english_country_name\":\"Ukraine\",\"local_country_name\":\"Україна\"}"
+        },
+        {
+          "model": "google/gemini-3-pro-preview",
+          "response": "{\n  \"english_country_name\": \"Ukraine\",\n  \"local_country_name\": \"Україна\"\n}"
+        },
+        {
+          "model": "openai/gpt-5.1",
+          "response": "{\"english_country_name\":\"Ukraine\",\"local_country_name\":\"Україна\"}"
+        }
+      ],
+      "grader": "{\"local_country_name\":\"Україна\"}"
+    }
+  },
+  {
+    "country_english": "Bolivia, Plurinational State of",
+    "alpha2": "bo",
+    "final_local_name": "Bolivia",
+    "cost": 0.0116431425,
+    "details": {
+      "translations": [
+        {
+          "model": "anthropic/claude-opus-4.5",
+          "response": "{\"english_country_name\":\"Bolivia\",\"local_country_name\":\"Bolivia\"}"
+        },
+        {
+          "model": "google/gemini-3-pro-preview",
+          "response": "{\n  \"english_country_name\": \"Bolivia\",\n  \"local_country_name\": \"Bolivia\"\n}"
+        },
+        {
+          "model": "openai/gpt-5.1",
+          "response": "{\"english_country_name\":\"Bolivia\",\"local_country_name\":\"Bolivia\"}"
+        }
+      ],
+      "grader": "{\"local_country_name\":\"Bolivia\"}"
+    }
+  },
+  {
+    "country_english": "Madagascar",
+    "alpha2": "mg",
+    "final_local_name": "Madagasikara",
+    "cost": 0.0061684425,
+    "details": {
+      "translations": [
+        {
+          "model": "anthropic/claude-opus-4.5",
+          "response": "{\"english_country_name\":\"Madagascar\",\"local_country_name\":\"Madagasikara\"}"
+        },
+        {
+          "model": "google/gemini-3-pro-preview",
+          "response": "{\n  \"english_country_name\": \"Madagascar\",\n  \"local_country_name\": \"Madagasikara\"\n}"
+        },
+        {
+          "model": "openai/gpt-5.1",
+          "response": "{\"english_country_name\":\"Madagascar\",\"local_country_name\":\"Madagasikara\"}"
+        }
+      ],
+      "grader": "{\"local_country_name\":\"Madagasikara\"}"
+    }
+  },
+  {
+    "country_english": "Sao Tome and Principe",
+    "alpha2": "st",
+    "final_local_name": "São Tomé e Príncipe",
+    "cost": 0.0063288225,
+    "details": {
+      "translations": [
+        {
+          "model": "anthropic/claude-opus-4.5",
+          "response": "{\"english_country_name\":\"Sao Tome and Principe\",\"local_country_name\":\"São Tomé e Príncipe\"}"
+        },
+        {
+          "model": "google/gemini-3-pro-preview",
+          "response": "{\n  \"english_country_name\": \"Sao Tome and Principe\",\n  \"local_country_name\": \"São Tomé e Príncipe\"\n}"
+        },
+        {
+          "model": "openai/gpt-5.1",
+          "response": "{\"english_country_name\":\"Sao Tome and Principe\",\"local_country_name\":\"São Tomé e Príncipe\"}"
+        }
+      ],
+      "grader": "{\"local_country_name\":\"São Tomé e Príncipe\"}"
+    }
+  },
+  {
+    "country_english": "Pakistan",
+    "alpha2": "pk",
+    "final_local_name": "پاکستان",
+    "cost": 0.0072990225,
+    "details": {
+      "translations": [
+        {
+          "model": "anthropic/claude-opus-4.5",
+          "response": "{\"english_country_name\":\"Pakistan\",\"local_country_name\":\"پاکستان\"}"
+        },
+        {
+          "model": "google/gemini-3-pro-preview",
+          "response": "{\n  \"english_country_name\": \"Pakistan\",\n  \"local_country_name\": \"پاکستان\"\n}"
+        },
+        {
+          "model": "openai/gpt-5.1",
+          "response": "{\"english_country_name\":\"Pakistan\",\"local_country_name\":\"پاکستان\"}"
+        }
+      ],
+      "grader": "{\"local_country_name\":\"پاکستان\"}"
+    }
+  },
+  {
+    "country_english": "Seychelles",
+    "alpha2": "sc",
+    "final_local_name": "Sesel",
+    "cost": 0.0065292975000000005,
+    "details": {
+      "translations": [
+        {
+          "model": "anthropic/claude-opus-4.5",
+          "response": "{\"english_country_name\":\"Seychelles\",\"local_country_name\":\"Seychelles\"}"
+        },
+        {
+          "model": "google/gemini-3-pro-preview",
+          "response": "{\n  \"english_country_name\": \"Seychelles\",\n  \"local_country_name\": \"Sesel\"\n}"
+        },
+        {
+          "model": "openai/gpt-5.1",
+          "response": "{\"english_country_name\":\"Seychelles\",\"local_country_name\":\"Sesel\"}"
+        }
+      ],
+      "grader": "{\"local_country_name\":\"Sesel\"}"
+    }
+  },
+  {
+    "country_english": "Palau",
+    "alpha2": "pw",
+    "final_local_name": "Belau",
+    "cost": 0.0065387025,
+    "details": {
+      "translations": [
+        {
+          "model": "anthropic/claude-opus-4.5",
+          "response": "{\"english_country_name\":\"Palau\",\"local_country_name\":\"Belau\"}"
+        },
+        {
+          "model": "google/gemini-3-pro-preview",
+          "response": "{\n  \"english_country_name\": \"Palau\",\n  \"local_country_name\": \"Belau\"\n}"
+        },
+        {
+          "model": "openai/gpt-5.1",
+          "response": "{\"english_country_name\":\"Palau\",\"local_country_name\":\"Belau\"}"
+        }
+      ],
+      "grader": "{\"local_country_name\":\"Belau\"}"
+    }
+  },
+  {
+    "country_english": "Liechtenstein",
+    "alpha2": "li",
+    "final_local_name": "Liechtenstein",
+    "cost": 0.0059159925,
+    "details": {
+      "translations": [
+        {
+          "model": "anthropic/claude-opus-4.5",
+          "response": "{\"english_country_name\":\"Liechtenstein\",\"local_country_name\":\"Liechtenstein\"}"
+        },
+        {
+          "model": "google/gemini-3-pro-preview",
+          "response": "{\n  \"english_country_name\": \"Liechtenstein\",\n  \"local_country_name\": \"Liechtenstein\"\n}"
+        },
+        {
+          "model": "openai/gpt-5.1",
+          "response": "{\"english_country_name\":\"Liechtenstein\",\"local_country_name\":\"Liechtenstein\"}"
+        }
+      ],
+      "grader": "{\"local_country_name\":\"Liechtenstein\"}"
+    }
+  },
+  {
+    "country_english": "Germany",
+    "alpha2": "de",
+    "final_local_name": "Deutschland",
+    "cost": 0.0074970225,
+    "details": {
+      "translations": [
+        {
+          "model": "anthropic/claude-opus-4.5",
+          "response": "{\"english_country_name\":\"Germany\",\"local_country_name\":\"Deutschland\"}"
+        },
+        {
+          "model": "google/gemini-3-pro-preview",
+          "response": "{\n  \"english_country_name\": \"Germany\",\n  \"local_country_name\": \"Deutschland\"\n}"
+        },
+        {
+          "model": "openai/gpt-5.1",
+          "response": "{\"english_country_name\":\"Germany\",\"local_country_name\":\"Deutschland\"}"
+        }
+      ],
+      "grader": "{\"local_country_name\":\"Deutschland\"}"
+    }
+  },
+  {
+    "country_english": "Puerto Rico",
+    "alpha2": "pr",
+    "final_local_name": "Puerto Rico",
+    "cost": 0.005850652499999999,
+    "details": {
+      "translations": [
+        {
+          "model": "anthropic/claude-opus-4.5",
+          "response": "{\"english_country_name\":\"Puerto Rico\",\"local_country_name\":\"Puerto Rico\"}"
+        },
+        {
+          "model": "google/gemini-3-pro-preview",
+          "response": "{\n  \"english_country_name\": \"Puerto Rico\",\n  \"local_country_name\": \"Puerto Rico\"\n}"
+        },
+        {
+          "model": "openai/gpt-5.1",
+          "response": "{\"english_country_name\":\"Puerto Rico\",\"local_country_name\":\"Puerto Rico\"}"
+        }
+      ],
+      "grader": "{\"local_country_name\":\"Puerto Rico\"}"
+    }
+  },
+  {
+    "country_english": "Iran, Islamic Republic of",
+    "alpha2": "ir",
+    "final_local_name": "ایران",
+    "cost": 0.008474895,
+    "details": {
+      "translations": [
+        {
+          "model": "anthropic/claude-opus-4.5",
+          "response": "{\"english_country_name\":\"Iran\",\"local_country_name\":\"ایران\"}"
+        },
+        {
+          "model": "google/gemini-3-pro-preview",
+          "response": "{\n  \"english_country_name\": \"Iran\",\n  \"local_country_name\": \"ایران\"\n}"
+        },
+        {
+          "model": "openai/gpt-5.1",
+          "response": "{\"english_country_name\":\"Iran\",\"local_country_name\":\"ایران\"}"
+        }
+      ],
+      "grader": "{\"local_country_name\":\"ایران\"}"
+    }
+  },
+  {
+    "country_english": "Viet Nam",
+    "alpha2": "vn",
+    "final_local_name": "Việt Nam",
+    "cost": 0.0070599375,
+    "details": {
+      "translations": [
+        {
+          "model": "anthropic/claude-opus-4.5",
+          "response": "{\"english_country_name\":\"Vietnam\",\"local_country_name\":\"Việt Nam\"}"
+        },
+        {
+          "model": "google/gemini-3-pro-preview",
+          "response": "{\n  \"english_country_name\": \"Viet Nam\",\n  \"local_country_name\": \"Việt Nam\"\n}"
+        },
+        {
+          "model": "openai/gpt-5.1",
+          "response": "{\"english_country_name\":\"Viet Nam\",\"local_country_name\":\"Việt Nam\"}"
+        }
+      ],
+      "grader": "{\"local_country_name\":\"Việt Nam\"}"
+    }
+  },
+  {
+    "country_english": "American Samoa",
+    "alpha2": "as",
+    "final_local_name": "Amerika Sāmoa",
+    "cost": 0.0064733625000000005,
+    "details": {
+      "translations": [
+        {
+          "model": "anthropic/claude-opus-4.5",
+          "response": "{\"english_country_name\":\"American Samoa\",\"local_country_name\":\"Amerika Sāmoa\"}"
+        },
+        {
+          "model": "google/gemini-3-pro-preview",
+          "response": "{\n  \"english_country_name\": \"American Samoa\",\n  \"local_country_name\": \"Amerika Sāmoa\"\n}"
+        },
+        {
+          "model": "openai/gpt-5.1",
+          "response": "{\"english_country_name\":\"American Samoa\",\"local_country_name\":\"Amerika Sāmoa\"}"
+        }
+      ],
+      "grader": "{\"local_country_name\":\"Amerika Sāmoa\"}"
+    }
+  },
+  {
+    "country_english": "Finland",
+    "alpha2": "fi",
+    "final_local_name": "Suomi",
+    "cost": 0.0070950825,
+    "details": {
+      "translations": [
+        {
+          "model": "anthropic/claude-opus-4.5",
+          "response": "{\"english_country_name\":\"Finland\",\"local_country_name\":\"Suomi\"}"
+        },
+        {
+          "model": "google/gemini-3-pro-preview",
+          "response": "{\n  \"english_country_name\": \"Finland\",\n  \"local_country_name\": \"Suomi\"\n}"
+        },
+        {
+          "model": "openai/gpt-5.1",
+          "response": "{\"english_country_name\":\"Finland\",\"local_country_name\":\"Suomi\"}"
+        }
+      ],
+      "grader": "{\"local_country_name\":\"Suomi\"}"
+    }
+  },
+  {
+    "country_english": "United States Minor Outlying Islands",
+    "alpha2": "um",
+    "final_local_name": "United States Minor Outlying Islands",
+    "cost": 0.009221602500000002,
+    "details": {
+      "translations": [
+        {
+          "model": "anthropic/claude-opus-4.5",
+          "response": "{\"english_country_name\":\"United States Minor Outlying Islands\",\"local_country_name\":\"United States Minor Outlying Islands\"}"
+        },
+        {
+          "model": "google/gemini-3-pro-preview",
+          "response": "{\n  \"english_country_name\": \"United States Minor Outlying Islands\",\n  \"local_country_name\": \"United States Minor Outlying Islands\"\n}"
+        },
+        {
+          "model": "openai/gpt-5.1",
+          "response": "{\"english_country_name\":\"United States Minor Outlying Islands\",\"local_country_name\":\"United States Minor Outlying Islands\"}"
+        }
+      ],
+      "grader": "{\"local_country_name\":\"United States Minor Outlying Islands\"}"
+    }
+  },
+  {
+    "country_english": "Tajikistan",
+    "alpha2": "tj",
+    "final_local_name": "Тоҷикистон",
+    "cost": 0.0087912,
+    "details": {
+      "translations": [
+        {
+          "model": "anthropic/claude-opus-4.5",
+          "response": "{\"english_country_name\":\"Tajikistan\",\"local_country_name\":\"Тоҷикистон\"}"
+        },
+        {
+          "model": "google/gemini-3-pro-preview",
+          "response": "{\n  \"english_country_name\": \"Tajikistan\",\n  \"local_country_name\": \"Тоҷикистон\"\n}"
+        },
+        {
+          "model": "openai/gpt-5.1",
+          "response": "{\"english_country_name\":\"Tajikistan\",\"local_country_name\":\"Тоҷикистон\"}"
+        }
+      ],
+      "grader": "{\"local_country_name\":\"Тоҷикистон\"}"
+    }
+  },
+  {
+    "country_english": "Equatorial Guinea",
+    "alpha2": "gq",
+    "final_local_name": "Guinea Ecuatorial",
+    "cost": 0.006107805,
+    "details": {
+      "translations": [
+        {
+          "model": "anthropic/claude-opus-4.5",
+          "response": "{\"english_country_name\":\"Equatorial Guinea\",\"local_country_name\":\"Guinea Ecuatorial\"}"
+        },
+        {
+          "model": "google/gemini-3-pro-preview",
+          "response": "{\n  \"english_country_name\": \"Equatorial Guinea\",\n  \"local_country_name\": \"Guinea Ecuatorial\"\n}"
+        },
+        {
+          "model": "openai/gpt-5.1",
+          "response": "{\"english_country_name\":\"Equatorial Guinea\",\"local_country_name\":\"Guinea Ecuatorial\"}"
+        }
+      ],
+      "grader": "{\"local_country_name\":\"Guinea Ecuatorial\"}"
+    }
+  },
+  {
+    "country_english": "Réunion",
+    "alpha2": "re",
+    "final_local_name": "La Réunion",
+    "cost": 0.011947815,
+    "details": {
+      "translations": [
+        {
+          "model": "anthropic/claude-opus-4.5",
+          "response": "{\"english_country_name\":\"Réunion\",\"local_country_name\":\"La Réunion\"}"
+        },
+        {
+          "model": "google/gemini-3-pro-preview",
+          "response": "{\n  \"english_country_name\": \"Réunion\",\n  \"local_country_name\": \"La Réunion\"\n}"
+        },
+        {
+          "model": "openai/gpt-5.1",
+          "response": "{\"english_country_name\":\"Réunion\",\"local_country_name\":\"La Réunion\"}"
+        }
+      ],
+      "grader": "{\"local_country_name\":\"La Réunion\"}"
+    }
+  },
+  {
+    "country_english": "Comoros",
+    "alpha2": "km",
+    "final_local_name": "Komori",
+    "cost": 0.0082890225,
+    "details": {
+      "translations": [
+        {
+          "model": "anthropic/claude-opus-4.5",
+          "response": "{\"english_country_name\":\"Comoros\",\"local_country_name\":\"Komori\"}"
+        },
+        {
+          "model": "google/gemini-3-pro-preview",
+          "response": "{\n  \"english_country_name\": \"Comoros\",\n  \"local_country_name\": \"Komori\"\n}"
+        },
+        {
+          "model": "openai/gpt-5.1",
+          "response": "{\"english_country_name\":\"Comoros\",\"local_country_name\":\"Komori\"}"
+        }
+      ],
+      "grader": "{\"local_country_name\":\"Komori\"}"
+    }
+  },
+  {
+    "country_english": "Suriname",
+    "alpha2": "sr",
+    "final_local_name": "Suriname",
+    "cost": 0.007758382500000001,
+    "details": {
+      "translations": [
+        {
+          "model": "anthropic/claude-opus-4.5",
+          "response": "{\"english_country_name\":\"Suriname\",\"local_country_name\":\"Suriname\"}"
+        },
+        {
+          "model": "google/gemini-3-pro-preview",
+          "response": "{\n  \"english_country_name\": \"Suriname\",\n  \"local_country_name\": \"Suriname\"\n}"
+        },
+        {
+          "model": "openai/gpt-5.1",
+          "response": "{\"english_country_name\":\"Suriname\",\"local_country_name\":\"Suriname\"}"
+        }
+      ],
+      "grader": "{\"local_country_name\":\"Suriname\"}"
+    }
+  },
+  {
+    "country_english": "Jamaica",
+    "alpha2": "jm",
+    "final_local_name": "Jamaica",
+    "cost": 0.011608492500000001,
+    "details": {
+      "translations": [
+        {
+          "model": "anthropic/claude-opus-4.5",
+          "response": "{\"english_country_name\":\"Jamaica\",\"local_country_name\":\"Jamaica\"}"
+        },
+        {
+          "model": "google/gemini-3-pro-preview",
+          "response": "{\n  \"english_country_name\": \"Jamaica\",\n  \"local_country_name\": \"Jamaica\"\n}"
+        },
+        {
+          "model": "openai/gpt-5.1",
+          "response": "{\"english_country_name\":\"Jamaica\",\"local_country_name\":\"Jamaica\"}"
+        }
+      ],
+      "grader": "{\"local_country_name\":\"Jamaica\"}"
+    }
+  },
+  {
+    "country_english": "Zimbabwe",
+    "alpha2": "zw",
+    "final_local_name": "Zimbabwe",
+    "cost": 0.0075415725,
+    "details": {
+      "translations": [
+        {
+          "model": "anthropic/claude-opus-4.5",
+          "response": "{\"english_country_name\":\"Zimbabwe\",\"local_country_name\":\"Zimbabwe\"}"
+        },
+        {
+          "model": "google/gemini-3-pro-preview",
+          "response": "{\n  \"english_country_name\": \"Zimbabwe\",\n  \"local_country_name\": \"Zimbabwe\"\n}"
+        },
+        {
+          "model": "openai/gpt-5.1",
+          "response": "{\"english_country_name\":\"Zimbabwe\",\"local_country_name\":\"Zimbabwe\"}"
+        }
+      ],
+      "grader": "{\"local_country_name\":\"Zimbabwe\"}"
+    }
+  },
+  {
+    "country_english": "Saudi Arabia",
+    "alpha2": "sa",
+    "final_local_name": "المملكة العربية السعودية",
+    "cost": 0.0111258675,
+    "details": {
+      "translations": [
+        {
+          "model": "anthropic/claude-opus-4.5",
+          "response": "{\"english_country_name\":\"Saudi Arabia\",\"local_country_name\":\"المملكة العربية السعودية\"}"
+        },
+        {
+          "model": "google/gemini-3-pro-preview",
+          "response": "{\n  \"english_country_name\": \"Saudi Arabia\",\n  \"local_country_name\": \"المملكة العربية السعودية\"\n}"
+        },
+        {
+          "model": "openai/gpt-5.1",
+          "response": "{\"english_country_name\":\"Saudi Arabia\",\"local_country_name\":\"المملكة العربية السعودية\"}"
+        }
+      ],
+      "grader": "{\"local_country_name\":\"المملكة العربية السعودية\"}"
+    }
+  },
+  {
+    "country_english": "Tuvalu",
+    "alpha2": "tv",
+    "final_local_name": "Tuvalu",
+    "cost": 0.0057793725,
+    "details": {
+      "translations": [
+        {
+          "model": "anthropic/claude-opus-4.5",
+          "response": "{\"english_country_name\":\"Tuvalu\",\"local_country_name\":\"Tuvalu\"}"
+        },
+        {
+          "model": "google/gemini-3-pro-preview",
+          "response": "{\n  \"english_country_name\": \"Tuvalu\",\n  \"local_country_name\": \"Tuvalu\"\n}"
+        },
+        {
+          "model": "openai/gpt-5.1",
+          "response": "{\"english_country_name\":\"Tuvalu\",\"local_country_name\":\"Tuvalu\"}"
+        }
+      ],
+      "grader": "{\"local_country_name\":\"Tuvalu\"}"
+    }
+  },
+  {
+    "country_english": "Congo, Democratic Republic of the",
+    "alpha2": "cd",
+    "final_local_name": "République démocratique du Congo",
+    "cost": 0.012383910000000001,
+    "details": {
+      "translations": [
+        {
+          "model": "anthropic/claude-opus-4.5",
+          "response": "{\"english_country_name\":\"Congo, Democratic Republic of the\",\"local_country_name\":\"République démocratique du Congo\"}"
+        },
+        {
+          "model": "google/gemini-3-pro-preview",
+          "response": "{\n  \"english_country_name\": \"Congo, Democratic Republic of the\",\n  \"local_country_name\": \"République démocratique du Congo\"\n}"
+        },
+        {
+          "model": "openai/gpt-5.1",
+          "response": "{\"english_country_name\":\"Congo, Democratic Republic of the\",\"local_country_name\":\"République démocratique du Congo\"}"
+        }
+      ],
+      "grader": "{\"local_country_name\":\"République démocratique du Congo\"}"
+    }
+  },
+  {
+    "country_english": "Slovenia",
+    "alpha2": "si",
+    "final_local_name": "Slovenija",
+    "cost": 0.0076633425,
+    "details": {
+      "translations": [
+        {
+          "model": "anthropic/claude-opus-4.5",
+          "response": "{\"english_country_name\":\"Slovenia\",\"local_country_name\":\"Slovenija\"}"
+        },
+        {
+          "model": "google/gemini-3-pro-preview",
+          "response": "{\n  \"english_country_name\": \"Slovenia\",\n  \"local_country_name\": \"Slovenija\"\n}"
+        },
+        {
+          "model": "openai/gpt-5.1",
+          "response": "{\"english_country_name\":\"Slovenia\",\"local_country_name\":\"Slovenija\"}"
+        }
+      ],
+      "grader": "{\"local_country_name\":\"Slovenija\"}"
+    }
+  },
+  {
+    "country_english": "Wallis and Futuna",
+    "alpha2": "wf",
+    "final_local_name": "Wallis-et-Futuna",
+    "cost": 0.0106491825,
+    "details": {
+      "translations": [
+        {
+          "model": "anthropic/claude-opus-4.5",
+          "response": "{\"english_country_name\":\"Wallis and Futuna\",\"local_country_name\":\"Wallis-et-Futuna\"}"
+        },
+        {
+          "model": "google/gemini-3-pro-preview",
+          "response": " {\n  \"english_country_name\": \"Wallis and Futuna\",\n  \"local_country_name\": \"Wallis-et-Futuna\"\n}"
+        },
+        {
+          "model": "openai/gpt-5.1",
+          "response": "{\"english_country_name\":\"Wallis and Futuna\",\"local_country_name\":\"Wallis-et-Futuna\"}"
+        }
+      ],
+      "grader": "{\"local_country_name\":\"Wallis-et-Futuna\"}"
+    }
+  },
+  {
+    "country_english": "Honduras",
+    "alpha2": "hn",
+    "final_local_name": "Honduras",
+    "cost": 0.0069733125,
+    "details": {
+      "translations": [
+        {
+          "model": "anthropic/claude-opus-4.5",
+          "response": "{\"english_country_name\":\"Honduras\",\"local_country_name\":\"Honduras\"}"
+        },
+        {
+          "model": "google/gemini-3-pro-preview",
+          "response": "{\n  \"english_country_name\": \"Honduras\",\n  \"local_country_name\": \"Honduras\"\n}"
+        },
+        {
+          "model": "openai/gpt-5.1",
+          "response": "{\"english_country_name\":\"Honduras\",\"local_country_name\":\"Honduras\"}"
+        }
+      ],
+      "grader": "{\"local_country_name\":\"Honduras\"}"
+    }
+  },
+  {
+    "country_english": "Sri Lanka",
+    "alpha2": "lk",
+    "final_local_name": "ශ්‍රී ලංකාව",
+    "cost": 0.0099834075,
+    "details": {
+      "translations": [
+        {
+          "model": "anthropic/claude-opus-4.5",
+          "response": "{\"english_country_name\":\"Sri Lanka\",\"local_country_name\":\"ශ්‍රී ලංකාව\"}"
+        },
+        {
+          "model": "google/gemini-3-pro-preview",
+          "response": "{\n  \"english_country_name\": \"Sri Lanka\",\n  \"local_country_name\": \"ශ්‍රී ලංකා\"\n}"
+        },
+        {
+          "model": "openai/gpt-5.1",
+          "response": "{\"english_country_name\":\"Sri Lanka\",\"local_country_name\":\"ශ්‍රී ලංකාව\"}"
+        }
+      ],
+      "grader": "{\"local_country_name\":\"ශ්‍රී ලංකාව\"}"
+    }
+  },
+  {
+    "country_english": "Kazakhstan",
+    "alpha2": "kz",
+    "final_local_name": "Қазақстан",
+    "cost": 0.010984049999999999,
+    "details": {
+      "translations": [
+        {
+          "model": "anthropic/claude-opus-4.5",
+          "response": "{\"english_country_name\":\"Kazakhstan\",\"local_country_name\":\"Қазақстан\"}"
+        },
+        {
+          "model": "google/gemini-3-pro-preview",
+          "response": "{\n  \"english_country_name\": \"Kazakhstan\",\n  \"local_country_name\": \"Қазақстан\"\n}"
+        },
+        {
+          "model": "openai/gpt-5.1",
+          "response": "{\"english_country_name\":\"Kazakhstan\",\"local_country_name\":\"Қазақстан\"}"
+        }
+      ],
+      "grader": "{\"local_country_name\":\"Қазақстан\"}"
+    }
+  },
+  {
+    "country_english": "Haiti",
+    "alpha2": "ht",
+    "final_local_name": "Ayiti",
+    "cost": 0.0071594325,
+    "details": {
+      "translations": [
+        {
+          "model": "anthropic/claude-opus-4.5",
+          "response": "{\"english_country_name\":\"Haiti\",\"local_country_name\":\"Ayiti\"}"
+        },
+        {
+          "model": "google/gemini-3-pro-preview",
+          "response": "{\n  \"english_country_name\": \"Haiti\",\n  \"local_country_name\": \"Ayiti\"\n}"
+        },
+        {
+          "model": "openai/gpt-5.1",
+          "response": "{\"english_country_name\":\"Haiti\",\"local_country_name\":\"Ayiti\"}"
+        }
+      ],
+      "grader": "{\"local_country_name\":\"Ayiti\"}"
+    }
+  },
+  {
+    "country_english": "Burkina Faso",
+    "alpha2": "bf",
+    "final_local_name": "Burkina Faso",
+    "cost": 0.0074069324999999995,
+    "details": {
+      "translations": [
+        {
+          "model": "anthropic/claude-opus-4.5",
+          "response": "{\"english_country_name\":\"Burkina Faso\",\"local_country_name\":\"Burkina Faso\"}"
+        },
+        {
+          "model": "google/gemini-3-pro-preview",
+          "response": "{\n  \"english_country_name\": \"Burkina Faso\",\n  \"local_country_name\": \"Burkina Faso\"\n}"
+        },
+        {
+          "model": "openai/gpt-5.1",
+          "response": "{\"english_country_name\":\"Burkina Faso\",\"local_country_name\":\"Burkina Faso\"}"
+        }
+      ],
+      "grader": "{\"local_country_name\":\"Burkina Faso\"}"
+    }
+  },
+  {
+    "country_english": "Spain",
+    "alpha2": "es",
+    "final_local_name": "España",
+    "cost": 0.008275162499999999,
+    "details": {
+      "translations": [
+        {
+          "model": "anthropic/claude-opus-4.5",
+          "response": "{\"english_country_name\":\"Spain\",\"local_country_name\":\"España\"}"
+        },
+        {
+          "model": "google/gemini-3-pro-preview",
+          "response": "{\n  \"english_country_name\": \"Spain\",\n  \"local_country_name\": \"España\"\n}"
+        },
+        {
+          "model": "openai/gpt-5.1",
+          "response": "{\"english_country_name\":\"Spain\",\"local_country_name\":\"España\"}"
+        }
+      ],
+      "grader": "{\"local_country_name\":\"España\"}"
+    }
+  },
+  {
+    "country_english": "Bhutan",
+    "alpha2": "bt",
+    "final_local_name": "འབྲུག་ཡུལ་",
+    "cost": 0.0107016525,
+    "details": {
+      "translations": [
+        {
+          "model": "anthropic/claude-opus-4.5",
+          "response": "{\"english_country_name\":\"Bhutan\",\"local_country_name\":\"འབྲུག་ཡུལ\"}"
+        },
+        {
+          "model": "google/gemini-3-pro-preview",
+          "response": "{\n  \"english_country_name\": \"Bhutan\",\n  \"local_country_name\": \"འབྲུག་ཡུལ་\"\n}"
+        },
+        {
+          "model": "openai/gpt-5.1",
+          "response": "{\"english_country_name\":\"Bhutan\",\"local_country_name\":\"འབྲུག་ཡུལ་\"}"
+        }
+      ],
+      "grader": "{\"local_country_name\":\"འབྲུག་ཡུལ་\"}"
+    }
+  },
+  {
+    "country_english": "Myanmar",
+    "alpha2": "mm",
+    "final_local_name": "မြန်မာ",
+    "cost": 0.010866487499999999,
+    "details": {
+      "translations": [
+        {
+          "model": "anthropic/claude-opus-4.5",
+          "response": "{\"english_country_name\":\"Myanmar\",\"local_country_name\":\"မြန်မာ\"}"
+        },
+        {
+          "model": "google/gemini-3-pro-preview",
+          "response": "{\n  \"english_country_name\": \"Myanmar\",\n  \"local_country_name\": \"မြန်မာ\"\n}"
+        },
+        {
+          "model": "openai/gpt-5.1",
+          "response": "{\"english_country_name\":\"Myanmar\",\"local_country_name\":\"မြန်မာ\"}"
+        }
+      ],
+      "grader": "{\"local_country_name\":\"မြန်မာ\"}"
+    }
+  },
+  {
+    "country_english": "Tokelau",
+    "alpha2": "tk",
+    "final_local_name": "Tokelau",
+    "cost": 0.0086503725,
+    "details": {
+      "translations": [
+        {
+          "model": "anthropic/claude-opus-4.5",
+          "response": "{\"english_country_name\":\"Tokelau\",\"local_country_name\":\"Tokelau\"}"
+        },
+        {
+          "model": "google/gemini-3-pro-preview",
+          "response": "{\n  \"english_country_name\": \"Tokelau\",\n  \"local_country_name\": \"Tokelau\"\n}"
+        },
+        {
+          "model": "openai/gpt-5.1",
+          "response": "{\"english_country_name\":\"Tokelau\",\"local_country_name\":\"Tokelau\"}"
+        }
+      ],
+      "grader": "{\"local_country_name\":\"Tokelau\"}"
+    }
+  },
+  {
+    "country_english": "Fiji",
+    "alpha2": "fj",
+    "final_local_name": "Viti",
+    "cost": 0.0112421925,
+    "details": {
+      "translations": [
+        {
+          "model": "anthropic/claude-opus-4.5",
+          "response": "{\"english_country_name\":\"Fiji\",\"local_country_name\":\"Viti\"}"
+        },
+        {
+          "model": "google/gemini-3-pro-preview",
+          "response": "{\n  \"english_country_name\": \"Fiji\",\n  \"local_country_name\": \"Viti\"\n}"
+        },
+        {
+          "model": "openai/gpt-5.1",
+          "response": "{\"english_country_name\":\"Fiji\",\"local_country_name\":\"Viti\"}"
+        }
+      ],
+      "grader": "{\"local_country_name\":\"Viti\"}"
+    }
+  },
+  {
+    "country_english": "Belize",
+    "alpha2": "bz",
+    "final_local_name": "Belize",
+    "cost": 0.0097235325,
+    "details": {
+      "translations": [
+        {
+          "model": "anthropic/claude-opus-4.5",
+          "response": "{\"english_country_name\":\"Belize\",\"local_country_name\":\"Belize\"}"
+        },
+        {
+          "model": "google/gemini-3-pro-preview",
+          "response": "{\n  \"english_country_name\": \"Belize\",\n  \"local_country_name\": \"Belize\"\n}"
+        },
+        {
+          "model": "openai/gpt-5.1",
+          "response": "{\"english_country_name\":\"Belize\",\"local_country_name\":\"Belize\"}"
+        }
+      ],
+      "grader": "{\"local_country_name\":\"Belize\"}"
+    }
+  },
+  {
+    "country_english": "Iceland",
+    "alpha2": "is",
+    "final_local_name": "Ísland",
+    "cost": 0.007719525,
+    "details": {
+      "translations": [
+        {
+          "model": "anthropic/claude-opus-4.5",
+          "response": "{\"english_country_name\":\"Iceland\",\"local_country_name\":\"Ísland\"}"
+        },
+        {
+          "model": "google/gemini-3-pro-preview",
+          "response": "{\n  \"english_country_name\": \"Iceland\",\n  \"local_country_name\": \"Ísland\"\n}"
+        },
+        {
+          "model": "openai/gpt-5.1",
+          "response": "{\"english_country_name\":\"Iceland\",\"local_country_name\":\"Ísland\"}"
+        }
+      ],
+      "grader": "{\"local_country_name\":\"Ísland\"}"
+    }
+  },
+  {
+    "country_english": "Morocco",
+    "alpha2": "ma",
+    "final_local_name": "المغرب",
+    "cost": 0.0096680925,
+    "details": {
+      "translations": [
+        {
+          "model": "anthropic/claude-opus-4.5",
+          "response": "{\"english_country_name\":\"Morocco\",\"local_country_name\":\"المغرب\"}"
+        },
+        {
+          "model": "google/gemini-3-pro-preview",
+          "response": "{\n  \"english_country_name\": \"Morocco\",\n  \"local_country_name\": \"المغرب\"\n}"
+        },
+        {
+          "model": "openai/gpt-5.1",
+          "response": "{\"english_country_name\":\"Morocco\",\"local_country_name\":\"المغرب\"}"
+        }
+      ],
+      "grader": "{\"local_country_name\":\"المغرب\"}"
+    }
+  },
+  {
+    "country_english": "Saint Pierre and Miquelon",
+    "alpha2": "pm",
+    "final_local_name": "Saint-Pierre-et-Miquelon",
+    "cost": 0.008790952500000001,
+    "details": {
+      "translations": [
+        {
+          "model": "anthropic/claude-opus-4.5",
+          "response": "{\"english_country_name\":\"Saint Pierre and Miquelon\",\"local_country_name\":\"Saint-Pierre-et-Miquelon\"}"
+        },
+        {
+          "model": "google/gemini-3-pro-preview",
+          "response": "{\n  \"english_country_name\": \"Saint Pierre and Miquelon\",\n  \"local_country_name\": \"Saint-Pierre-et-Miquelon\"\n}"
+        },
+        {
+          "model": "openai/gpt-5.1",
+          "response": "{\"english_country_name\":\"Saint Pierre and Miquelon\",\"local_country_name\":\"Saint-Pierre-et-Miquelon\"}"
+        }
+      ],
+      "grader": "{\"local_country_name\":\"Saint-Pierre-et-Miquelon\"}"
+    }
+  },
+  {
+    "country_english": "French Southern Territories",
+    "alpha2": "tf",
+    "final_local_name": "Terres australes françaises",
+    "cost": 0.0099180675,
+    "details": {
+      "translations": [
+        {
+          "model": "anthropic/claude-opus-4.5",
+          "response": "{\"english_country_name\":\"French Southern Territories\",\"local_country_name\":\"Terres australes françaises\"}"
+        },
+        {
+          "model": "google/gemini-3-pro-preview",
+          "response": "{\n  \"english_country_name\": \"French Southern Territories\",\n  \"local_country_name\": \"Terres australes et antarctiques françaises\"\n}"
+        },
+        {
+          "model": "openai/gpt-5.1",
+          "response": "{\"english_country_name\":\"French Southern Territories\",\"local_country_name\":\"Terres australes françaises\"}"
+        }
+      ],
+      "grader": "{\"local_country_name\":\"Terres australes françaises\"}"
+    }
+  },
+  {
+    "country_english": "Sierra Leone",
+    "alpha2": "sl",
+    "final_local_name": "Sierra Leone",
+    "cost": 0.0092067525,
+    "details": {
+      "translations": [
+        {
+          "model": "anthropic/claude-opus-4.5",
+          "response": "{\"english_country_name\":\"Sierra Leone\",\"local_country_name\":\"Sierra Leone\"}"
+        },
+        {
+          "model": "google/gemini-3-pro-preview",
+          "response": "{\n  \"english_country_name\": \"Sierra Leone\",\n  \"local_country_name\": \"Sierra Leone\"\n}"
+        },
+        {
+          "model": "openai/gpt-5.1",
+          "response": "{\"english_country_name\":\"Sierra Leone\",\"local_country_name\":\"Sierra Leone\"}"
+        }
+      ],
+      "grader": "{\"local_country_name\":\"Sierra Leone\"}"
+    }
+  },
+  {
+    "country_english": "Denmark",
+    "alpha2": "dk",
+    "final_local_name": "Danmark",
+    "cost": 0.007641067499999999,
+    "details": {
+      "translations": [
+        {
+          "model": "anthropic/claude-opus-4.5",
+          "response": "{\"english_country_name\":\"Denmark\",\"local_country_name\":\"Danmark\"}"
+        },
+        {
+          "model": "google/gemini-3-pro-preview",
+          "response": "{\n\"english_country_name\": \"Denmark\",\n\"local_country_name\": \"Danmark\"\n}"
+        },
+        {
+          "model": "openai/gpt-5.1",
+          "response": "{\"english_country_name\":\"Denmark\",\"local_country_name\":\"Danmark\"}"
+        }
+      ],
+      "grader": "{\"local_country_name\":\"Danmark\"}"
+    }
+  },
+  {
+    "country_english": "Switzerland",
+    "alpha2": "ch",
+    "final_local_name": "Schweiz",
+    "cost": 0.008332335,
+    "details": {
+      "translations": [
+        {
+          "model": "anthropic/claude-opus-4.5",
+          "response": "{\"english_country_name\":\"Switzerland\",\"local_country_name\":\"Schweiz\"}"
+        },
+        {
+          "model": "google/gemini-3-pro-preview",
+          "response": "{\n  \"english_country_name\": \"Switzerland\",\n  \"local_country_name\": \"Schweiz\"\n}"
+        },
+        {
+          "model": "openai/gpt-5.1",
+          "response": "{\"english_country_name\":\"Switzerland\",\"local_country_name\":\"Schweiz\"}"
+        }
+      ],
+      "grader": "{\"local_country_name\":\"Schweiz\"}"
+    }
+  },
+  {
+    "country_english": "Montenegro",
+    "alpha2": "me",
+    "final_local_name": "Crna Gora",
+    "cost": 0.010435837500000001,
+    "details": {
+      "translations": [
+        {
+          "model": "anthropic/claude-opus-4.5",
+          "response": "{\"english_country_name\":\"Montenegro\",\"local_country_name\":\"Crna Gora\"}"
+        },
+        {
+          "model": "google/gemini-3-pro-preview",
+          "response": "{\n  \"english_country_name\": \"Montenegro\",\n  \"local_country_name\": \"Crna Gora\"\n}"
+        },
+        {
+          "model": "openai/gpt-5.1",
+          "response": "{\"english_country_name\":\"Montenegro\",\"local_country_name\":\"Crna Gora\"}"
+        }
+      ],
+      "grader": "{\"local_country_name\":\"Crna Gora\"}"
+    }
+  },
+  {
+    "country_english": "Zambia",
+    "alpha2": "zm",
+    "final_local_name": "Zambia",
+    "cost": 0.0074514825,
+    "details": {
+      "translations": [
+        {
+          "model": "anthropic/claude-opus-4.5",
+          "response": "{\"english_country_name\":\"Zambia\",\"local_country_name\":\"Zambia\"}"
+        },
+        {
+          "model": "google/gemini-3-pro-preview",
+          "response": "{\n  \"english_country_name\": \"Zambia\",\n  \"local_country_name\": \"Zambia\"\n}"
+        },
+        {
+          "model": "openai/gpt-5.1",
+          "response": "{\"english_country_name\":\"Zambia\",\"local_country_name\":\"Zambia\"}"
+        }
+      ],
+      "grader": "{\"local_country_name\":\"Zambia\"}"
+    }
+  },
+  {
+    "country_english": "Uzbekistan",
+    "alpha2": "uz",
+    "final_local_name": "Oʻzbekiston",
+    "cost": 0.009605475,
+    "details": {
+      "translations": [
+        {
+          "model": "anthropic/claude-opus-4.5",
+          "response": "{\"english_country_name\":\"Uzbekistan\",\"local_country_name\":\"Oʻzbekiston\"}"
+        },
+        {
+          "model": "google/gemini-3-pro-preview",
+          "response": "{\n  \"english_country_name\": \"Uzbekistan\",\n  \"local_country_name\": \"Oʻzbekiston\"\n}"
+        },
+        {
+          "model": "openai/gpt-5.1",
+          "response": "{\"english_country_name\":\"Uzbekistan\",\"local_country_name\":\"Oʻzbekiston\"}"
+        }
+      ],
+      "grader": "{\"local_country_name\":\"Oʻzbekiston\"}"
+    }
+  },
+  {
+    "country_english": "Serbia",
+    "alpha2": "rs",
+    "final_local_name": "Србија",
+    "cost": 0.010444747499999999,
+    "details": {
+      "translations": [
+        {
+          "model": "anthropic/claude-opus-4.5",
+          "response": "{\"english_country_name\":\"Serbia\",\"local_country_name\":\"Србија\"}"
+        },
+        {
+          "model": "google/gemini-3-pro-preview",
+          "response": "{\n  \"english_country_name\": \"Serbia\",\n  \"local_country_name\": \"Србија\"\n}"
+        },
+        {
+          "model": "openai/gpt-5.1",
+          "response": "{\"english_country_name\":\"Serbia\",\"local_country_name\":\"Србија\"}"
+        }
+      ],
+      "grader": "{\"local_country_name\":\"Србија\"}"
+    }
+  },
+  {
+    "country_english": "Cabo Verde",
+    "alpha2": "cv",
+    "final_local_name": "Cabo Verde",
+    "cost": 0.018539482500000003,
+    "details": {
+      "translations": [
+        {
+          "model": "anthropic/claude-opus-4.5",
+          "response": "{\"english_country_name\":\"Cabo Verde\",\"local_country_name\":\"Cabo Verde\"}"
+        },
+        {
+          "model": "google/gemini-3-pro-preview",
+          "response": "{\n  \"english_country_name\": \"Cabo Verde\",\n  \"local_country_name\": \"Cabo Verde\"\n}"
+        },
+        {
+          "model": "openai/gpt-5.1",
+          "response": "{\"english_country_name\":\"Cabo Verde\",\"local_country_name\":\"Cabo Verde\"}"
+        }
+      ],
+      "grader": "{\"local_country_name\":\"Cabo Verde\"}"
+    }
+  },
+  {
+    "country_english": "South Georgia and the South Sandwich Islands",
+    "alpha2": "gs",
+    "final_local_name": "South Georgia and the South Sandwich Islands",
+    "cost": 0.009250312499999998,
+    "details": {
+      "translations": [
+        {
+          "model": "anthropic/claude-opus-4.5",
+          "response": "{\"english_country_name\":\"South Georgia and the South Sandwich Islands\",\"local_country_name\":\"South Georgia and the South Sandwich Islands\"}"
+        },
+        {
+          "model": "google/gemini-3-pro-preview",
+          "response": "{\n  \"english_country_name\": \"South Georgia and the South Sandwich Islands\",\n  \"local_country_name\": \"South Georgia and the South Sandwich Islands\"\n}"
+        },
+        {
+          "model": "openai/gpt-5.1",
+          "response": "{\"english_country_name\":\"South Georgia and the South Sandwich Islands\",\"local_country_name\":\"South Georgia and the South Sandwich Islands\"}"
+        }
+      ],
+      "grader": "{\"local_country_name\":\"South Georgia and the South Sandwich Islands\"}"
+    }
+  },
+  {
+    "country_english": "Guinea-Bissau",
+    "alpha2": "gw",
+    "final_local_name": "Guiné-Bissau",
+    "cost": 0.0079454925,
+    "details": {
+      "translations": [
+        {
+          "model": "anthropic/claude-opus-4.5",
+          "response": "{\"english_country_name\":\"Guinea-Bissau\",\"local_country_name\":\"Guiné-Bissau\"}"
+        },
+        {
+          "model": "google/gemini-3-pro-preview",
+          "response": "{\n  \"english_country_name\": \"Guinea-Bissau\",\n  \"local_country_name\": \"Guiné-Bissau\"\n}"
+        },
+        {
+          "model": "openai/gpt-5.1",
+          "response": "{\"english_country_name\":\"Guinea-Bissau\",\"local_country_name\":\"Guiné-Bissau\"}"
+        }
+      ],
+      "grader": "{\"local_country_name\":\"Guiné-Bissau\"}"
+    }
+  },
+  {
+    "country_english": "Lesotho",
+    "alpha2": "ls",
+    "final_local_name": "Lesotho",
+    "cost": 0.0079672725,
+    "details": {
+      "translations": [
+        {
+          "model": "anthropic/claude-opus-4.5",
+          "response": "{\"english_country_name\":\"Lesotho\",\"local_country_name\":\"Lesotho\"}"
+        },
+        {
+          "model": "google/gemini-3-pro-preview",
+          "response": "{\n  \"english_country_name\": \"Lesotho\",\n  \"local_country_name\": \"Lesotho\"\n}"
+        },
+        {
+          "model": "openai/gpt-5.1",
+          "response": "{\"english_country_name\":\"Lesotho\",\"local_country_name\":\"Lesotho\"}"
+        }
+      ],
+      "grader": "{\"local_country_name\":\"Lesotho\"}"
+    }
+  },
+  {
+    "country_english": "Thailand",
+    "alpha2": "th",
+    "final_local_name": "ประเทศไทย",
+    "cost": 0.009154282500000001,
+    "details": {
+      "translations": [
+        {
+          "model": "anthropic/claude-opus-4.5",
+          "response": "{\"english_country_name\":\"Thailand\",\"local_country_name\":\"ประเทศไทย\"}"
+        },
+        {
+          "model": "google/gemini-3-pro-preview",
+          "response": "{\"english_country_name\": \"Thailand\", \"local_country_name\": \"ประเทศไทย\"}"
+        },
+        {
+          "model": "openai/gpt-5.1",
+          "response": "{\"english_country_name\":\"Thailand\",\"local_country_name\":\"ประเทศไทย\"}"
+        }
+      ],
+      "grader": "{\"local_country_name\":\"ประเทศไทย\"}"
+    }
+  },
+  {
+    "country_english": "New Zealand",
+    "alpha2": "nz",
+    "final_local_name": "New Zealand",
+    "cost": 0.0159714225,
+    "details": {
+      "translations": [
+        {
+          "model": "anthropic/claude-opus-4.5",
+          "response": "{\"english_country_name\":\"New Zealand\",\"local_country_name\":\"New Zealand\"}"
+        },
+        {
+          "model": "google/gemini-3-pro-preview",
+          "response": "{\n  \"english_country_name\": \"New Zealand\",\n  \"local_country_name\": \"New Zealand\"\n}"
+        },
+        {
+          "model": "openai/gpt-5.1",
+          "response": "{\"english_country_name\":\"New Zealand\",\"local_country_name\":\"New Zealand\"}"
+        }
+      ],
+      "grader": "{\"local_country_name\":\"New Zealand\"}"
+    }
+  },
+  {
+    "country_english": "Saint Lucia",
+    "alpha2": "lc",
+    "final_local_name": "Saint Lucia",
+    "cost": 0.00848133,
+    "details": {
+      "translations": [
+        {
+          "model": "anthropic/claude-opus-4.5",
+          "response": "{\"english_country_name\":\"Saint Lucia\",\"local_country_name\":\"Saint Lucia\"}"
+        },
+        {
+          "model": "google/gemini-3-pro-preview",
+          "response": "{\n  \"english_country_name\": \"Saint Lucia\",\n  \"local_country_name\": \"Saint Lucia\"\n}"
+        },
+        {
+          "model": "openai/gpt-5.1",
+          "response": "{\"english_country_name\":\"Saint Lucia\",\"local_country_name\":\"Sent Lisi\"}"
+        }
+      ],
+      "grader": "{\"local_country_name\":\"Saint Lucia\"}"
+    }
+  },
+  {
+    "country_english": "Cocos (Keeling) Islands",
+    "alpha2": "cc",
+    "final_local_name": "Cocos (Keeling) Islands",
+    "cost": 0.0143498025,
+    "details": {
+      "translations": [
+        {
+          "model": "anthropic/claude-opus-4.5",
+          "response": "{\"english_country_name\":\"Cocos (Keeling) Islands\",\"local_country_name\":\"Cocos (Keeling) Islands\"}"
+        },
+        {
+          "model": "google/gemini-3-pro-preview",
+          "response": "{\n  \"english_country_name\": \"Cocos (Keeling) Islands\",\n  \"local_country_name\": \"Cocos (Keeling) Islands\"\n}"
+        },
+        {
+          "model": "openai/gpt-5.1",
+          "response": "{\"english_country_name\":\"Cocos (Keeling) Islands\",\"local_country_name\":\"Cocos (Keeling) Islands\"}"
+        }
+      ],
+      "grader": "{\"local_country_name\":\"Cocos (Keeling) Islands\"}"
+    }
+  },
+  {
+    "country_english": "Mongolia",
+    "alpha2": "mn",
+    "final_local_name": "Монгол Улс",
+    "cost": 0.012991027499999998,
+    "details": {
+      "translations": [
+        {
+          "model": "anthropic/claude-opus-4.5",
+          "response": "{\"english_country_name\":\"Mongolia\",\"local_country_name\":\"Монгол Улс\"}"
+        },
+        {
+          "model": "google/gemini-3-pro-preview",
+          "response": "{\n  \"english_country_name\": \"Mongolia\",\n  \"local_country_name\": \"Монгол\"\n}"
+        },
+        {
+          "model": "openai/gpt-5.1",
+          "response": "{\"english_country_name\":\"Mongolia\",\"local_country_name\":\"Монгол Улс\"}"
+        }
+      ],
+      "grader": "{\"local_country_name\":\"Монгол Улс\"}"
+    }
+  },
+  {
+    "country_english": "Guadeloupe",
+    "alpha2": "gp",
+    "final_local_name": "Guadeloupe",
+    "cost": 0.0178197525,
+    "details": {
+      "translations": [
+        {
+          "model": "anthropic/claude-opus-4.5",
+          "response": "{\"english_country_name\":\"Guadeloupe\",\"local_country_name\":\"Guadeloupe\"}"
+        },
+        {
+          "model": "google/gemini-3-pro-preview",
+          "response": "{\n  \"english_country_name\": \"Guadeloupe\",\n  \"local_country_name\": \"Guadeloupe\"\n}"
+        },
+        {
+          "model": "openai/gpt-5.1",
+          "response": "{\"english_country_name\":\"Guadeloupe\",\"local_country_name\":\"Guadeloupe\"}"
+        }
+      ],
+      "grader": "{\"local_country_name\":\"Guadeloupe\"}"
+    }
+  },
+  {
+    "country_english": "Monaco",
+    "alpha2": "mc",
+    "final_local_name": "Monaco",
+    "cost": 0.0133815825,
+    "details": {
+      "translations": [
+        {
+          "model": "anthropic/claude-opus-4.5",
+          "response": "{\"english_country_name\":\"Monaco\",\"local_country_name\":\"Monaco\"}"
+        },
+        {
+          "model": "google/gemini-3-pro-preview",
+          "response": "{\n  \"english_country_name\": \"Monaco\",\n  \"local_country_name\": \"Monaco\"\n}"
+        },
+        {
+          "model": "openai/gpt-5.1",
+          "response": "{\"english_country_name\":\"Monaco\",\"local_country_name\":\"Monaco\"}"
+        }
+      ],
+      "grader": "{\"local_country_name\":\"Monaco\"}"
+    }
+  },
+  {
+    "country_english": "Saint Martin (French part)",
+    "alpha2": "mf",
+    "final_local_name": "Saint-Martin",
+    "cost": 0.008013059999999999,
+    "details": {
+      "translations": [
+        {
+          "model": "anthropic/claude-opus-4.5",
+          "response": "{\"english_country_name\":\"Saint Martin (French part)\",\"local_country_name\":\"Saint-Martin\"}"
+        },
+        {
+          "model": "google/gemini-3-pro-preview",
+          "response": "{\n  \"english_country_name\": \"Saint Martin\",\n  \"local_country_name\": \"Saint-Martin\"\n}"
+        },
+        {
+          "model": "openai/gpt-5.1",
+          "response": "{\"english_country_name\":\"Saint Martin (French part)\",\"local_country_name\":\"Saint-Martin\"}"
+        }
+      ],
+      "grader": "{\"local_country_name\":\"Saint-Martin\"}"
+    }
+  },
+  {
+    "country_english": "Philippines",
+    "alpha2": "ph",
+    "final_local_name": "Pilipinas",
+    "cost": 0.008165025000000001,
+    "details": {
+      "translations": [
+        {
+          "model": "anthropic/claude-opus-4.5",
+          "response": "{\"english_country_name\":\"Philippines\",\"local_country_name\":\"Pilipinas\"}"
+        },
+        {
+          "model": "google/gemini-3-pro-preview",
+          "response": "{\n  \"english_country_name\": \"Philippines\",\n  \"local_country_name\": \"Pilipinas\"\n}"
+        },
+        {
+          "model": "openai/gpt-5.1",
+          "response": "{\"english_country_name\":\"Philippines\",\"local_country_name\":\"Pilipinas\"}"
+        }
+      ],
+      "grader": "{\"local_country_name\":\"Pilipinas\"}"
+    }
+  },
+  {
+    "country_english": "Congo",
+    "alpha2": "cg",
+    "final_local_name": "République du Congo",
+    "cost": 0.0172960425,
+    "details": {
+      "translations": [
+        {
+          "model": "anthropic/claude-opus-4.5",
+          "response": "{\"english_country_name\":\"Congo\",\"local_country_name\":\"Congo\"}"
+        },
+        {
+          "model": "google/gemini-3-pro-preview",
+          "response": "{\n  \"english_country_name\": \"Congo\",\n  \"local_country_name\": \"Congo\"\n}"
+        },
+        {
+          "model": "openai/gpt-5.1",
+          "response": "{\"english_country_name\":\"Republic of the Congo\",\"local_country_name\":\"République du Congo\"}"
+        }
+      ],
+      "grader": "{\"local_country_name\":\"République du Congo\"}"
+    }
+  },
+  {
+    "country_english": "Uganda",
+    "alpha2": "ug",
+    "final_local_name": "Uganda",
+    "cost": 0.0144913725,
+    "details": {
+      "translations": [
+        {
+          "model": "anthropic/claude-opus-4.5",
+          "response": "{\"english_country_name\":\"Uganda\",\"local_country_name\":\"Uganda\"}"
+        },
+        {
+          "model": "google/gemini-3-pro-preview",
+          "response": "{\n  \"english_country_name\": \"Uganda\",\n  \"local_country_name\": \"Uganda\"\n}"
+        },
+        {
+          "model": "openai/gpt-5.1",
+          "response": "{\"english_country_name\":\"Uganda\",\"local_country_name\":\"Yuganda\"}"
+        }
+      ],
+      "grader": "{\"local_country_name\":\"Uganda\"}"
+    }
+  },
+  {
+    "country_english": "Mauritania",
+    "alpha2": "mr",
+    "final_local_name": "موريتانيا",
+    "cost": 0.007285905,
+    "details": {
+      "translations": [
+        {
+          "model": "anthropic/claude-opus-4.5",
+          "response": "{\"english_country_name\":\"Mauritania\",\"local_country_name\":\"موريتانيا\"}"
+        },
+        {
+          "model": "google/gemini-3-pro-preview",
+          "response": "{\n  \"english_country_name\": \"Mauritania\",\n  \"local_country_name\": \"موريتانيا\"\n}"
+        },
+        {
+          "model": "openai/gpt-5.1",
+          "response": "{\"english_country_name\":\"Mauritania\",\"local_country_name\":\"موريتانيا\"}"
+        }
+      ],
+      "grader": "{\"local_country_name\":\"موريتانيا\"}"
+    }
+  },
+  {
+    "country_english": "Mayotte",
+    "alpha2": "yt",
+    "final_local_name": "Mayotte",
+    "cost": 0.0172277325,
+    "details": {
+      "translations": [
+        {
+          "model": "anthropic/claude-opus-4.5",
+          "response": "{\"english_country_name\":\"Mayotte\",\"local_country_name\":\"Mayotte\"}"
+        },
+        {
+          "model": "google/gemini-3-pro-preview",
+          "response": "{\n  \"english_country_name\": \"Mayotte\",\n  \"local_country_name\": \"Mayotte\"\n}"
+        },
+        {
+          "model": "openai/gpt-5.1",
+          "response": "{\"english_country_name\":\"Mayotte\",\"local_country_name\":\"Mayotte\"}"
+        }
+      ],
+      "grader": "{\"local_country_name\":\"Mayotte\"}"
+    }
+  },
+  {
+    "country_english": "Christmas Island",
+    "alpha2": "cx",
+    "final_local_name": "Christmas Island",
+    "cost": 0.0095453325,
+    "details": {
+      "translations": [
+        {
+          "model": "anthropic/claude-opus-4.5",
+          "response": "{\"english_country_name\":\"Christmas Island\",\"local_country_name\":\"Christmas Island\"}"
+        },
+        {
+          "model": "google/gemini-3-pro-preview",
+          "response": "{\n  \"english_country_name\": \"Christmas Island\",\n  \"local_country_name\": \"Christmas Island\"\n}"
+        },
+        {
+          "model": "openai/gpt-5.1",
+          "response": "{\"english_country_name\":\"Christmas Island\",\"local_country_name\":\"Christmas Island\"}"
+        }
+      ],
+      "grader": "{\"local_country_name\":\"Christmas Island\"}"
+    }
+  },
+  {
+    "country_english": "San Marino",
+    "alpha2": "sm",
+    "final_local_name": "San Marino",
+    "cost": 0.0053883225,
+    "details": {
+      "translations": [
+        {
+          "model": "anthropic/claude-opus-4.5",
+          "response": "{\"english_country_name\":\"San Marino\",\"local_country_name\":\"San Marino\"}"
+        },
+        {
+          "model": "google/gemini-3-pro-preview",
+          "response": "{\n  \"english_country_name\": \"San Marino\",\n  \"local_country_name\": \"San Marino\"\n}"
+        },
+        {
+          "model": "openai/gpt-5.1",
+          "response": "{\"english_country_name\":\"San Marino\",\"local_country_name\":\"San Marino\"}"
+        }
+      ],
+      "grader": "{\"local_country_name\":\"San Marino\"}"
+    }
+  },
+  {
+    "country_english": "United States of America",
+    "alpha2": "us",
+    "final_local_name": "United States of America",
+    "cost": 0.0103912875,
+    "details": {
+      "translations": [
+        {
+          "model": "anthropic/claude-opus-4.5",
+          "response": "{\"english_country_name\":\"United States of America\",\"local_country_name\":\"United States of America\"}"
+        },
+        {
+          "model": "google/gemini-3-pro-preview",
+          "response": "{\n  \"english_country_name\": \"United States\",\n  \"local_country_name\": \"United States\"\n}"
+        },
+        {
+          "model": "openai/gpt-5.1",
+          "response": "{\"english_country_name\":\"United States of America\",\"local_country_name\":\"United States\"}"
+        }
+      ],
+      "grader": "{\"local_country_name\":\"United States of America\"}"
+    }
+  },
+  {
+    "country_english": "Guernsey",
+    "alpha2": "gg",
+    "final_local_name": "Guernsey",
+    "cost": 0.0134726625,
+    "details": {
+      "translations": [
+        {
+          "model": "anthropic/claude-opus-4.5",
+          "response": "{\"english_country_name\":\"Guernsey\",\"local_country_name\":\"Guernsey\"}"
+        },
+        {
+          "model": "google/gemini-3-pro-preview",
+          "response": "{\n  \"english_country_name\": \"Guernsey\",\n  \"local_country_name\": \"Guernsey\"\n}"
+        },
+        {
+          "model": "openai/gpt-5.1",
+          "response": "{\"english_country_name\":\"Guernsey\",\"local_country_name\":\"Guernsey\"}"
+        }
+      ],
+      "grader": "{\"local_country_name\":\"Guernsey\"}"
+    }
+  },
+  {
+    "country_english": "Venezuela, Bolivarian Republic of",
+    "alpha2": "ve",
+    "final_local_name": "Venezuela",
+    "cost": 0.0133127775,
+    "details": {
+      "translations": [
+        {
+          "model": "anthropic/claude-opus-4.5",
+          "response": "{\"english_country_name\":\"Venezuela\",\"local_country_name\":\"Venezuela\"}"
+        },
+        {
+          "model": "google/gemini-3-pro-preview",
+          "response": "{\n  \"english_country_name\": \"Venezuela\",\n  \"local_country_name\": \"Venezuela\"\n}"
+        },
+        {
+          "model": "openai/gpt-5.1",
+          "response": "{\"english_country_name\":\"Venezuela, Bolivarian Republic of\",\"local_country_name\":\"Venezuela\"}"
+        }
+      ],
+      "grader": "{\"local_country_name\":\"Venezuela\"}"
+    }
+  },
+  {
+    "country_english": "Mozambique",
+    "alpha2": "mz",
+    "final_local_name": "Moçambique",
+    "cost": 0.012449745,
+    "details": {
+      "translations": [
+        {
+          "model": "anthropic/claude-opus-4.5",
+          "response": "{\"english_country_name\":\"Mozambique\",\"local_country_name\":\"Moçambique\"}"
+        },
+        {
+          "model": "google/gemini-3-pro-preview",
+          "response": "{\n  \"english_country_name\": \"Mozambique\",\n  \"local_country_name\": \"Moçambique\"\n}"
+        },
+        {
+          "model": "openai/gpt-5.1",
+          "response": "{\"english_country_name\":\"Mozambique\",\"local_country_name\":\"Moçambique\"}"
+        }
+      ],
+      "grader": "{\"local_country_name\":\"Moçambique\"}"
+    }
+  },
+  {
+    "country_english": "Jersey",
+    "alpha2": "je",
+    "final_local_name": "Jersey",
+    "cost": 0.0145260225,
+    "details": {
+      "translations": [
+        {
+          "model": "anthropic/claude-opus-4.5",
+          "response": "{\"english_country_name\":\"Jersey\",\"local_country_name\":\"Jersey\"}"
+        },
+        {
+          "model": "google/gemini-3-pro-preview",
+          "response": "{\n  \"english_country_name\": \"Jersey\",\n  \"local_country_name\": \"Jersey\"\n}"
+        },
+        {
+          "model": "openai/gpt-5.1",
+          "response": "{\"english_country_name\":\"Jersey\",\"local_country_name\":\"Jersey\"}"
+        }
+      ],
+      "grader": "{\"local_country_name\":\"Jersey\"}"
+    }
+  },
+  {
+    "country_english": "Eswatini",
+    "alpha2": "sz",
+    "final_local_name": "eSwatini",
+    "cost": 0.0135449325,
+    "details": {
+      "translations": [
+        {
+          "model": "anthropic/claude-opus-4.5",
+          "response": "{\"english_country_name\":\"Eswatini\",\"local_country_name\":\"eSwatini\"}"
+        },
+        {
+          "model": "google/gemini-3-pro-preview",
+          "response": "{\n  \"english_country_name\": \"Eswatini\",\n  \"local_country_name\": \"eSwatini\"\n}"
+        },
+        {
+          "model": "openai/gpt-5.1",
+          "response": "{\"english_country_name\":\"Eswatini\",\"local_country_name\":\"eSwatini\"}"
+        }
+      ],
+      "grader": "{\"local_country_name\":\"eSwatini\"}"
+    }
+  },
+  {
+    "country_english": "Senegal",
+    "alpha2": "sn",
+    "final_local_name": "Sénégal",
+    "cost": 0.014833665,
+    "details": {
+      "translations": [
+        {
+          "model": "anthropic/claude-opus-4.5",
+          "response": "{\"english_country_name\":\"Senegal\",\"local_country_name\":\"Sénégal\"}"
+        },
+        {
+          "model": "google/gemini-3-pro-preview",
+          "response": "{\n  \"english_country_name\": \"Senegal\",\n  \"local_country_name\": \"Sénégal\"\n}"
+        },
+        {
+          "model": "openai/gpt-5.1",
+          "response": "{\"english_country_name\":\"Senegal\",\"local_country_name\":\"Sénégal\"}"
+        }
+      ],
+      "grader": "{\"local_country_name\":\"Sénégal\"}"
+    }
+  },
+  {
+    "country_english": "Niger",
+    "alpha2": "ne",
+    "final_local_name": "Niger",
+    "cost": 0.0136548225,
+    "details": {
+      "translations": [
+        {
+          "model": "anthropic/claude-opus-4.5",
+          "response": "{\"english_country_name\":\"Niger\",\"local_country_name\":\"Niger\"}"
+        },
+        {
+          "model": "google/gemini-3-pro-preview",
+          "response": "{\n  \"english_country_name\": \"Niger\",\n  \"local_country_name\": \"Niger\"\n}"
+        },
+        {
+          "model": "openai/gpt-5.1",
+          "response": "{\"english_country_name\":\"Niger\",\"local_country_name\":\"Niger\"}"
+        }
+      ],
+      "grader": "{\"local_country_name\":\"Niger\"}"
+    }
+  },
+  {
+    "country_english": "Åland Islands",
+    "alpha2": "ax",
+    "final_local_name": "Åland",
+    "cost": 0.00731709,
+    "details": {
+      "translations": [
+        {
+          "model": "anthropic/claude-opus-4.5",
+          "response": "{\"english_country_name\":\"Åland Islands\",\"local_country_name\":\"Åland\"}"
+        },
+        {
+          "model": "google/gemini-3-pro-preview",
+          "response": "{\n  \"english_country_name\": \"Åland Islands\",\n  \"local_country_name\": \"Åland\"\n}"
+        },
+        {
+          "model": "openai/gpt-5.1",
+          "response": "{\"english_country_name\":\"Åland Islands\",\"local_country_name\":\"Åland\"}"
+        }
+      ],
+      "grader": "{\"local_country_name\":\"Åland\"}"
+    }
+  },
+  {
+    "country_english": "Papua New Guinea",
+    "alpha2": "pg",
+    "final_local_name": "Papua Niugini",
+    "cost": 0.008750857499999999,
+    "details": {
+      "translations": [
+        {
+          "model": "anthropic/claude-opus-4.5",
+          "response": "{\"english_country_name\":\"Papua New Guinea\",\"local_country_name\":\"Papua New Guinea\"}"
+        },
+        {
+          "model": "google/gemini-3-pro-preview",
+          "response": "{\n  \"english_country_name\": \"Papua New Guinea\",\n  \"local_country_name\": \"Papua Niugini\"\n}"
+        },
+        {
+          "model": "openai/gpt-5.1",
+          "response": "{\"english_country_name\":\"Papua New Guinea\",\"local_country_name\":\"Papua Niugini\"}"
+        }
+      ],
+      "grader": "{\"local_country_name\":\"Papua Niugini\"}"
+    }
+  },
+  {
+    "country_english": "United Kingdom of Great Britain and Northern Ireland",
+    "alpha2": "gb",
+    "final_local_name": "United Kingdom",
+    "cost": 0.017106457499999998,
+    "details": {
+      "translations": [
+        {
+          "model": "anthropic/claude-opus-4.5",
+          "response": "{\"english_country_name\":\"United Kingdom of Great Britain and Northern Ireland\",\"local_country_name\":\"United Kingdom of Great Britain and Northern Ireland\"}"
+        },
+        {
+          "model": "google/gemini-3-pro-preview",
+          "response": "{\n  \"english_country_name\": \"United Kingdom\",\n  \"local_country_name\": \"United Kingdom\"\n}"
+        },
+        {
+          "model": "openai/gpt-5.1",
+          "response": "{\"english_country_name\":\"United Kingdom of Great Britain and Northern Ireland\",\"local_country_name\":\"United Kingdom\"}"
+        }
+      ],
+      "grader": "{\"local_country_name\":\"United Kingdom\"}"
+    }
+  },
+  {
+    "country_english": "Bahamas",
+    "alpha2": "bs",
+    "final_local_name": "Bahamas",
+    "cost": 0.0201571425,
+    "details": {
+      "translations": [
+        {
+          "model": "anthropic/claude-opus-4.5",
+          "response": "{\"english_country_name\":\"Bahamas\",\"local_country_name\":\"Bahamas\"}"
+        },
+        {
+          "model": "google/gemini-3-pro-preview",
+          "response": "{\n  \"english_country_name\": \"Bahamas\",\n  \"local_country_name\": \"Bahamas\"\n}"
+        },
+        {
+          "model": "openai/gpt-5.1",
+          "response": "{\"english_country_name\":\"Bahamas\",\"local_country_name\":\"Bahamas\"}"
+        }
+      ],
+      "grader": "{\"local_country_name\":\"Bahamas\"}"
+    }
+  },
+  {
+    "country_english": "Bonaire, Sint Eustatius and Saba",
+    "alpha2": "bq",
+    "final_local_name": "Bonaire, Sint Eustatius en Saba",
+    "cost": 0.0182380275,
+    "details": {
+      "translations": [
+        {
+          "model": "anthropic/claude-opus-4.5",
+          "response": "{\"english_country_name\":\"Bonaire, Sint Eustatius and Saba\",\"local_country_name\":\"Bonaire Sint Eustatius en Saba\"}"
+        },
+        {
+          "model": "google/gemini-3-pro-preview",
+          "response": "{\n  \"english_country_name\": \"Bonaire, Sint Eustatius and Saba\",\n  \"local_country_name\": \"Bonaire, Sint Eustatius en Saba\"\n}"
+        },
+        {
+          "model": "openai/gpt-5.1",
+          "response": "{\"english_country_name\":\"Bonaire, Sint Eustatius and Saba\",\"local_country_name\":\"Boneiru Sint Eustatius i Saba\"}"
+        }
+      ],
+      "grader": "{\"local_country_name\":\"Bonaire, Sint Eustatius en Saba\"}"
+    }
+  },
+  {
+    "country_english": "Niue",
+    "alpha2": "nu",
+    "final_local_name": "Niuē",
+    "cost": 0.013027905,
+    "details": {
+      "translations": [
+        {
+          "model": "anthropic/claude-opus-4.5",
+          "response": "{\"english_country_name\":\"Niue\",\"local_country_name\":\"Niuē\"}"
+        },
+        {
+          "model": "google/gemini-3-pro-preview",
+          "response": "{\n  \"english_country_name\": \"Niue\",\n  \"local_country_name\": \"Niuē\"\n}"
+        },
+        {
+          "model": "openai/gpt-5.1",
+          "response": "{\"english_country_name\":\"Niue\",\"local_country_name\":\"Niuē\"}"
+        }
+      ],
+      "grader": "{\"local_country_name\":\"Niuē\"}"
+    }
+  },
+  {
+    "country_english": "Timor-Leste",
+    "alpha2": "tl",
+    "final_local_name": "Timor-Leste",
+    "cost": 0.01871793,
+    "details": {
+      "translations": [
+        {
+          "model": "anthropic/claude-opus-4.5",
+          "response": "{\"english_country_name\":\"Timor-Leste\",\"local_country_name\":\"Timor-Leste\"}"
+        },
+        {
+          "model": "google/gemini-3-pro-preview",
+          "response": "{\n  \"english_country_name\": \"Timor-Leste\",\n  \"local_country_name\": \"Timor Lorosa'e\"\n}"
+        },
+        {
+          "model": "openai/gpt-5.1",
+          "response": "{\"english_country_name\":\"Timor-Leste\",\"local_country_name\":\"Timór-Leste\"}"
+        }
+      ],
+      "grader": "{\"local_country_name\":\"Timor-Leste\"}"
+    }
+  },
+  {
+    "country_english": "Türkiye",
+    "alpha2": "tr",
+    "final_local_name": "Türkiye",
+    "cost": 0.0185850225,
+    "details": {
+      "translations": [
+        {
+          "model": "anthropic/claude-opus-4.5",
+          "response": "{\"english_country_name\":\"Turkey\",\"local_country_name\":\"Türkiye\"}"
+        },
+        {
+          "model": "google/gemini-3-pro-preview",
+          "response": "{\n  \"english_country_name\": \"Turkey\",\n  \"local_country_name\": \"Türkiye\"\n}"
+        },
+        {
+          "model": "openai/gpt-5.1",
+          "response": "{\"english_country_name\":\"Türkiye\",\"local_country_name\":\"Türkiye\"}"
+        }
+      ],
+      "grader": "{\"local_country_name\":\"Türkiye\"}"
+    }
+  },
+  {
+    "country_english": "Solomon Islands",
+    "alpha2": "sb",
+    "final_local_name": "Solomon Islands",
+    "cost": 0.02220471,
+    "details": {
+      "translations": [
+        {
+          "model": "anthropic/claude-opus-4.5",
+          "response": "{\"english_country_name\":\"Solomon Islands\",\"local_country_name\":\"Solomon Islands\"}"
+        },
+        {
+          "model": "google/gemini-3-pro-preview",
+          "response": "{\n  \"english_country_name\": \"Solomon Islands\",\n  \"local_country_name\": \"Solomon Islands\"\n}"
+        },
+        {
+          "model": "openai/gpt-5.1",
+          "response": "{\"english_country_name\":\"Solomon Islands\",\"local_country_name\":\"Solomon Aelan\"}"
+        }
+      ],
+      "grader": "{\"local_country_name\":\"Solomon Islands\"}"
+    }
+  },
+  {
+    "country_english": "Taiwan, Province of China",
+    "alpha2": "tw",
+    "final_local_name": "台灣",
+    "cost": 0.0192008025,
+    "details": {
+      "translations": [
+        {
+          "model": "anthropic/claude-opus-4.5",
+          "response": "{\"english_country_name\":\"Taiwan, Province of China\",\"local_country_name\":\"臺灣\"}"
+        },
+        {
+          "model": "google/gemini-3-pro-preview",
+          "response": "{\n  \"english_country_name\": \"Taiwan\",\n  \"local_country_name\": \"台灣\"\n}"
+        },
+        {
+          "model": "openai/gpt-5.1",
+          "response": "{\"english_country_name\":\"Taiwan\",\"local_country_name\":\"臺灣\"}"
+        }
+      ],
+      "grader": "{\"local_country_name\":\"台灣\"}"
+    }
+  },
+  {
+    "country_english": "Syrian Arab Republic",
+    "alpha2": "sy",
+    "final_local_name": "سوريا",
+    "cost": 0.023284552499999996,
+    "details": {
+      "translations": [
+        {
+          "model": "anthropic/claude-opus-4.5",
+          "response": "{\"english_country_name\":\"Syrian Arab Republic\",\"local_country_name\":\"سوريا\"}"
+        },
+        {
+          "model": "google/gemini-3-pro-preview",
+          "response": "{\n  \"english_country_name\": \"Syria\",\n  \"local_country_name\": \"سوريا\"\n}"
+        },
+        {
+          "model": "openai/gpt-5.1",
+          "response": "{\"english_country_name\":\"Syrian Arab Republic\",\"local_country_name\":\"سوريا\"}"
+        }
+      ],
+      "grader": "{\"local_country_name\":\"سوريا\"}"
+    }
+  },
+  {
+    "country_english": "Saint Helena, Ascension and Tristan da Cunha",
+    "alpha2": "sh",
+    "final_local_name": "Saint Helena, Ascension and Tristan da Cunha",
+    "cost": 0.021841874999999997,
+    "details": {
+      "translations": [
+        {
+          "model": "anthropic/claude-opus-4.5",
+          "response": "{\"english_country_name\":\"Saint Helena, Ascension and Tristan da Cunha\",\"local_country_name\":\"Saint Helena, Ascension and Tristan da Cunha\"}"
+        },
+        {
+          "model": "google/gemini-3-pro-preview",
+          "response": "{\n  \"english_country_name\": \"Saint Helena, Ascension and Tristan da Cunha\",\n  \"local_country_name\": \"Saint Helena, Ascension and Tristan da Cunha\"\n}"
+        },
+        {
+          "model": "openai/gpt-5.1",
+          "response": "{\"english_country_name\":\"Saint Helena, Ascension and Tristan da Cunha\",\"local_country_name\":\"Saint Helena Ascension and Tristan da Cunha\"}"
+        }
+      ],
+      "grader": "{\"local_country_name\":\"Saint Helena, Ascension and Tristan da Cunha\"}"
+    }
+  },
+  {
+    "country_english": "Tonga",
+    "alpha2": "to",
+    "final_local_name": "Tonga",
+    "cost": 0.0123143625,
+    "details": {
+      "translations": [
+        {
+          "model": "anthropic/claude-opus-4.5",
+          "response": "{\"english_country_name\":\"Tonga\",\"local_country_name\":\"Tonga\"}"
+        },
+        {
+          "model": "google/gemini-3-pro-preview",
+          "response": "{\n  \"english_country_name\": \"Tonga\",\n  \"local_country_name\": \"Tonga\"\n}"
+        },
+        {
+          "model": "openai/gpt-5.1",
+          "response": "{\"english_country_name\":\"Tonga\",\"local_country_name\":\"Tonga\"}"
+        }
+      ],
+      "grader": "{\"local_country_name\":\"Tonga\"}"
+    }
+  },
+  {
+    "country_english": "Norfolk Island",
+    "alpha2": "nf",
+    "final_local_name": "Norfolk Island",
+    "cost": 0.021628282500000002,
+    "details": {
+      "translations": [
+        {
+          "model": "anthropic/claude-opus-4.5",
+          "response": "{\"english_country_name\":\"Norfolk Island\",\"local_country_name\":\"Norfolk Island\"}"
+        },
+        {
+          "model": "google/gemini-3-pro-preview",
+          "response": "{\n  \"english_country_name\": \"Norfolk Island\",\n  \"local_country_name\": \"Norfolk Island\"\n}"
+        },
+        {
+          "model": "openai/gpt-5.1",
+          "response": "{\"english_country_name\":\"Norfolk Island\",\"local_country_name\":\"Norfolk Island\"}"
+        }
+      ],
+      "grader": "{\"local_country_name\":\"Norfolk Island\"}"
+    }
+  },
+  {
+    "country_english": "Central African Republic",
+    "alpha2": "cf",
+    "final_local_name": "République centrafricaine",
+    "cost": 0.0250947675,
+    "details": {
+      "translations": [
+        {
+          "model": "anthropic/claude-opus-4.5",
+          "response": "{\"english_country_name\":\"Central African Republic\",\"local_country_name\":\"République centrafricaine\"}"
+        },
+        {
+          "model": "google/gemini-3-pro-preview",
+          "response": "{\n  \"english_country_name\": \"Central African Republic\",\n  \"local_country_name\": \"Ködörösêse tî Bêafrîka\"\n}"
+        },
+        {
+          "model": "openai/gpt-5.1",
+          "response": "{\"english_country_name\":\"Central African Republic\",\"local_country_name\":\"Ködörösêse tî Bêafrîka\"}"
+        }
+      ],
+      "grader": "{\"local_country_name\":\"République centrafricaine\"}"
+    }
+  },
+  {
+    "country_english": "Brunei Darussalam",
+    "alpha2": "bn",
+    "final_local_name": "Negara Brunei Darussalam",
+    "cost": 0.0235597725,
+    "details": {
+      "translations": [
+        {
+          "model": "anthropic/claude-opus-4.5",
+          "response": "{\"english_country_name\":\"Brunei Darussalam\",\"local_country_name\":\"Brunei Darussalam\"}"
+        },
+        {
+          "model": "google/gemini-3-pro-preview",
+          "response": "{\n  \"english_country_name\": \"Brunei Darussalam\",\n  \"local_country_name\": \"Negara Brunei Darussalam\"\n}"
+        },
+        {
+          "model": "openai/gpt-5.1",
+          "response": "{\"english_country_name\":\"Brunei Darussalam\",\"local_country_name\":\"Negara Brunei Darussalam\"}"
+        }
+      ],
+      "grader": "{\"local_country_name\":\"Negara Brunei Darussalam\"}"
+    }
+  },
+  {
+    "country_english": "Côte d'Ivoire",
+    "alpha2": "ci",
+    "final_local_name": "Côte d’Ivoire",
+    "cost": 0.0246428325,
+    "details": {
+      "translations": [
+        {
+          "model": "anthropic/claude-opus-4.5",
+          "response": "{\"english_country_name\":\"Côte d'Ivoire\",\"local_country_name\":\"Côte d'Ivoire\"}"
+        },
+        {
+          "model": "google/gemini-3-pro-preview",
+          "response": "{\n  \"english_country_name\": \"Côte d'Ivoire\",\n  \"local_country_name\": \"Côte d'Ivoire\"\n}"
+        },
+        {
+          "model": "openai/gpt-5.1",
+          "response": "{\"english_country_name\":\"Côte d'Ivoire\",\"local_country_name\":\"Côte d’Ivoire\"}"
+        }
+      ],
+      "grader": "{\"local_country_name\":\"Côte d’Ivoire\"}"
+    }
+  },
+  {
+    "country_english": "Tanzania, United Republic of",
+    "alpha2": "tz",
+    "final_local_name": "Tanzania",
+    "cost": 0.0275435325,
+    "details": {
+      "translations": [
+        {
+          "model": "anthropic/claude-opus-4.5",
+          "response": "{\"english_country_name\":\"Tanzania, United Republic of\",\"local_country_name\":\"Tanzania\"}"
+        },
+        {
+          "model": "google/gemini-3-pro-preview",
+          "response": "{\n  \"english_country_name\": \"Tanzania\",\n  \"local_country_name\": \"Tanzania\"\n}"
+        },
+        {
+          "model": "openai/gpt-5.1",
+          "response": "{\"english_country_name\":\"Tanzania, United Republic of\",\"local_country_name\":\"Tanzania\"}"
+        }
+      ],
+      "grader": "{\"local_country_name\":\"Tanzania\"}"
+    }
+  },
+  {
+    "country_english": "Micronesia, Federated States of",
+    "alpha2": "fm",
+    "final_local_name": "Federated States of Micronesia",
+    "cost": 0.018478102500000003,
+    "details": {
+      "translations": [
+        {
+          "model": "anthropic/claude-opus-4.5",
+          "response": "{\"english_country_name\":\"Federated States of Micronesia\",\"local_country_name\":\"Federated States of Micronesia\"}"
+        },
+        {
+          "model": "google/gemini-3-pro-preview",
+          "response": "{\n  \"english_country_name\": \"Micronesia, Federated States of\",\n  \"local_country_name\": \"Federated States of Micronesia\"\n}"
+        },
+        {
+          "model": "openai/gpt-5.1",
+          "response": "{\"english_country_name\":\"Micronesia, Federated States of\",\"local_country_name\":\"Federated States of Micronesia\"}"
+        }
+      ],
+      "grader": "{\"local_country_name\":\"Federated States of Micronesia\"}"
+    }
+  },
+  {
+    "country_english": "South Sudan",
+    "alpha2": "ss",
+    "final_local_name": "South Sudan",
+    "cost": 0.016890389999999998,
+    "details": {
+      "translations": [
+        {
+          "model": "anthropic/claude-opus-4.5",
+          "response": "{\"english_country_name\":\"South Sudan\",\"local_country_name\":\"South Sudan\"}"
+        },
+        {
+          "model": "google/gemini-3-pro-preview",
+          "response": "{\n  \"english_country_name\": \"South Sudan\",\n  \"local_country_name\": \"South Sudan\"\n}"
+        },
+        {
+          "model": "openai/gpt-5.1",
+          "response": "{\"english_country_name\":\"South Sudan\",\"local_country_name\":\"جنوب السودان\"}"
+        }
+      ],
+      "grader": "{\"local_country_name\":\"South Sudan\"}"
+    }
+  },
+  {
+    "country_english": "Rwanda",
+    "alpha2": "rw",
+    "final_local_name": "Rwanda",
+    "cost": 0.024427012499999998,
+    "details": {
+      "translations": [
+        {
+          "model": "anthropic/claude-opus-4.5",
+          "response": "{\"english_country_name\":\"Rwanda\",\"local_country_name\":\"Rwanda\"}"
+        },
+        {
+          "model": "google/gemini-3-pro-preview",
+          "response": "{\n  \"english_country_name\": \"Rwanda\",\n  \"local_country_name\": \"Rwanda\"\n}"
+        },
+        {
+          "model": "openai/gpt-5.1",
+          "response": "{\"english_country_name\":\"Rwanda\",\"local_country_name\":\"u Rwanda\"}"
+        }
+      ],
+      "grader": "{\"local_country_name\":\"Rwanda\"}"
+    }
+  },
+  {
+    "country_english": "Russian Federation",
+    "alpha2": "ru",
+    "final_local_name": "Россия",
+    "cost": 0.026685450000000003,
+    "details": {
+      "translations": [
+        {
+          "model": "anthropic/claude-opus-4.5",
+          "response": "{\"english_country_name\":\"Russian Federation\",\"local_country_name\":\"Россия\"}"
+        },
+        {
+          "model": "google/gemini-3-pro-preview",
+          "response": "{\n  \"english_country_name\": \"Russian Federation\",\n  \"local_country_name\": \"Россия\"\n}"
+        },
+        {
+          "model": "openai/gpt-5.1",
+          "response": "{\"english_country_name\":\"Russian Federation\",\"local_country_name\":\"Россия\"}"
+        }
+      ],
+      "grader": "{\"local_country_name\":\"Россия\"}"
+    }
+  },
+  {
+    "country_english": "Moldova, Republic of",
+    "alpha2": "md",
+    "final_local_name": "Moldova",
+    "cost": 0.0144200925,
+    "details": {
+      "translations": [
+        {
+          "model": "anthropic/claude-opus-4.5",
+          "response": "{\"english_country_name\":\"Moldova, Republic of\",\"local_country_name\":\"Moldova\"}"
+        },
+        {
+          "model": "google/gemini-3-pro-preview",
+          "response": "{\n  \"english_country_name\": \"Moldova\",\n  \"local_country_name\": \"Moldova\"\n}"
+        },
+        {
+          "model": "openai/gpt-5.1",
+          "response": "{\"english_country_name\":\"Moldova, Republic of\",\"local_country_name\":\"Moldova\"}"
+        }
+      ],
+      "grader": "{\"local_country_name\":\"Moldova\"}"
+    }
+  },
+  {
+    "country_english": "Nigeria",
+    "alpha2": "ng",
+    "final_local_name": "Nigeria",
+    "cost": 0.0199888425,
+    "details": {
+      "translations": [
+        {
+          "model": "anthropic/claude-opus-4.5",
+          "response": "{\"english_country_name\":\"Nigeria\",\"local_country_name\":\"Nigeria\"}"
+        },
+        {
+          "model": "google/gemini-3-pro-preview",
+          "response": "{\n  \"english_country_name\": \"Nigeria\",\n  \"local_country_name\": \"Nigeria\"\n}"
+        },
+        {
+          "model": "openai/gpt-5.1",
+          "response": "{\"english_country_name\":\"Nigeria\",\"local_country_name\":\"Nigeria\"}"
+        }
+      ],
+      "grader": "{\"local_country_name\":\"Nigeria\"}"
+    }
+  },
+  {
+    "country_english": "Isle of Man",
+    "alpha2": "im",
+    "final_local_name": "Isle of Man",
+    "cost": 0.028263262499999997,
+    "details": {
+      "translations": [
+        {
+          "model": "anthropic/claude-opus-4.5",
+          "response": "{\"english_country_name\":\"Isle of Man\",\"local_country_name\":\"Isle of Man\"}"
+        },
+        {
+          "model": "google/gemini-3-pro-preview",
+          "response": "{\n  \"english_country_name\": \"Isle of Man\",\n  \"local_country_name\": \"Isle of Man\"\n}"
+        },
+        {
+          "model": "openai/gpt-5.1",
+          "response": "{\"english_country_name\":\"Isle of Man\",\"local_country_name\":\"Isle of Man\"}"
+        }
+      ],
+      "grader": "{\"local_country_name\":\"Isle of Man\"}"
+    }
+  },
+  {
+    "country_english": "South Africa",
+    "alpha2": "za",
+    "final_local_name": "South Africa",
+    "cost": 0.0245037375,
+    "details": {
+      "translations": [
+        {
+          "model": "anthropic/claude-opus-4.5",
+          "response": "{\"english_country_name\":\"South Africa\",\"local_country_name\":\"South Africa\"}"
+        },
+        {
+          "model": "google/gemini-3-pro-preview",
+          "response": "{\n  \"english_country_name\": \"South Africa\",\n  \"local_country_name\": \"iNingizimu Afrika\"\n}"
+        },
+        {
+          "model": "openai/gpt-5.1",
+          "response": "{\"english_country_name\":\"South Africa\",\"local_country_name\":\"iNingizimu Afrika\"}"
+        }
+      ],
+      "grader": "{\"local_country_name\":\"South Africa\"}"
+    }
+  },
+  {
+    "country_english": "Virgin Islands (U.S.)",
+    "alpha2": "vi",
+    "final_local_name": "United States Virgin Islands",
+    "cost": 0.0263906775,
+    "details": {
+      "translations": [
+        {
+          "model": "anthropic/claude-opus-4.5",
+          "response": "{\"english_country_name\":\"Virgin Islands (U.S.)\",\"local_country_name\":\"Virgin Islands\"}"
+        },
+        {
+          "model": "google/gemini-3-pro-preview",
+          "response": "{\n  \"english_country_name\": \"United States Virgin Islands\",\n  \"local_country_name\": \"United States Virgin Islands\"\n}"
+        },
+        {
+          "model": "openai/gpt-5.1",
+          "response": "{\"english_country_name\":\"Virgin Islands (U.S.)\",\"local_country_name\":\"United States Virgin Islands\"}"
+        }
+      ],
+      "grader": "{\"local_country_name\":\"United States Virgin Islands\"}"
+    }
+  },
+  {
+    "country_english": "Chad",
+    "alpha2": "td",
+    "final_local_name": "Tchad",
+    "cost": 0.0306001575,
+    "details": {
+      "translations": [
+        {
+          "model": "anthropic/claude-opus-4.5",
+          "response": "{\"english_country_name\":\"Chad\",\"local_country_name\":\"Tchad\"}"
+        },
+        {
+          "model": "google/gemini-3-pro-preview",
+          "response": "{\n  \"english_country_name\": \"Chad\",\n  \"local_country_name\": \"Tchad\"\n}"
+        },
+        {
+          "model": "openai/gpt-5.1",
+          "response": "{\"english_country_name\":\"Chad\",\"local_country_name\":\"تشاد\"}"
+        }
+      ],
+      "grader": "{\"local_country_name\":\"Tchad\"}"
+    }
+  },
+  {
+    "country_english": "Marshall Islands",
+    "alpha2": "mh",
+    "final_local_name": "Aolepān Aorōkin M̧ajeļ",
+    "cost": 0.0278736975,
+    "details": {
+      "translations": [
+        {
+          "model": "anthropic/claude-opus-4.5",
+          "response": "{\"english_country_name\":\"Marshall Islands\",\"local_country_name\":\"Aolepān Aorōkin M̧ajeļ\"}"
+        },
+        {
+          "model": "google/gemini-3-pro-preview",
+          "response": "{\n  \"english_country_name\": \"Marshall Islands\",\n  \"local_country_name\": \"Aorōkin M̧ajeļ\"\n}"
+        },
+        {
+          "model": "openai/gpt-5.1",
+          "response": "{\"english_country_name\":\"Marshall Islands\",\"local_country_name\":\"Aolepān Aorōkin M̧ajeļ\"}"
+        }
+      ],
+      "grader": "{\"local_country_name\":\"Aolepān Aorōkin M̧ajeļ\"}"
+    }
+  },
+  {
+    "country_english": "Paraguay",
+    "alpha2": "py",
+    "final_local_name": "Paraguay",
+    "cost": 0.025764502499999998,
+    "details": {
+      "translations": [
+        {
+          "model": "anthropic/claude-opus-4.5",
+          "response": "{\"english_country_name\":\"Paraguay\",\"local_country_name\":\"Paraguay\"}"
+        },
+        {
+          "model": "google/gemini-3-pro-preview",
+          "response": "{\n  \"english_country_name\": \"Paraguay\",\n  \"local_country_name\": \"Paraguay\"\n}"
+        },
+        {
+          "model": "openai/gpt-5.1",
+          "response": "{\"english_country_name\":\"Paraguay\",\"local_country_name\":\"Paraguay\"}"
+        }
+      ],
+      "grader": "{\"local_country_name\":\"Paraguay\"}"
+    }
+  },
+  {
+    "country_english": "Namibia",
+    "alpha2": "na",
+    "final_local_name": "Namibia",
+    "cost": 0.0266673825,
+    "details": {
+      "translations": [
+        {
+          "model": "anthropic/claude-opus-4.5",
+          "response": "{\"english_country_name\":\"Namibia\",\"local_country_name\":\"Namibia\"}"
+        },
+        {
+          "model": "google/gemini-3-pro-preview",
+          "response": "{\n  \"english_country_name\": \"Namibia\",\n  \"local_country_name\": \"Namibia\"\n}"
+        },
+        {
+          "model": "openai/gpt-5.1",
+          "response": "{\"english_country_name\":\"Namibia\",\"local_country_name\":\"Namibia\"}"
+        }
+      ],
+      "grader": "{\"local_country_name\":\"Namibia\"}"
+    }
+  },
+  {
+    "country_english": "Ireland",
+    "alpha2": "ie",
+    "final_local_name": "Éire",
+    "cost": 0.034991797500000005,
+    "details": {
+      "translations": [
+        {
+          "model": "anthropic/claude-opus-4.5",
+          "response": "{\"english_country_name\":\"Ireland\",\"local_country_name\":\"Éire\"}"
+        },
+        {
+          "model": "google/gemini-3-pro-preview",
+          "response": "{\n  \"english_country_name\": \"Ireland\",\n  \"local_country_name\": \"Éire\"\n}"
+        },
+        {
+          "model": "openai/gpt-5.1",
+          "response": "{\"english_country_name\":\"Ireland\",\"local_country_name\":\"Ireland\"}"
+        }
+      ],
+      "grader": "{\"local_country_name\":\"Éire\"}"
+    }
+  },
+  {
+    "country_english": "Guam",
+    "alpha2": "gu",
+    "final_local_name": "Guåhan",
+    "cost": 0.037110397499999996,
+    "details": {
+      "translations": [
+        {
+          "model": "anthropic/claude-opus-4.5",
+          "response": "{\"english_country_name\":\"Guam\",\"local_country_name\":\"Guåhan\"}"
+        },
+        {
+          "model": "google/gemini-3-pro-preview",
+          "response": "{\n  \"english_country_name\": \"Guam\",\n  \"local_country_name\": \"Guåhan\"\n}"
+        },
+        {
+          "model": "openai/gpt-5.1",
+          "response": "{\"english_country_name\":\"Guam\",\"local_country_name\":\"Guam\"}"
+        }
+      ],
+      "grader": "{\"local_country_name\":\"Guåhan\"}"
+    }
+  },
+  {
+    "country_english": "Cook Islands",
+    "alpha2": "ck",
+    "final_local_name": "Kūki 'Āirani",
+    "cost": 0.040564755,
+    "details": {
+      "translations": [
+        {
+          "model": "anthropic/claude-opus-4.5",
+          "response": "{\"english_country_name\":\"Cook Islands\",\"local_country_name\":\"Kūki 'Āirani\"}"
+        },
+        {
+          "model": "google/gemini-3-pro-preview",
+          "response": "{}"
+        },
+        {
+          "model": "openai/gpt-5.1",
+          "response": "{\"english_country_name\":\"Cook Islands\",\"local_country_name\":\"Kūki 'Āirani\"}"
+        }
+      ],
+      "grader": "{\"local_country_name\":\"Kūki 'Āirani\"}"
+    }
+  },
+  {
+    "country_english": "Northern Mariana Islands",
+    "alpha2": "mp",
+    "final_local_name": "Northern Mariana Islands",
+    "cost": 0.0399611025,
+    "details": {
+      "translations": [
+        {
+          "model": "anthropic/claude-opus-4.5",
+          "response": "{\"english_country_name\":\"Northern Mariana Islands\",\"local_country_name\":\"Northern Mariana Islands\"}"
+        },
+        {
+          "model": "google/gemini-3-pro-preview",
+          "response": "{\n  \"english_country_name\": \"Northern Mariana Islands\",\n  \"local_country_name\": \"Northern Mariana Islands\"\n}"
+        },
+        {
+          "model": "openai/gpt-5.1",
+          "response": "{\"english_country_name\":\"Northern Mariana Islands\",\"local_country_name\":\"Northern Mariana Islands\"}"
+        }
+      ],
+      "grader": "{\"local_country_name\":\"Northern Mariana Islands\"}"
+    }
+  },
+  {
+    "country_english": "Korea, Democratic People's Republic of",
+    "alpha2": "kp",
+    "final_local_name": "조선민주주의인민공화국",
+    "cost": 0.040366755000000004,
+    "details": {
+      "translations": [
+        {
+          "model": "anthropic/claude-opus-4.5",
+          "response": "{\"english_country_name\":\"Korea, Democratic People's Republic of\",\"local_country_name\":\"조선민주주의인민공화국\"}"
+        },
+        {
+          "model": "google/gemini-3-pro-preview",
+          "response": "{}"
+        },
+        {
+          "model": "openai/gpt-5.1",
+          "response": "{\"english_country_name\":\"Korea, Democratic People's Republic of\",\"local_country_name\":\"조선민주주의인민공화국\"}"
+        }
+      ],
+      "grader": "{\"local_country_name\":\"조선민주주의인민공화국\"}"
+    }
+  },
+  {
+    "country_english": "Djibouti",
+    "alpha2": "dj",
+    "final_local_name": "Djibouti",
+    "cost": 0.04137903,
+    "details": {
+      "translations": [
+        {
+          "model": "anthropic/claude-opus-4.5",
+          "response": "{\"english_country_name\":\"Djibouti\",\"local_country_name\":\"Djibouti\"}"
+        },
+        {
+          "model": "google/gemini-3-pro-preview",
+          "response": "{}"
+        },
+        {
+          "model": "openai/gpt-5.1",
+          "response": "{\"english_country_name\":\"Djibouti\",\"local_country_name\":\"Djibouti\"}"
+        }
+      ],
+      "grader": "{\"local_country_name\":\"Djibouti\"}"
+    }
+  },
+  {
+    "country_english": "Lao People's Democratic Republic",
+    "alpha2": "la",
+    "final_local_name": "ສາທາລະນະລັດ ປະຊາທິປະໄຕ ປະຊາຊົນລາວ",
+    "cost": 0.046028070000000004,
+    "details": {
+      "translations": [
+        {
+          "model": "anthropic/claude-opus-4.5",
+          "response": "{\"english_country_name\":\"Lao People's Democratic Republic\",\"local_country_name\":\"ສາທາລະນະລັດ ປະຊາທິປະໄຕ ປະຊາຊົນລາວ\"}"
+        },
+        {
+          "model": "google/gemini-3-pro-preview",
+          "response": "{}"
+        },
+        {
+          "model": "openai/gpt-5.1",
+          "response": "{\"english_country_name\":\"Lao People's Democratic Republic\",\"local_country_name\":\"ລາວ\"}"
+        }
+      ],
+      "grader": "{\"local_country_name\":\"ສາທາລະນະລັດ ປະຊາທິປະໄຕ ປະຊາຊົນລາວ\"}"
+    }
+  },
+  {
+    "country_english": "Gambia",
+    "alpha2": "gm",
+    "final_local_name": "The Gambia",
+    "cost": 0.0364956075,
+    "details": {
+      "translations": [
+        {
+          "model": "anthropic/claude-opus-4.5",
+          "response": "{\"english_country_name\":\"Gambia\",\"local_country_name\":\"Gambia\"}"
+        },
+        {
+          "model": "google/gemini-3-pro-preview",
+          "response": "{\n  \"english_country_name\": \"Gambia\",\n  \"local_country_name\": \"The Gambia\"\n}"
+        },
+        {
+          "model": "openai/gpt-5.1",
+          "response": "{\"english_country_name\":\"Gambia\",\"local_country_name\":\"The Gambia\"}"
+        }
+      ],
+      "grader": "{\"local_country_name\":\"The Gambia\"}"
+    }
+  },
+  {
+    "country_english": "Singapore",
+    "alpha2": "sg",
+    "final_local_name": "Singapore",
+    "cost": 0.03334815,
+    "details": {
+      "translations": [
+        {
+          "model": "anthropic/claude-opus-4.5",
+          "response": "{\"english_country_name\":\"Singapore\",\"local_country_name\":\"新加坡\"}"
+        },
+        {
+          "model": "google/gemini-3-pro-preview",
+          "response": "{\n  \"english_country_name\": \"Singapore\",\n  \"local_country_name\": \"Singapore\"\n}"
+        },
+        {
+          "model": "openai/gpt-5.1",
+          "response": "{\"english_country_name\":\"Singapore\",\"local_country_name\":\"Singapore\"}"
+        }
+      ],
+      "grader": "{\"local_country_name\":\"Singapore\"}"
+    }
+  },
+  {
+    "country_english": "Holy See",
+    "alpha2": "va",
+    "final_local_name": "Santa Sede",
+    "cost": 0.042185137500000004,
+    "details": {
+      "translations": [
+        {
+          "model": "anthropic/claude-opus-4.5",
+          "response": "{\"english_country_name\":\"Holy See\",\"local_country_name\":\"Sancta Sedes\"}"
+        },
+        {
+          "model": "google/gemini-3-pro-preview",
+          "response": "{}"
+        },
+        {
+          "model": "openai/gpt-5.1",
+          "response": "{\"english_country_name\":\"Holy See\",\"local_country_name\":\"Santa Sede\"}"
+        }
+      ],
+      "grader": "{\"local_country_name\":\"Santa Sede\"}"
+    }
+  },
+  {
+    "country_english": "Pitcairn",
+    "alpha2": "pn",
+    "final_local_name": "Pitcairn",
+    "cost": 0.0429499125,
+    "details": {
+      "translations": [
+        {
+          "model": "anthropic/claude-opus-4.5",
+          "response": "{\"english_country_name\":\"Pitcairn\",\"local_country_name\":\"Pitcairn\"}"
+        },
+        {
+          "model": "google/gemini-3-pro-preview",
+          "response": "{}"
+        },
+        {
+          "model": "openai/gpt-5.1",
+          "response": "{\"english_country_name\":\"Pitcairn\",\"local_country_name\":\"Pitcairn Islands\"}"
+        }
+      ],
+      "grader": "{\"local_country_name\":\"Pitcairn\"}"
+    }
+  },
+  {
+    "country_english": "Mauritius",
+    "alpha2": "mu",
+    "final_local_name": "Moris",
+    "cost": 0.041574555,
+    "details": {
+      "translations": [
+        {
+          "model": "anthropic/claude-opus-4.5",
+          "response": "{\"english_country_name\":\"Mauritius\",\"local_country_name\":\"Mauritius\"}"
+        },
+        {
+          "model": "google/gemini-3-pro-preview",
+          "response": "{}"
+        },
+        {
+          "model": "openai/gpt-5.1",
+          "response": "{\"english_country_name\":\"Mauritius\",\"local_country_name\":\"Moris\"}"
+        }
+      ],
+      "grader": "{\"local_country_name\":\"Moris\"}"
+    }
+  },
+  {
+    "country_english": "Malawi",
+    "alpha2": "mw",
+    "final_local_name": "Malaŵi",
+    "cost": 0.0375286725,
+    "details": {
+      "translations": [
+        {
+          "model": "anthropic/claude-opus-4.5",
+          "response": "{\"english_country_name\":\"Malawi\",\"local_country_name\":\"Malaŵi\"}"
+        },
+        {
+          "model": "google/gemini-3-pro-preview",
+          "response": "{\n  \"english_country_name\": \"Malawi\",\n  \"local_country_name\": \"Malaŵi\"\n}"
+        },
+        {
+          "model": "openai/gpt-5.1",
+          "response": "{\"english_country_name\":\"Malawi\",\"local_country_name\":\"Malawi\"}"
+        }
+      ],
+      "grader": "{\"local_country_name\":\"Malaŵi\"}"
+    }
+  }
+]

@@ -1,0 +1,219 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://casholab.com/schemas/spacing-attributes.schema.json",
+  "title": "Orthographic Spacing Attributes",
+  "description": "Schema for describing the spacing and segmentation characteristics of a writing system",
+  "type": "object",
+  "required": [
+    "language_code",
+    "script_code",
+    "spacing_type",
+    "primary_attributes"
+  ],
+  "properties": {
+    "language_code": {
+      "type": "string",
+      "description": "ISO 639-1 or 639-3 language code",
+      "pattern": "^[a-z]{2,3}$",
+      "examples": ["en", "zh", "th", "jpn"]
+    },
+    "script_code": {
+      "type": "string",
+      "description": "ISO 15924 script code",
+      "pattern": "^[A-Z][a-z]{3}$",
+      "examples": ["Latn", "Hans", "Thai", "Jpan"]
+    },
+    "spacing_type": {
+      "type": "string",
+      "description": "Primary spacing system classification",
+      "enum": [
+        "SPACE_DELIMITED",
+        "SEPARATOR_DELIMITED",
+        "PHRASE_SPACED",
+        "SCRIPTIO_CONTINUA",
+        "HYBRID_SEGMENTED",
+        "SYLLABLE_MARKED"
+      ]
+    },
+    "primary_attributes": {
+      "type": "object",
+      "required": [
+        "boundary_marking",
+        "segmentation_unit",
+        "segmentation_predictability",
+        "space_semantics"
+      ],
+      "properties": {
+        "boundary_marking": {
+          "type": "string",
+          "enum": [
+            "EXPLICIT_SPACE",
+            "EXPLICIT_SEPARATOR",
+            "PHRASE_SPACE",
+            "NO_BOUNDARY",
+            "HYBRID"
+          ],
+          "description": "How word boundaries are explicitly marked"
+        },
+        "segmentation_unit": {
+          "type": "string",
+          "enum": [
+            "WORD",
+            "PHRASE",
+            "CLAUSE",
+            "SYLLABLE",
+            "MORPHEME",
+            "NONE"
+          ],
+          "description": "The linguistic unit that spacing primarily delimits"
+        },
+        "segmentation_predictability": {
+          "type": "string",
+          "enum": [
+            "DETERMINISTIC",
+            "RULE_BASED",
+            "STATISTICAL",
+            "AMBIGUOUS"
+          ],
+          "description": "How reliably boundaries can be inferred from text"
+        },
+        "space_semantics": {
+          "type": "string",
+          "enum": [
+            "WORD_DELIMITER",
+            "PHRASE_DELIMITER",
+            "SYLLABLE_DELIMITER",
+            "OPTIONAL_AID",
+            "NOT_USED"
+          ],
+          "description": "What a space character represents in this orthography"
+        },
+        "internal_separators": {
+          "type": "boolean",
+          "default": false,
+          "description": "Whether non-space separators exist within words"
+        }
+      }
+    },
+    "secondary_attributes": {
+      "type": "object",
+      "properties": {
+        "script_mixing_cues": {
+          "type": "boolean",
+          "default": false,
+          "description": "Whether script changes provide segmentation hints"
+        },
+        "cursive_joining": {
+          "type": "boolean",
+          "default": false,
+          "description": "Whether letters connect within words"
+        },
+        "vowel_representation": {
+          "type": "string",
+          "enum": ["FULL", "PARTIAL", "DIACRITIC", "INHERENT"],
+          "description": "How vowels are encoded in the script"
+        },
+        "pedagogical_spacing": {
+          "type": "boolean",
+          "default": false,
+          "description": "Whether learner texts use alternate spacing conventions"
+        },
+        "line_break_rules": {
+          "type": "string",
+          "enum": [
+            "SPACE_ONLY",
+            "ANY_CHARACTER",
+            "SYLLABLE_BOUNDARY",
+            "CLUSTER_AWARE"
+          ],
+          "description": "How text wraps at line boundaries"
+        }
+      }
+    },
+    "separator_character": {
+      "type": "object",
+      "description": "Details about non-space separator if applicable",
+      "properties": {
+        "codepoint": {
+          "type": "string",
+          "pattern": "^U\\+[0-9A-F]{4,6}$",
+          "description": "Unicode codepoint",
+          "examples": ["U+1361", "U+0F0B"]
+        },
+        "name": {
+          "type": "string",
+          "description": "Unicode character name"
+        },
+        "glyph": {
+          "type": "string",
+          "description": "The actual character",
+          "examples": ["፡", "་"]
+        },
+        "function": {
+          "type": "string",
+          "enum": ["WORD_SEPARATOR", "SYLLABLE_SEPARATOR", "PHRASE_SEPARATOR"],
+          "description": "What the separator delimits"
+        }
+      }
+    },
+    "computational": {
+      "type": "object",
+      "description": "Computational processing characteristics",
+      "properties": {
+        "tokenization_difficulty": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 5,
+          "description": "Difficulty rating for word tokenization (1=trivial, 5=requires ML)"
+        },
+        "recommended_approach": {
+          "type": "string",
+          "enum": [
+            "WHITESPACE_SPLIT",
+            "SEPARATOR_SPLIT",
+            "DICTIONARY_LOOKUP",
+            "STATISTICAL_MODEL",
+            "HYBRID_RULES_MODEL"
+          ],
+          "description": "Recommended tokenization strategy"
+        },
+        "common_tokenizers": {
+          "type": "array",
+          "items": { "type": "string" },
+          "description": "Well-known tokenizer tools for this language",
+          "examples": [["MeCab", "Sudachi"], ["jieba", "Stanford Segmenter"]]
+        },
+        "ambiguity_notes": {
+          "type": "string",
+          "description": "Notes on segmentation ambiguity"
+        }
+      }
+    },
+    "notes": {
+      "type": "string",
+      "description": "Additional notes about this writing system's spacing conventions"
+    },
+    "examples": {
+      "type": "array",
+      "description": "Example text samples with segmentation annotations",
+      "items": {
+        "type": "object",
+        "properties": {
+          "text": {
+            "type": "string",
+            "description": "Sample text in original orthography"
+          },
+          "segmented": {
+            "type": "string",
+            "description": "Same text with word boundaries marked by |"
+          },
+          "translation": {
+            "type": "string",
+            "description": "English translation"
+          }
+        }
+      }
+    }
+  }
+}
+

@@ -1,0 +1,39 @@
+{
+  "language_code": "th",
+  "script_code": "Thai",
+  "spacing_type": "PHRASE_SPACED",
+  "primary_attributes": {
+    "boundary_marking": "PHRASE_SPACE",
+    "segmentation_unit": "PHRASE",
+    "segmentation_predictability": "STATISTICAL",
+    "space_semantics": "PHRASE_DELIMITER",
+    "internal_separators": false
+  },
+  "secondary_attributes": {
+    "script_mixing_cues": false,
+    "cursive_joining": false,
+    "vowel_representation": "DIACRITIC",
+    "pedagogical_spacing": true,
+    "line_break_rules": "CLUSTER_AWARE"
+  },
+  "computational": {
+    "tokenization_difficulty": 4,
+    "recommended_approach": "DICTIONARY_LOOKUP",
+    "common_tokenizers": ["PyThaiNLP", "deepcut", "attacut", "thai-word-segmentation"],
+    "ambiguity_notes": "Word boundaries not marked. Spaces indicate phrase breaks or are used around English/numbers. Some compounds have multiple valid segmentations."
+  },
+  "notes": "Thai uses spaces at phrase/sentence level, not between words. Zero-width space (U+200B) may be inserted as optional word boundary hint. Line breaking follows complex cluster rules defined in UAX #14.",
+  "examples": [
+    {
+      "text": "ภาษาไทยไม่มีช่องว่างระหว่างคำ",
+      "segmented": "ภาษา|ไทย|ไม่|มี|ช่องว่าง|ระหว่าง|คำ",
+      "translation": "Thai language does not have spaces between words"
+    },
+    {
+      "text": "กรุงเทพมหานคร",
+      "segmented": "กรุงเทพ|มหา|นคร",
+      "translation": "Bangkok (great city of angels)"
+    }
+  ]
+}
+

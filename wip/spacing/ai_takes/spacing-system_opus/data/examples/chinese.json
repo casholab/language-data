@@ -1,0 +1,39 @@
+{
+  "language_code": "zh",
+  "script_code": "Hans",
+  "spacing_type": "SCRIPTIO_CONTINUA",
+  "primary_attributes": {
+    "boundary_marking": "NO_BOUNDARY",
+    "segmentation_unit": "MORPHEME",
+    "segmentation_predictability": "AMBIGUOUS",
+    "space_semantics": "NOT_USED",
+    "internal_separators": false
+  },
+  "secondary_attributes": {
+    "script_mixing_cues": false,
+    "cursive_joining": false,
+    "vowel_representation": "FULL",
+    "pedagogical_spacing": true,
+    "line_break_rules": "ANY_CHARACTER"
+  },
+  "computational": {
+    "tokenization_difficulty": 5,
+    "recommended_approach": "STATISTICAL_MODEL",
+    "common_tokenizers": ["jieba", "Stanford Segmenter", "THULAC", "HanLP", "pkuseg"],
+    "ambiguity_notes": "Segmentation is inherently ambiguous. Example: 乒乓球拍卖完了 can be parsed as '乒乓球|拍卖|完|了' (ping pong sold out) or '乒乓|球拍|卖|完|了' (ping pong paddles sold out)"
+  },
+  "notes": "No word boundaries in standard text. Characters represent morphemes. Word is a linguistic concept, not orthographic. Full-width space U+3000 may appear but is not structural. Pinyin romanization uses spaces.",
+  "examples": [
+    {
+      "text": "我喜欢学习中文",
+      "segmented": "我|喜欢|学习|中文",
+      "translation": "I like studying Chinese"
+    },
+    {
+      "text": "中华人民共和国",
+      "segmented": "中华|人民|共和国",
+      "translation": "People's Republic of China"
+    }
+  ]
+}
+

@@ -1,0 +1,196 @@
+locale_code,language,region_name_english,region_name_native,language_name_in_region
+en-US,English,United States,United States,English
+en-GB,English,United Kingdom,United Kingdom,English
+en-CA,English,Canada,Canada,English
+en-AU,English,Australia,Australia,English
+en-IN,English,India,India,English
+en-NZ,English,New Zealand,New Zealand,English
+en-IE,English,Ireland,Ireland,English
+en-SG,English,Singapore,Singapore,English
+en-ZA,English,South Africa,South Africa,English
+en-PH,English,Philippines,Philippines,English
+en-HK,English,Hong Kong,Hong Kong,English
+en-MY,English,Malaysia,Malaysia,English
+en-NG,English,Nigeria,Nigeria,English
+en-KE,English,Kenya,Kenya,English
+zh-CN,Chinese,China,中国,简体中文
+zh-SG,Chinese,Singapore,新加坡,简体中文
+zh-TW,Chinese,Taiwan,台灣,繁體中文
+zh-HK,Chinese,Hong Kong,香港,繁體中文
+zh-MO,Chinese,Macao,澳門,繁體中文
+es-ES,Spanish,Spain,España,español
+es-MX,Spanish,Mexico,México,español
+es-US,Spanish,United States,Estados Unidos,español
+es-AR,Spanish,Argentina,Argentina,español
+es-CO,Spanish,Colombia,Colombia,español
+es-CL,Spanish,Chile,Chile,español
+es-PE,Spanish,Peru,Perú,español
+es-VE,Spanish,Venezuela,Venezuela,español
+es-EC,Spanish,Ecuador,Ecuador,español
+es-GT,Spanish,Guatemala,Guatemala,español
+es-CU,Spanish,Cuba,Cuba,español
+es-BO,Spanish,Bolivia,Bolivia,español
+es-DO,Spanish,Dominican Republic,República Dominicana,español
+es-HN,Spanish,Honduras,Honduras,español
+es-PY,Spanish,Paraguay,Paraguay,español
+es-SV,Spanish,El Salvador,El Salvador,español
+es-NI,Spanish,Nicaragua,Nicaragua,español
+es-CR,Spanish,Costa Rica,Costa Rica,español
+es-PA,Spanish,Panama,Panamá,español
+es-UY,Spanish,Uruguay,Uruguay,español
+es-PR,Spanish,Puerto Rico,Puerto Rico,español
+pt-BR,Portuguese,Brazil,Brasil,português
+pt-PT,Portuguese,Portugal,Portugal,português
+pt-AO,Portuguese,Angola,Angola,português
+pt-MZ,Portuguese,Mozambique,Moçambique,português
+fr-FR,French,France,France,français
+fr-CA,French,Canada,Canada,français
+fr-BE,French,Belgium,Belgique,français
+fr-CH,French,Switzerland,Suisse,français
+fr-LU,French,Luxembourg,Luxembourg,français
+fr-MC,French,Monaco,Monaco,français
+fr-SN,French,Senegal,Sénégal,français
+fr-CI,French,Ivory Coast,Côte d'Ivoire,français
+fr-MA,French,Morocco,Maroc,français
+fr-DZ,French,Algeria,Algérie,français
+fr-TN,French,Tunisia,Tunisie,français
+fr-HT,French,Haiti,Haïti,français
+de-DE,German,Germany,Deutschland,Deutsch
+de-AT,German,Austria,Österreich,Deutsch
+de-CH,German,Switzerland,Schweiz,Deutsch
+de-LU,German,Luxembourg,Luxemburg,Deutsch
+de-LI,German,Liechtenstein,Liechtenstein,Deutsch
+de-BE,German,Belgium,Belgien,Deutsch
+ja-JP,Japanese,Japan,日本,日本語
+ko-KR,Korean,South Korea,대한민국,한국어
+ko-KP,Korean,North Korea,조선민주주의인민공화국,조선어
+ru-RU,Russian,Russia,Россия,Русский
+ru-BY,Russian,Belarus,Беларусь,Русский
+ru-KZ,Russian,Kazakhstan,Казахстан,Русский
+ru-KG,Russian,Kyrgyzstan,Кыргызстан,Русский
+ru-UA,Russian,Ukraine,Україна,Русский
+ar-SA,Arabic,Saudi Arabia,المملكة العربية السعودية,العربية
+ar-EG,Arabic,Egypt,مصر,العربية
+ar-AE,Arabic,United Arab Emirates,الإمارات العربية المتحدة,العربية
+ar-MA,Arabic,Morocco,المغرب,العربية
+ar-DZ,Arabic,Algeria,الجزائر,العربية
+ar-TN,Arabic,Tunisia,تونس,العربية
+ar-IQ,Arabic,Iraq,العراق,العربية
+ar-SY,Arabic,Syria,سوريا,العربية
+ar-JO,Arabic,Jordan,الأردن,العربية
+ar-LB,Arabic,Lebanon,لبنان,العربية
+ar-KW,Arabic,Kuwait,الكويت,العربية
+ar-QA,Arabic,Qatar,قطر,العربية
+ar-BH,Arabic,Bahrain,البحرين,العربية
+ar-OM,Arabic,Oman,عُمان,العربية
+ar-YE,Arabic,Yemen,اليمن,العربية
+ar-LY,Arabic,Libya,ليبيا,العربية
+ar-SD,Arabic,Sudan,السودان,العربية
+ar-PS,Arabic,Palestine,فلسطين,العربية
+hi-IN,Hindi,India,भारत,हिन्दी
+bn-BD,Bengali,Bangladesh,বাংলাদেশ,বাংলা
+bn-IN,Bengali,India,ভারত,বাংলা
+ta-IN,Tamil,India,இந்தியா,தமிழ்
+ta-LK,Tamil,Sri Lanka,இலங்கை,தமிழ்
+ta-SG,Tamil,Singapore,சிங்கப்பூர்,தமிழ்
+ta-MY,Tamil,Malaysia,மலேசியா,தமிழ்
+te-IN,Telugu,India,భారతదేశం,తెలుగు
+mr-IN,Marathi,India,भारत,मराठी
+gu-IN,Gujarati,India,ભારત,ગુજરાતી
+kn-IN,Kannada,India,ಭಾರತ,ಕನ್ನಡ
+ml-IN,Malayalam,India,ഇന്ത്യ,മലയാളം
+pa-IN,Punjabi,India,ਭਾਰਤ,ਪੰਜਾਬੀ
+pa-PK,Punjabi,Pakistan,پاکستان,پنجابی
+ur-PK,Urdu,Pakistan,پاکستان,اردو
+ur-IN,Urdu,India,بھارت,اردو
+ne-NP,Nepali,Nepal,नेपाल,नेपाली
+ne-IN,Nepali,India,भारत,नेपाली
+si-LK,Sinhala,Sri Lanka,ශ්‍රී ලංකාව,සිංහල
+it-IT,Italian,Italy,Italia,italiano
+it-CH,Italian,Switzerland,Svizzera,italiano
+it-SM,Italian,San Marino,San Marino,italiano
+nl-NL,Dutch,Netherlands,Nederland,Nederlands
+nl-BE,Dutch,Belgium,België,Nederlands
+nl-SR,Dutch,Suriname,Suriname,Nederlands
+tr-TR,Turkish,Turkey,Türkiye,Türkçe
+tr-CY,Turkish,Cyprus,Kıbrıs,Türkçe
+pl-PL,Polish,Poland,Polska,polski
+uk-UA,Ukrainian,Ukraine,Україна,Українська
+ro-RO,Romanian,Romania,România,română
+ro-MD,Romanian,Moldova,Moldova,română
+fa-IR,Persian,Iran,ایران,فارسی
+fa-AF,Persian (Dari),Afghanistan,افغانستان,دری
+fa-TJ,Persian (Tajik),Tajikistan,Тоҷикистон,Тоҷикӣ
+sv-SE,Swedish,Sweden,Sverige,svenska
+sv-FI,Swedish,Finland,Finland,svenska
+no-NO,Norwegian,Norway,Norge,norsk
+nb-NO,Norwegian Bokmål,Norway,Norge,norsk bokmål
+nn-NO,Norwegian Nynorsk,Norway,Noreg,norsk nynorsk
+da-DK,Danish,Denmark,Danmark,dansk
+da-GL,Danish,Greenland,Grønland,dansk
+fi-FI,Finnish,Finland,Suomi,suomi
+is-IS,Icelandic,Iceland,Ísland,Íslenska
+et-EE,Estonian,Estonia,Eesti,eesti
+lv-LV,Latvian,Latvia,Latvija,latviešu
+lt-LT,Lithuanian,Lithuania,Lietuva,lietuvių
+el-GR,Greek,Greece,Ελλάδα,Ελληνικά
+el-CY,Greek,Cyprus,Κύπρος,Ελληνικά
+hu-HU,Hungarian,Hungary,Magyarország,magyar
+cs-CZ,Czech,Czech Republic,Česká republika,Čeština
+sk-SK,Slovak,Slovakia,Slovensko,Slovenčina
+bg-BG,Bulgarian,Bulgaria,България,Български
+sr-RS,Serbian,Serbia,Србија,српски
+sr-BA,Serbian,Bosnia and Herzegovina,Босна и Херцеговина,српски
+sr-ME,Serbian,Montenegro,Црна Гора,српски
+hr-HR,Croatian,Croatia,Hrvatska,hrvatski
+hr-BA,Croatian,Bosnia and Herzegovina,Bosna i Hercegovina,hrvatski
+bs-BA,Bosnian,Bosnia and Herzegovina,Bosna i Hercegovina,bosanski
+sl-SI,Slovenian,Slovenia,Slovenija,slovenščina
+mk-MK,Macedonian,North Macedonia,Северна Македонија,македонски
+sq-AL,Albanian,Albania,Shqipëria,shqip
+sq-XK,Albanian,Kosovo,Kosova,shqip
+sq-MK,Albanian,North Macedonia,Maqedonia e Veriut,shqip
+th-TH,Thai,Thailand,ประเทศไทย,ภาษาไทย
+vi-VN,Vietnamese,Vietnam,Việt Nam,Tiếng Việt
+id-ID,Indonesian,Indonesia,Indonesia,Bahasa Indonesia
+ms-MY,Malay,Malaysia,Malaysia,Bahasa Melayu
+ms-SG,Malay,Singapore,Singapura,Bahasa Melayu
+ms-BN,Malay,Brunei,Brunei,Bahasa Melayu
+tl-PH,Tagalog,Philippines,Pilipinas,Tagalog
+fil-PH,Filipino,Philippines,Pilipinas,Filipino
+my-MM,Burmese,Myanmar,မြန်မာ,ဗမာစာ
+km-KH,Khmer,Cambodia,កម្ពុជា,ភាសាខ្មែរ
+lo-LA,Lao,Laos,ລາວ,ພາສາລາວ
+sw-KE,Swahili,Kenya,Kenya,Kiswahili
+sw-TZ,Swahili,Tanzania,Tanzania,Kiswahili
+sw-UG,Swahili,Uganda,Uganda,Kiswahili
+sw-CD,Swahili,Democratic Republic of the Congo,Jamhuri ya Kidemokrasia ya Kongo,Kiswahili
+am-ET,Amharic,Ethiopia,ኢትዮጵያ,አማርኛ
+ha-NG,Hausa,Nigeria,Nijeriya,Hausa
+ha-NE,Hausa,Niger,Nijar,Hausa
+yo-NG,Yoruba,Nigeria,Nàìjíríà,Yorùbá
+ig-NG,Igbo,Nigeria,Naịjịrịa,Igbo
+zu-ZA,Zulu,South Africa,iNingizimu Afrika,isiZulu
+xh-ZA,Xhosa,South Africa,uMzantsi Afrika,isiXhosa
+af-ZA,Afrikaans,South Africa,Suid-Afrika,Afrikaans
+af-NA,Afrikaans,Namibia,Namibië,Afrikaans
+he-IL,Hebrew,Israel,ישראל,עברית
+ca-ES,Catalan,Spain,Espanya,català
+ca-AD,Catalan,Andorra,Andorra,català
+eu-ES,Basque,Spain,Espainia,euskara
+gl-ES,Galician,Spain,España,galego
+cy-GB,Welsh,United Kingdom,Y Deyrnas Unedig,Cymraeg
+ga-IE,Irish,Ireland,Éire,Gaeilge
+gd-GB,Scottish Gaelic,United Kingdom,An Rìoghachd Aonaichte,Gàidhlig
+mt-MT,Maltese,Malta,Malta,Malti
+lb-LU,Luxembourgish,Luxembourg,Lëtzebuerg,Lëtzebuergesch
+rm-CH,Romansh,Switzerland,Svizra,Rumantsch
+hy-AM,Armenian,Armenia,Հայաստան,Հայերեն
+ka-GE,Georgian,Georgia,საქართველო,ქართული
+az-AZ,Azerbaijani,Azerbaijan,Azərbaycan,Azərbaycan dili
+kk-KZ,Kazakh,Kazakhstan,Қазақстан,Қазақ тілі
+uz-UZ,Uzbek,Uzbekistan,Oʻzbekiston,Oʻzbek tili
+tg-TJ,Tajik,Tajikistan,Тоҷикистон,Тоҷикӣ
+tk-TM,Turkmen,Turkmenistan,Türkmenistan,Türkmen dili
+ky-KG,Kyrgyz,Kyrgyzstan,Кыргызстан,Кыргызча
+mn-MN,Mongolian,Mongolia,Монгол улс,Монгол хэл

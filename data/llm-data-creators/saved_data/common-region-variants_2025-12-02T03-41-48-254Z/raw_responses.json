@@ -1,0 +1,3715 @@
+{
+  "models": [
+    {
+      "name": "GPT-5.1",
+      "model": "openai/gpt-5.1",
+      "cost": 0.11241945,
+      "variants": [
+        {
+          "locale_code": "en-US",
+          "language": "English",
+          "region_name_english": "United States",
+          "region_name_native": "United States",
+          "language_name_in_region": "English"
+        },
+        {
+          "locale_code": "en-GB",
+          "language": "English",
+          "region_name_english": "United Kingdom",
+          "region_name_native": "United Kingdom",
+          "language_name_in_region": "English"
+        },
+        {
+          "locale_code": "en-AU",
+          "language": "English",
+          "region_name_english": "Australia",
+          "region_name_native": "Australia",
+          "language_name_in_region": "English"
+        },
+        {
+          "locale_code": "en-CA",
+          "language": "English",
+          "region_name_english": "Canada",
+          "region_name_native": "Canada",
+          "language_name_in_region": "English"
+        },
+        {
+          "locale_code": "en-NZ",
+          "language": "English",
+          "region_name_english": "New Zealand",
+          "region_name_native": "New Zealand",
+          "language_name_in_region": "English"
+        },
+        {
+          "locale_code": "en-IE",
+          "language": "English",
+          "region_name_english": "Ireland",
+          "region_name_native": "Ireland",
+          "language_name_in_region": "English"
+        },
+        {
+          "locale_code": "en-IN",
+          "language": "English",
+          "region_name_english": "India",
+          "region_name_native": "India",
+          "language_name_in_region": "English"
+        },
+        {
+          "locale_code": "en-SG",
+          "language": "English",
+          "region_name_english": "Singapore",
+          "region_name_native": "Singapore",
+          "language_name_in_region": "English"
+        },
+        {
+          "locale_code": "en-ZA",
+          "language": "English",
+          "region_name_english": "South Africa",
+          "region_name_native": "South Africa",
+          "language_name_in_region": "English"
+        },
+        {
+          "locale_code": "en-PH",
+          "language": "English",
+          "region_name_english": "Philippines",
+          "region_name_native": "Philippines",
+          "language_name_in_region": "English"
+        },
+        {
+          "locale_code": "en-HK",
+          "language": "English",
+          "region_name_english": "Hong Kong",
+          "region_name_native": "Hong Kong",
+          "language_name_in_region": "English"
+        },
+        {
+          "locale_code": "en-MY",
+          "language": "English",
+          "region_name_english": "Malaysia",
+          "region_name_native": "Malaysia",
+          "language_name_in_region": "English"
+        },
+        {
+          "locale_code": "en-NG",
+          "language": "English",
+          "region_name_english": "Nigeria",
+          "region_name_native": "Nigeria",
+          "language_name_in_region": "English"
+        },
+        {
+          "locale_code": "en-KE",
+          "language": "English",
+          "region_name_english": "Kenya",
+          "region_name_native": "Kenya",
+          "language_name_in_region": "English"
+        },
+        {
+          "locale_code": "es-ES",
+          "language": "Spanish",
+          "region_name_english": "Spain",
+          "region_name_native": "España",
+          "language_name_in_region": "español"
+        },
+        {
+          "locale_code": "es-MX",
+          "language": "Spanish",
+          "region_name_english": "Mexico",
+          "region_name_native": "México",
+          "language_name_in_region": "español"
+        },
+        {
+          "locale_code": "es-AR",
+          "language": "Spanish",
+          "region_name_english": "Argentina",
+          "region_name_native": "Argentina",
+          "language_name_in_region": "español"
+        },
+        {
+          "locale_code": "es-CL",
+          "language": "Spanish",
+          "region_name_english": "Chile",
+          "region_name_native": "Chile",
+          "language_name_in_region": "español"
+        },
+        {
+          "locale_code": "es-CO",
+          "language": "Spanish",
+          "region_name_english": "Colombia",
+          "region_name_native": "Colombia",
+          "language_name_in_region": "español"
+        },
+        {
+          "locale_code": "es-PE",
+          "language": "Spanish",
+          "region_name_english": "Peru",
+          "region_name_native": "Perú",
+          "language_name_in_region": "español"
+        },
+        {
+          "locale_code": "es-VE",
+          "language": "Spanish",
+          "region_name_english": "Venezuela",
+          "region_name_native": "Venezuela",
+          "language_name_in_region": "español"
+        },
+        {
+          "locale_code": "es-US",
+          "language": "Spanish",
+          "region_name_english": "United States",
+          "region_name_native": "Estados Unidos",
+          "language_name_in_region": "español"
+        },
+        {
+          "locale_code": "es-GT",
+          "language": "Spanish",
+          "region_name_english": "Guatemala",
+          "region_name_native": "Guatemala",
+          "language_name_in_region": "español"
+        },
+        {
+          "locale_code": "es-CR",
+          "language": "Spanish",
+          "region_name_english": "Costa Rica",
+          "region_name_native": "Costa Rica",
+          "language_name_in_region": "español"
+        },
+        {
+          "locale_code": "es-PA",
+          "language": "Spanish",
+          "region_name_english": "Panama",
+          "region_name_native": "Panamá",
+          "language_name_in_region": "español"
+        },
+        {
+          "locale_code": "es-UY",
+          "language": "Spanish",
+          "region_name_english": "Uruguay",
+          "region_name_native": "Uruguay",
+          "language_name_in_region": "español"
+        },
+        {
+          "locale_code": "es-BO",
+          "language": "Spanish",
+          "region_name_english": "Bolivia",
+          "region_name_native": "Bolivia",
+          "language_name_in_region": "español"
+        },
+        {
+          "locale_code": "es-EC",
+          "language": "Spanish",
+          "region_name_english": "Ecuador",
+          "region_name_native": "Ecuador",
+          "language_name_in_region": "español"
+        },
+        {
+          "locale_code": "es-SV",
+          "language": "Spanish",
+          "region_name_english": "El Salvador",
+          "region_name_native": "El Salvador",
+          "language_name_in_region": "español"
+        },
+        {
+          "locale_code": "es-HN",
+          "language": "Spanish",
+          "region_name_english": "Honduras",
+          "region_name_native": "Honduras",
+          "language_name_in_region": "español"
+        },
+        {
+          "locale_code": "es-NI",
+          "language": "Spanish",
+          "region_name_english": "Nicaragua",
+          "region_name_native": "Nicaragua",
+          "language_name_in_region": "español"
+        },
+        {
+          "locale_code": "es-PR",
+          "language": "Spanish",
+          "region_name_english": "Puerto Rico",
+          "region_name_native": "Puerto Rico",
+          "language_name_in_region": "español"
+        },
+        {
+          "locale_code": "es-DO",
+          "language": "Spanish",
+          "region_name_english": "Dominican Republic",
+          "region_name_native": "República Dominicana",
+          "language_name_in_region": "español"
+        },
+        {
+          "locale_code": "es-PY",
+          "language": "Spanish",
+          "region_name_english": "Paraguay",
+          "region_name_native": "Paraguay",
+          "language_name_in_region": "español"
+        },
+        {
+          "locale_code": "pt-BR",
+          "language": "Portuguese",
+          "region_name_english": "Brazil",
+          "region_name_native": "Brasil",
+          "language_name_in_region": "português"
+        },
+        {
+          "locale_code": "pt-PT",
+          "language": "Portuguese",
+          "region_name_english": "Portugal",
+          "region_name_native": "Portugal",
+          "language_name_in_region": "português"
+        },
+        {
+          "locale_code": "pt-AO",
+          "language": "Portuguese",
+          "region_name_english": "Angola",
+          "region_name_native": "Angola",
+          "language_name_in_region": "português"
+        },
+        {
+          "locale_code": "pt-MZ",
+          "language": "Portuguese",
+          "region_name_english": "Mozambique",
+          "region_name_native": "Moçambique",
+          "language_name_in_region": "português"
+        },
+        {
+          "locale_code": "fr-FR",
+          "language": "French",
+          "region_name_english": "France",
+          "region_name_native": "France",
+          "language_name_in_region": "français"
+        },
+        {
+          "locale_code": "fr-CA",
+          "language": "French",
+          "region_name_english": "Canada",
+          "region_name_native": "Canada",
+          "language_name_in_region": "français"
+        },
+        {
+          "locale_code": "fr-CH",
+          "language": "French",
+          "region_name_english": "Switzerland",
+          "region_name_native": "Suisse",
+          "language_name_in_region": "français"
+        },
+        {
+          "locale_code": "fr-BE",
+          "language": "French",
+          "region_name_english": "Belgium",
+          "region_name_native": "Belgique",
+          "language_name_in_region": "français"
+        },
+        {
+          "locale_code": "fr-LU",
+          "language": "French",
+          "region_name_english": "Luxembourg",
+          "region_name_native": "Luxembourg",
+          "language_name_in_region": "français"
+        },
+        {
+          "locale_code": "de-DE",
+          "language": "German",
+          "region_name_english": "Germany",
+          "region_name_native": "Deutschland",
+          "language_name_in_region": "Deutsch"
+        },
+        {
+          "locale_code": "de-AT",
+          "language": "German",
+          "region_name_english": "Austria",
+          "region_name_native": "Österreich",
+          "language_name_in_region": "Deutsch"
+        },
+        {
+          "locale_code": "de-CH",
+          "language": "German",
+          "region_name_english": "Switzerland",
+          "region_name_native": "Schweiz",
+          "language_name_in_region": "Deutsch"
+        },
+        {
+          "locale_code": "de-LU",
+          "language": "German",
+          "region_name_english": "Luxembourg",
+          "region_name_native": "Luxemburg",
+          "language_name_in_region": "Deutsch"
+        },
+        {
+          "locale_code": "de-LI",
+          "language": "German",
+          "region_name_english": "Liechtenstein",
+          "region_name_native": "Liechtenstein",
+          "language_name_in_region": "Deutsch"
+        },
+        {
+          "locale_code": "zh-CN",
+          "language": "Chinese",
+          "region_name_english": "China",
+          "region_name_native": "中国",
+          "language_name_in_region": "中文"
+        },
+        {
+          "locale_code": "zh-SG",
+          "language": "Chinese",
+          "region_name_english": "Singapore",
+          "region_name_native": "新加坡",
+          "language_name_in_region": "中文"
+        },
+        {
+          "locale_code": "zh-TW",
+          "language": "Chinese",
+          "region_name_english": "Taiwan",
+          "region_name_native": "台灣",
+          "language_name_in_region": "中文"
+        },
+        {
+          "locale_code": "zh-HK",
+          "language": "Chinese",
+          "region_name_english": "Hong Kong",
+          "region_name_native": "香港",
+          "language_name_in_region": "中文"
+        },
+        {
+          "locale_code": "zh-MO",
+          "language": "Chinese",
+          "region_name_english": "Macao",
+          "region_name_native": "澳門",
+          "language_name_in_region": "中文"
+        },
+        {
+          "locale_code": "ar-SA",
+          "language": "Arabic",
+          "region_name_english": "Saudi Arabia",
+          "region_name_native": "المملكة العربية السعودية",
+          "language_name_in_region": "العربية"
+        },
+        {
+          "locale_code": "ar-EG",
+          "language": "Arabic",
+          "region_name_english": "Egypt",
+          "region_name_native": "مصر",
+          "language_name_in_region": "العربية"
+        },
+        {
+          "locale_code": "ar-AE",
+          "language": "Arabic",
+          "region_name_english": "United Arab Emirates",
+          "region_name_native": "الإمارات العربية المتحدة",
+          "language_name_in_region": "العربية"
+        },
+        {
+          "locale_code": "ar-MA",
+          "language": "Arabic",
+          "region_name_english": "Morocco",
+          "region_name_native": "المغرب",
+          "language_name_in_region": "العربية"
+        },
+        {
+          "locale_code": "ar-TN",
+          "language": "Arabic",
+          "region_name_english": "Tunisia",
+          "region_name_native": "تونس",
+          "language_name_in_region": "العربية"
+        },
+        {
+          "locale_code": "ar-DZ",
+          "language": "Arabic",
+          "region_name_english": "Algeria",
+          "region_name_native": "الجزائر",
+          "language_name_in_region": "العربية"
+        },
+        {
+          "locale_code": "ar-LB",
+          "language": "Arabic",
+          "region_name_english": "Lebanon",
+          "region_name_native": "لبنان",
+          "language_name_in_region": "العربية"
+        },
+        {
+          "locale_code": "ar-JO",
+          "language": "Arabic",
+          "region_name_english": "Jordan",
+          "region_name_native": "الأردن",
+          "language_name_in_region": "العربية"
+        },
+        {
+          "locale_code": "ar-KW",
+          "language": "Arabic",
+          "region_name_english": "Kuwait",
+          "region_name_native": "الكويت",
+          "language_name_in_region": "العربية"
+        },
+        {
+          "locale_code": "ar-QA",
+          "language": "Arabic",
+          "region_name_english": "Qatar",
+          "region_name_native": "قطر",
+          "language_name_in_region": "العربية"
+        },
+        {
+          "locale_code": "ar-BH",
+          "language": "Arabic",
+          "region_name_english": "Bahrain",
+          "region_name_native": "البحرين",
+          "language_name_in_region": "العربية"
+        },
+        {
+          "locale_code": "ar-OM",
+          "language": "Arabic",
+          "region_name_english": "Oman",
+          "region_name_native": "عُمان",
+          "language_name_in_region": "العربية"
+        },
+        {
+          "locale_code": "ar-IQ",
+          "language": "Arabic",
+          "region_name_english": "Iraq",
+          "region_name_native": "العراق",
+          "language_name_in_region": "العربية"
+        },
+        {
+          "locale_code": "ar-LY",
+          "language": "Arabic",
+          "region_name_english": "Libya",
+          "region_name_native": "ليبيا",
+          "language_name_in_region": "العربية"
+        },
+        {
+          "locale_code": "ar-SY",
+          "language": "Arabic",
+          "region_name_english": "Syria",
+          "region_name_native": "سوريا",
+          "language_name_in_region": "العربية"
+        },
+        {
+          "locale_code": "ar-YE",
+          "language": "Arabic",
+          "region_name_english": "Yemen",
+          "region_name_native": "اليمن",
+          "language_name_in_region": "العربية"
+        },
+        {
+          "locale_code": "nl-NL",
+          "language": "Dutch",
+          "region_name_english": "Netherlands",
+          "region_name_native": "Nederland",
+          "language_name_in_region": "Nederlands"
+        },
+        {
+          "locale_code": "nl-BE",
+          "language": "Dutch",
+          "region_name_english": "Belgium",
+          "region_name_native": "België",
+          "language_name_in_region": "Nederlands"
+        },
+        {
+          "locale_code": "nl-SR",
+          "language": "Dutch",
+          "region_name_english": "Suriname",
+          "region_name_native": "Suriname",
+          "language_name_in_region": "Nederlands"
+        },
+        {
+          "locale_code": "it-IT",
+          "language": "Italian",
+          "region_name_english": "Italy",
+          "region_name_native": "Italia",
+          "language_name_in_region": "italiano"
+        },
+        {
+          "locale_code": "it-CH",
+          "language": "Italian",
+          "region_name_english": "Switzerland",
+          "region_name_native": "Svizzera",
+          "language_name_in_region": "italiano"
+        },
+        {
+          "locale_code": "sv-SE",
+          "language": "Swedish",
+          "region_name_english": "Sweden",
+          "region_name_native": "Sverige",
+          "language_name_in_region": "svenska"
+        },
+        {
+          "locale_code": "sv-FI",
+          "language": "Swedish",
+          "region_name_english": "Finland",
+          "region_name_native": "Finland",
+          "language_name_in_region": "svenska"
+        },
+        {
+          "locale_code": "da-DK",
+          "language": "Danish",
+          "region_name_english": "Denmark",
+          "region_name_native": "Danmark",
+          "language_name_in_region": "dansk"
+        },
+        {
+          "locale_code": "da-GL",
+          "language": "Danish",
+          "region_name_english": "Greenland",
+          "region_name_native": "Grønland",
+          "language_name_in_region": "dansk"
+        },
+        {
+          "locale_code": "el-GR",
+          "language": "Greek",
+          "region_name_english": "Greece",
+          "region_name_native": "Ελλάδα",
+          "language_name_in_region": "Ελληνικά"
+        },
+        {
+          "locale_code": "el-CY",
+          "language": "Greek",
+          "region_name_english": "Cyprus",
+          "region_name_native": "Κύπρος",
+          "language_name_in_region": "Ελληνικά"
+        },
+        {
+          "locale_code": "ms-MY",
+          "language": "Malay",
+          "region_name_english": "Malaysia",
+          "region_name_native": "Malaysia",
+          "language_name_in_region": "Bahasa Melayu"
+        },
+        {
+          "locale_code": "ms-SG",
+          "language": "Malay",
+          "region_name_english": "Singapore",
+          "region_name_native": "Singapura",
+          "language_name_in_region": "Bahasa Melayu"
+        },
+        {
+          "locale_code": "ms-BN",
+          "language": "Malay",
+          "region_name_english": "Brunei",
+          "region_name_native": "Brunei",
+          "language_name_in_region": "Bahasa Melayu"
+        },
+        {
+          "locale_code": "sw-TZ",
+          "language": "Swahili",
+          "region_name_english": "Tanzania",
+          "region_name_native": "Tanzania",
+          "language_name_in_region": "Kiswahili"
+        },
+        {
+          "locale_code": "sw-KE",
+          "language": "Swahili",
+          "region_name_english": "Kenya",
+          "region_name_native": "Kenya",
+          "language_name_in_region": "Kiswahili"
+        },
+        {
+          "locale_code": "ur-PK",
+          "language": "Urdu",
+          "region_name_english": "Pakistan",
+          "region_name_native": "پاکستان",
+          "language_name_in_region": "اردو"
+        },
+        {
+          "locale_code": "ur-IN",
+          "language": "Urdu",
+          "region_name_english": "India",
+          "region_name_native": "بھارت",
+          "language_name_in_region": "اردو"
+        },
+        {
+          "locale_code": "bn-BD",
+          "language": "Bengali",
+          "region_name_english": "Bangladesh",
+          "region_name_native": "বাংলাদেশ",
+          "language_name_in_region": "বাংলা"
+        },
+        {
+          "locale_code": "bn-IN",
+          "language": "Bengali",
+          "region_name_english": "India",
+          "region_name_native": "ভারত",
+          "language_name_in_region": "বাংলা"
+        },
+        {
+          "locale_code": "ta-IN",
+          "language": "Tamil",
+          "region_name_english": "India",
+          "region_name_native": "இந்தியா",
+          "language_name_in_region": "தமிழ்"
+        },
+        {
+          "locale_code": "ta-LK",
+          "language": "Tamil",
+          "region_name_english": "Sri Lanka",
+          "region_name_native": "இலங்கை",
+          "language_name_in_region": "தமிழ்"
+        },
+        {
+          "locale_code": "ta-SG",
+          "language": "Tamil",
+          "region_name_english": "Singapore",
+          "region_name_native": "சிங்கப்பூர்",
+          "language_name_in_region": "தமிழ்"
+        },
+        {
+          "locale_code": "ta-MY",
+          "language": "Tamil",
+          "region_name_english": "Malaysia",
+          "region_name_native": "மலேசியா",
+          "language_name_in_region": "தமிழ்"
+        },
+        {
+          "locale_code": "pa-IN",
+          "language": "Punjabi",
+          "region_name_english": "India",
+          "region_name_native": "ਭਾਰਤ",
+          "language_name_in_region": "ਪੰਜਾਬੀ"
+        },
+        {
+          "locale_code": "pa-PK",
+          "language": "Punjabi",
+          "region_name_english": "Pakistan",
+          "region_name_native": "پاکستان",
+          "language_name_in_region": "پنجابی"
+        },
+        {
+          "locale_code": "ro-RO",
+          "language": "Romanian",
+          "region_name_english": "Romania",
+          "region_name_native": "România",
+          "language_name_in_region": "română"
+        },
+        {
+          "locale_code": "ro-MD",
+          "language": "Romanian",
+          "region_name_english": "Moldova",
+          "region_name_native": "Moldova",
+          "language_name_in_region": "română"
+        },
+        {
+          "locale_code": "sr-RS",
+          "language": "Serbian",
+          "region_name_english": "Serbia",
+          "region_name_native": "Србија",
+          "language_name_in_region": "српски"
+        },
+        {
+          "locale_code": "sr-BA",
+          "language": "Serbian",
+          "region_name_english": "Bosnia and Herzegovina",
+          "region_name_native": "Босна и Херцеговина",
+          "language_name_in_region": "српски"
+        },
+        {
+          "locale_code": "sr-ME",
+          "language": "Serbian",
+          "region_name_english": "Montenegro",
+          "region_name_native": "Црна Гора",
+          "language_name_in_region": "српски"
+        },
+        {
+          "locale_code": "hr-HR",
+          "language": "Croatian",
+          "region_name_english": "Croatia",
+          "region_name_native": "Hrvatska",
+          "language_name_in_region": "hrvatski"
+        },
+        {
+          "locale_code": "hr-BA",
+          "language": "Croatian",
+          "region_name_english": "Bosnia and Herzegovina",
+          "region_name_native": "Bosna i Hercegovina",
+          "language_name_in_region": "hrvatski"
+        },
+        {
+          "locale_code": "sq-AL",
+          "language": "Albanian",
+          "region_name_english": "Albania",
+          "region_name_native": "Shqipëria",
+          "language_name_in_region": "shqip"
+        },
+        {
+          "locale_code": "sq-XK",
+          "language": "Albanian",
+          "region_name_english": "Kosovo",
+          "region_name_native": "Kosova",
+          "language_name_in_region": "shqip"
+        },
+        {
+          "locale_code": "fa-IR",
+          "language": "Persian",
+          "region_name_english": "Iran",
+          "region_name_native": "ایران",
+          "language_name_in_region": "فارسی"
+        },
+        {
+          "locale_code": "fa-AF",
+          "language": "Persian",
+          "region_name_english": "Afghanistan",
+          "region_name_native": "افغانستان",
+          "language_name_in_region": "دری"
+        }
+      ]
+    },
+    {
+      "name": "Claude Opus 4.5",
+      "model": "anthropic/claude-opus-4.5",
+      "cost": 0.2232648,
+      "variants": [
+        {
+          "locale_code": "en-US",
+          "language": "English",
+          "region_name_english": "United States",
+          "region_name_native": "United States",
+          "language_name_in_region": "English"
+        },
+        {
+          "locale_code": "en-GB",
+          "language": "English",
+          "region_name_english": "United Kingdom",
+          "region_name_native": "United Kingdom",
+          "language_name_in_region": "English"
+        },
+        {
+          "locale_code": "en-AU",
+          "language": "English",
+          "region_name_english": "Australia",
+          "region_name_native": "Australia",
+          "language_name_in_region": "English"
+        },
+        {
+          "locale_code": "en-CA",
+          "language": "English",
+          "region_name_english": "Canada",
+          "region_name_native": "Canada",
+          "language_name_in_region": "English"
+        },
+        {
+          "locale_code": "en-NZ",
+          "language": "English",
+          "region_name_english": "New Zealand",
+          "region_name_native": "New Zealand",
+          "language_name_in_region": "English"
+        },
+        {
+          "locale_code": "en-IE",
+          "language": "English",
+          "region_name_english": "Ireland",
+          "region_name_native": "Ireland",
+          "language_name_in_region": "English"
+        },
+        {
+          "locale_code": "en-ZA",
+          "language": "English",
+          "region_name_english": "South Africa",
+          "region_name_native": "South Africa",
+          "language_name_in_region": "English"
+        },
+        {
+          "locale_code": "en-IN",
+          "language": "English",
+          "region_name_english": "India",
+          "region_name_native": "India",
+          "language_name_in_region": "English"
+        },
+        {
+          "locale_code": "en-SG",
+          "language": "English",
+          "region_name_english": "Singapore",
+          "region_name_native": "Singapore",
+          "language_name_in_region": "English"
+        },
+        {
+          "locale_code": "en-PH",
+          "language": "English",
+          "region_name_english": "Philippines",
+          "region_name_native": "Philippines",
+          "language_name_in_region": "English"
+        },
+        {
+          "locale_code": "en-HK",
+          "language": "English",
+          "region_name_english": "Hong Kong",
+          "region_name_native": "Hong Kong",
+          "language_name_in_region": "English"
+        },
+        {
+          "locale_code": "es-ES",
+          "language": "Spanish",
+          "region_name_english": "Spain",
+          "region_name_native": "España",
+          "language_name_in_region": "Español"
+        },
+        {
+          "locale_code": "es-MX",
+          "language": "Spanish",
+          "region_name_english": "Mexico",
+          "region_name_native": "México",
+          "language_name_in_region": "Español"
+        },
+        {
+          "locale_code": "es-AR",
+          "language": "Spanish",
+          "region_name_english": "Argentina",
+          "region_name_native": "Argentina",
+          "language_name_in_region": "Español"
+        },
+        {
+          "locale_code": "es-CO",
+          "language": "Spanish",
+          "region_name_english": "Colombia",
+          "region_name_native": "Colombia",
+          "language_name_in_region": "Español"
+        },
+        {
+          "locale_code": "es-CL",
+          "language": "Spanish",
+          "region_name_english": "Chile",
+          "region_name_native": "Chile",
+          "language_name_in_region": "Español"
+        },
+        {
+          "locale_code": "es-PE",
+          "language": "Spanish",
+          "region_name_english": "Peru",
+          "region_name_native": "Perú",
+          "language_name_in_region": "Español"
+        },
+        {
+          "locale_code": "es-VE",
+          "language": "Spanish",
+          "region_name_english": "Venezuela",
+          "region_name_native": "Venezuela",
+          "language_name_in_region": "Español"
+        },
+        {
+          "locale_code": "es-EC",
+          "language": "Spanish",
+          "region_name_english": "Ecuador",
+          "region_name_native": "Ecuador",
+          "language_name_in_region": "Español"
+        },
+        {
+          "locale_code": "es-GT",
+          "language": "Spanish",
+          "region_name_english": "Guatemala",
+          "region_name_native": "Guatemala",
+          "language_name_in_region": "Español"
+        },
+        {
+          "locale_code": "es-CU",
+          "language": "Spanish",
+          "region_name_english": "Cuba",
+          "region_name_native": "Cuba",
+          "language_name_in_region": "Español"
+        },
+        {
+          "locale_code": "es-BO",
+          "language": "Spanish",
+          "region_name_english": "Bolivia",
+          "region_name_native": "Bolivia",
+          "language_name_in_region": "Español"
+        },
+        {
+          "locale_code": "es-DO",
+          "language": "Spanish",
+          "region_name_english": "Dominican Republic",
+          "region_name_native": "República Dominicana",
+          "language_name_in_region": "Español"
+        },
+        {
+          "locale_code": "es-HN",
+          "language": "Spanish",
+          "region_name_english": "Honduras",
+          "region_name_native": "Honduras",
+          "language_name_in_region": "Español"
+        },
+        {
+          "locale_code": "es-PY",
+          "language": "Spanish",
+          "region_name_english": "Paraguay",
+          "region_name_native": "Paraguay",
+          "language_name_in_region": "Español"
+        },
+        {
+          "locale_code": "es-SV",
+          "language": "Spanish",
+          "region_name_english": "El Salvador",
+          "region_name_native": "El Salvador",
+          "language_name_in_region": "Español"
+        },
+        {
+          "locale_code": "es-NI",
+          "language": "Spanish",
+          "region_name_english": "Nicaragua",
+          "region_name_native": "Nicaragua",
+          "language_name_in_region": "Español"
+        },
+        {
+          "locale_code": "es-CR",
+          "language": "Spanish",
+          "region_name_english": "Costa Rica",
+          "region_name_native": "Costa Rica",
+          "language_name_in_region": "Español"
+        },
+        {
+          "locale_code": "es-PA",
+          "language": "Spanish",
+          "region_name_english": "Panama",
+          "region_name_native": "Panamá",
+          "language_name_in_region": "Español"
+        },
+        {
+          "locale_code": "es-UY",
+          "language": "Spanish",
+          "region_name_english": "Uruguay",
+          "region_name_native": "Uruguay",
+          "language_name_in_region": "Español"
+        },
+        {
+          "locale_code": "es-PR",
+          "language": "Spanish",
+          "region_name_english": "Puerto Rico",
+          "region_name_native": "Puerto Rico",
+          "language_name_in_region": "Español"
+        },
+        {
+          "locale_code": "es-US",
+          "language": "Spanish",
+          "region_name_english": "United States",
+          "region_name_native": "Estados Unidos",
+          "language_name_in_region": "Español"
+        },
+        {
+          "locale_code": "pt-BR",
+          "language": "Portuguese",
+          "region_name_english": "Brazil",
+          "region_name_native": "Brasil",
+          "language_name_in_region": "Português"
+        },
+        {
+          "locale_code": "pt-PT",
+          "language": "Portuguese",
+          "region_name_english": "Portugal",
+          "region_name_native": "Portugal",
+          "language_name_in_region": "Português"
+        },
+        {
+          "locale_code": "pt-AO",
+          "language": "Portuguese",
+          "region_name_english": "Angola",
+          "region_name_native": "Angola",
+          "language_name_in_region": "Português"
+        },
+        {
+          "locale_code": "pt-MZ",
+          "language": "Portuguese",
+          "region_name_english": "Mozambique",
+          "region_name_native": "Moçambique",
+          "language_name_in_region": "Português"
+        },
+        {
+          "locale_code": "fr-FR",
+          "language": "French",
+          "region_name_english": "France",
+          "region_name_native": "France",
+          "language_name_in_region": "Français"
+        },
+        {
+          "locale_code": "fr-CA",
+          "language": "French",
+          "region_name_english": "Canada",
+          "region_name_native": "Canada",
+          "language_name_in_region": "Français"
+        },
+        {
+          "locale_code": "fr-BE",
+          "language": "French",
+          "region_name_english": "Belgium",
+          "region_name_native": "Belgique",
+          "language_name_in_region": "Français"
+        },
+        {
+          "locale_code": "fr-CH",
+          "language": "French",
+          "region_name_english": "Switzerland",
+          "region_name_native": "Suisse",
+          "language_name_in_region": "Français"
+        },
+        {
+          "locale_code": "fr-LU",
+          "language": "French",
+          "region_name_english": "Luxembourg",
+          "region_name_native": "Luxembourg",
+          "language_name_in_region": "Français"
+        },
+        {
+          "locale_code": "fr-MC",
+          "language": "French",
+          "region_name_english": "Monaco",
+          "region_name_native": "Monaco",
+          "language_name_in_region": "Français"
+        },
+        {
+          "locale_code": "fr-SN",
+          "language": "French",
+          "region_name_english": "Senegal",
+          "region_name_native": "Sénégal",
+          "language_name_in_region": "Français"
+        },
+        {
+          "locale_code": "fr-CI",
+          "language": "French",
+          "region_name_english": "Ivory Coast",
+          "region_name_native": "Côte d'Ivoire",
+          "language_name_in_region": "Français"
+        },
+        {
+          "locale_code": "fr-MA",
+          "language": "French",
+          "region_name_english": "Morocco",
+          "region_name_native": "Maroc",
+          "language_name_in_region": "Français"
+        },
+        {
+          "locale_code": "fr-DZ",
+          "language": "French",
+          "region_name_english": "Algeria",
+          "region_name_native": "Algérie",
+          "language_name_in_region": "Français"
+        },
+        {
+          "locale_code": "fr-TN",
+          "language": "French",
+          "region_name_english": "Tunisia",
+          "region_name_native": "Tunisie",
+          "language_name_in_region": "Français"
+        },
+        {
+          "locale_code": "fr-HT",
+          "language": "French",
+          "region_name_english": "Haiti",
+          "region_name_native": "Haïti",
+          "language_name_in_region": "Français"
+        },
+        {
+          "locale_code": "zh-CN",
+          "language": "Chinese",
+          "region_name_english": "China",
+          "region_name_native": "中国",
+          "language_name_in_region": "简体中文"
+        },
+        {
+          "locale_code": "zh-TW",
+          "language": "Chinese",
+          "region_name_english": "Taiwan",
+          "region_name_native": "台灣",
+          "language_name_in_region": "繁體中文"
+        },
+        {
+          "locale_code": "zh-HK",
+          "language": "Chinese",
+          "region_name_english": "Hong Kong",
+          "region_name_native": "香港",
+          "language_name_in_region": "繁體中文"
+        },
+        {
+          "locale_code": "zh-SG",
+          "language": "Chinese",
+          "region_name_english": "Singapore",
+          "region_name_native": "新加坡",
+          "language_name_in_region": "简体中文"
+        },
+        {
+          "locale_code": "zh-MO",
+          "language": "Chinese",
+          "region_name_english": "Macau",
+          "region_name_native": "澳門",
+          "language_name_in_region": "繁體中文"
+        },
+        {
+          "locale_code": "de-DE",
+          "language": "German",
+          "region_name_english": "Germany",
+          "region_name_native": "Deutschland",
+          "language_name_in_region": "Deutsch"
+        },
+        {
+          "locale_code": "de-AT",
+          "language": "German",
+          "region_name_english": "Austria",
+          "region_name_native": "Österreich",
+          "language_name_in_region": "Deutsch"
+        },
+        {
+          "locale_code": "de-CH",
+          "language": "German",
+          "region_name_english": "Switzerland",
+          "region_name_native": "Schweiz",
+          "language_name_in_region": "Deutsch"
+        },
+        {
+          "locale_code": "de-LU",
+          "language": "German",
+          "region_name_english": "Luxembourg",
+          "region_name_native": "Luxemburg",
+          "language_name_in_region": "Deutsch"
+        },
+        {
+          "locale_code": "de-LI",
+          "language": "German",
+          "region_name_english": "Liechtenstein",
+          "region_name_native": "Liechtenstein",
+          "language_name_in_region": "Deutsch"
+        },
+        {
+          "locale_code": "de-BE",
+          "language": "German",
+          "region_name_english": "Belgium",
+          "region_name_native": "Belgien",
+          "language_name_in_region": "Deutsch"
+        },
+        {
+          "locale_code": "it-IT",
+          "language": "Italian",
+          "region_name_english": "Italy",
+          "region_name_native": "Italia",
+          "language_name_in_region": "Italiano"
+        },
+        {
+          "locale_code": "it-CH",
+          "language": "Italian",
+          "region_name_english": "Switzerland",
+          "region_name_native": "Svizzera",
+          "language_name_in_region": "Italiano"
+        },
+        {
+          "locale_code": "it-SM",
+          "language": "Italian",
+          "region_name_english": "San Marino",
+          "region_name_native": "San Marino",
+          "language_name_in_region": "Italiano"
+        },
+        {
+          "locale_code": "nl-NL",
+          "language": "Dutch",
+          "region_name_english": "Netherlands",
+          "region_name_native": "Nederland",
+          "language_name_in_region": "Nederlands"
+        },
+        {
+          "locale_code": "nl-BE",
+          "language": "Dutch",
+          "region_name_english": "Belgium",
+          "region_name_native": "België",
+          "language_name_in_region": "Nederlands"
+        },
+        {
+          "locale_code": "nl-SR",
+          "language": "Dutch",
+          "region_name_english": "Suriname",
+          "region_name_native": "Suriname",
+          "language_name_in_region": "Nederlands"
+        },
+        {
+          "locale_code": "ar-SA",
+          "language": "Arabic",
+          "region_name_english": "Saudi Arabia",
+          "region_name_native": "المملكة العربية السعودية",
+          "language_name_in_region": "العربية"
+        },
+        {
+          "locale_code": "ar-EG",
+          "language": "Arabic",
+          "region_name_english": "Egypt",
+          "region_name_native": "مصر",
+          "language_name_in_region": "العربية"
+        },
+        {
+          "locale_code": "ar-AE",
+          "language": "Arabic",
+          "region_name_english": "United Arab Emirates",
+          "region_name_native": "الإمارات العربية المتحدة",
+          "language_name_in_region": "العربية"
+        },
+        {
+          "locale_code": "ar-MA",
+          "language": "Arabic",
+          "region_name_english": "Morocco",
+          "region_name_native": "المغرب",
+          "language_name_in_region": "العربية"
+        },
+        {
+          "locale_code": "ar-DZ",
+          "language": "Arabic",
+          "region_name_english": "Algeria",
+          "region_name_native": "الجزائر",
+          "language_name_in_region": "العربية"
+        },
+        {
+          "locale_code": "ar-TN",
+          "language": "Arabic",
+          "region_name_english": "Tunisia",
+          "region_name_native": "تونس",
+          "language_name_in_region": "العربية"
+        },
+        {
+          "locale_code": "ar-IQ",
+          "language": "Arabic",
+          "region_name_english": "Iraq",
+          "region_name_native": "العراق",
+          "language_name_in_region": "العربية"
+        },
+        {
+          "locale_code": "ar-SY",
+          "language": "Arabic",
+          "region_name_english": "Syria",
+          "region_name_native": "سوريا",
+          "language_name_in_region": "العربية"
+        },
+        {
+          "locale_code": "ar-JO",
+          "language": "Arabic",
+          "region_name_english": "Jordan",
+          "region_name_native": "الأردن",
+          "language_name_in_region": "العربية"
+        },
+        {
+          "locale_code": "ar-LB",
+          "language": "Arabic",
+          "region_name_english": "Lebanon",
+          "region_name_native": "لبنان",
+          "language_name_in_region": "العربية"
+        },
+        {
+          "locale_code": "ar-KW",
+          "language": "Arabic",
+          "region_name_english": "Kuwait",
+          "region_name_native": "الكويت",
+          "language_name_in_region": "العربية"
+        },
+        {
+          "locale_code": "ar-QA",
+          "language": "Arabic",
+          "region_name_english": "Qatar",
+          "region_name_native": "قطر",
+          "language_name_in_region": "العربية"
+        },
+        {
+          "locale_code": "ar-BH",
+          "language": "Arabic",
+          "region_name_english": "Bahrain",
+          "region_name_native": "البحرين",
+          "language_name_in_region": "العربية"
+        },
+        {
+          "locale_code": "ar-OM",
+          "language": "Arabic",
+          "region_name_english": "Oman",
+          "region_name_native": "عمان",
+          "language_name_in_region": "العربية"
+        },
+        {
+          "locale_code": "ar-YE",
+          "language": "Arabic",
+          "region_name_english": "Yemen",
+          "region_name_native": "اليمن",
+          "language_name_in_region": "العربية"
+        },
+        {
+          "locale_code": "ar-LY",
+          "language": "Arabic",
+          "region_name_english": "Libya",
+          "region_name_native": "ليبيا",
+          "language_name_in_region": "العربية"
+        },
+        {
+          "locale_code": "ar-SD",
+          "language": "Arabic",
+          "region_name_english": "Sudan",
+          "region_name_native": "السودان",
+          "language_name_in_region": "العربية"
+        },
+        {
+          "locale_code": "ar-PS",
+          "language": "Arabic",
+          "region_name_english": "Palestine",
+          "region_name_native": "فلسطين",
+          "language_name_in_region": "العربية"
+        },
+        {
+          "locale_code": "ru-RU",
+          "language": "Russian",
+          "region_name_english": "Russia",
+          "region_name_native": "Россия",
+          "language_name_in_region": "Русский"
+        },
+        {
+          "locale_code": "ru-BY",
+          "language": "Russian",
+          "region_name_english": "Belarus",
+          "region_name_native": "Беларусь",
+          "language_name_in_region": "Русский"
+        },
+        {
+          "locale_code": "ru-KZ",
+          "language": "Russian",
+          "region_name_english": "Kazakhstan",
+          "region_name_native": "Казахстан",
+          "language_name_in_region": "Русский"
+        },
+        {
+          "locale_code": "ru-KG",
+          "language": "Russian",
+          "region_name_english": "Kyrgyzstan",
+          "region_name_native": "Кыргызстан",
+          "language_name_in_region": "Русский"
+        },
+        {
+          "locale_code": "ru-UA",
+          "language": "Russian",
+          "region_name_english": "Ukraine",
+          "region_name_native": "Україна",
+          "language_name_in_region": "Русский"
+        },
+        {
+          "locale_code": "ja-JP",
+          "language": "Japanese",
+          "region_name_english": "Japan",
+          "region_name_native": "日本",
+          "language_name_in_region": "日本語"
+        },
+        {
+          "locale_code": "ko-KR",
+          "language": "Korean",
+          "region_name_english": "South Korea",
+          "region_name_native": "대한민국",
+          "language_name_in_region": "한국어"
+        },
+        {
+          "locale_code": "ko-KP",
+          "language": "Korean",
+          "region_name_english": "North Korea",
+          "region_name_native": "조선민주주의인민공화국",
+          "language_name_in_region": "조선어"
+        },
+        {
+          "locale_code": "hi-IN",
+          "language": "Hindi",
+          "region_name_english": "India",
+          "region_name_native": "भारत",
+          "language_name_in_region": "हिन्दी"
+        },
+        {
+          "locale_code": "bn-BD",
+          "language": "Bengali",
+          "region_name_english": "Bangladesh",
+          "region_name_native": "বাংলাদেশ",
+          "language_name_in_region": "বাংলা"
+        },
+        {
+          "locale_code": "bn-IN",
+          "language": "Bengali",
+          "region_name_english": "India",
+          "region_name_native": "ভারত",
+          "language_name_in_region": "বাংলা"
+        },
+        {
+          "locale_code": "ta-IN",
+          "language": "Tamil",
+          "region_name_english": "India",
+          "region_name_native": "இந்தியா",
+          "language_name_in_region": "தமிழ்"
+        },
+        {
+          "locale_code": "ta-LK",
+          "language": "Tamil",
+          "region_name_english": "Sri Lanka",
+          "region_name_native": "இலங்கை",
+          "language_name_in_region": "தமிழ்"
+        },
+        {
+          "locale_code": "ta-SG",
+          "language": "Tamil",
+          "region_name_english": "Singapore",
+          "region_name_native": "சிங்கப்பூர்",
+          "language_name_in_region": "தமிழ்"
+        },
+        {
+          "locale_code": "ta-MY",
+          "language": "Tamil",
+          "region_name_english": "Malaysia",
+          "region_name_native": "மலேசியா",
+          "language_name_in_region": "தமிழ்"
+        },
+        {
+          "locale_code": "te-IN",
+          "language": "Telugu",
+          "region_name_english": "India",
+          "region_name_native": "భారతదేశం",
+          "language_name_in_region": "తెలుగు"
+        },
+        {
+          "locale_code": "mr-IN",
+          "language": "Marathi",
+          "region_name_english": "India",
+          "region_name_native": "भारत",
+          "language_name_in_region": "मराठी"
+        },
+        {
+          "locale_code": "gu-IN",
+          "language": "Gujarati",
+          "region_name_english": "India",
+          "region_name_native": "ભારત",
+          "language_name_in_region": "ગુજરાતી"
+        },
+        {
+          "locale_code": "kn-IN",
+          "language": "Kannada",
+          "region_name_english": "India",
+          "region_name_native": "ಭಾರತ",
+          "language_name_in_region": "ಕನ್ನಡ"
+        },
+        {
+          "locale_code": "ml-IN",
+          "language": "Malayalam",
+          "region_name_english": "India",
+          "region_name_native": "ഇന്ത്യ",
+          "language_name_in_region": "മലയാളം"
+        },
+        {
+          "locale_code": "pa-IN",
+          "language": "Punjabi",
+          "region_name_english": "India",
+          "region_name_native": "ਭਾਰਤ",
+          "language_name_in_region": "ਪੰਜਾਬੀ"
+        },
+        {
+          "locale_code": "pa-PK",
+          "language": "Punjabi",
+          "region_name_english": "Pakistan",
+          "region_name_native": "پاکستان",
+          "language_name_in_region": "پنجابی"
+        },
+        {
+          "locale_code": "ur-PK",
+          "language": "Urdu",
+          "region_name_english": "Pakistan",
+          "region_name_native": "پاکستان",
+          "language_name_in_region": "اردو"
+        },
+        {
+          "locale_code": "ur-IN",
+          "language": "Urdu",
+          "region_name_english": "India",
+          "region_name_native": "بھارت",
+          "language_name_in_region": "اردو"
+        },
+        {
+          "locale_code": "fa-IR",
+          "language": "Persian",
+          "region_name_english": "Iran",
+          "region_name_native": "ایران",
+          "language_name_in_region": "فارسی"
+        },
+        {
+          "locale_code": "fa-AF",
+          "language": "Persian",
+          "region_name_english": "Afghanistan",
+          "region_name_native": "افغانستان",
+          "language_name_in_region": "دری"
+        },
+        {
+          "locale_code": "fa-TJ",
+          "language": "Persian",
+          "region_name_english": "Tajikistan",
+          "region_name_native": "Тоҷикистон",
+          "language_name_in_region": "Тоҷикӣ"
+        },
+        {
+          "locale_code": "tr-TR",
+          "language": "Turkish",
+          "region_name_english": "Turkey",
+          "region_name_native": "Türkiye",
+          "language_name_in_region": "Türkçe"
+        },
+        {
+          "locale_code": "tr-CY",
+          "language": "Turkish",
+          "region_name_english": "Cyprus",
+          "region_name_native": "Kıbrıs",
+          "language_name_in_region": "Türkçe"
+        },
+        {
+          "locale_code": "pl-PL",
+          "language": "Polish",
+          "region_name_english": "Poland",
+          "region_name_native": "Polska",
+          "language_name_in_region": "Polski"
+        },
+        {
+          "locale_code": "uk-UA",
+          "language": "Ukrainian",
+          "region_name_english": "Ukraine",
+          "region_name_native": "Україна",
+          "language_name_in_region": "Українська"
+        },
+        {
+          "locale_code": "ro-RO",
+          "language": "Romanian",
+          "region_name_english": "Romania",
+          "region_name_native": "România",
+          "language_name_in_region": "Română"
+        },
+        {
+          "locale_code": "ro-MD",
+          "language": "Romanian",
+          "region_name_english": "Moldova",
+          "region_name_native": "Moldova",
+          "language_name_in_region": "Română"
+        },
+        {
+          "locale_code": "el-GR",
+          "language": "Greek",
+          "region_name_english": "Greece",
+          "region_name_native": "Ελλάδα",
+          "language_name_in_region": "Ελληνικά"
+        },
+        {
+          "locale_code": "el-CY",
+          "language": "Greek",
+          "region_name_english": "Cyprus",
+          "region_name_native": "Κύπρος",
+          "language_name_in_region": "Ελληνικά"
+        },
+        {
+          "locale_code": "hu-HU",
+          "language": "Hungarian",
+          "region_name_english": "Hungary",
+          "region_name_native": "Magyarország",
+          "language_name_in_region": "Magyar"
+        },
+        {
+          "locale_code": "cs-CZ",
+          "language": "Czech",
+          "region_name_english": "Czech Republic",
+          "region_name_native": "Česká republika",
+          "language_name_in_region": "Čeština"
+        },
+        {
+          "locale_code": "sk-SK",
+          "language": "Slovak",
+          "region_name_english": "Slovakia",
+          "region_name_native": "Slovensko",
+          "language_name_in_region": "Slovenčina"
+        },
+        {
+          "locale_code": "bg-BG",
+          "language": "Bulgarian",
+          "region_name_english": "Bulgaria",
+          "region_name_native": "България",
+          "language_name_in_region": "Български"
+        },
+        {
+          "locale_code": "sr-RS",
+          "language": "Serbian",
+          "region_name_english": "Serbia",
+          "region_name_native": "Србија",
+          "language_name_in_region": "Српски"
+        },
+        {
+          "locale_code": "sr-BA",
+          "language": "Serbian",
+          "region_name_english": "Bosnia and Herzegovina",
+          "region_name_native": "Босна и Херцеговина",
+          "language_name_in_region": "Српски"
+        },
+        {
+          "locale_code": "sr-ME",
+          "language": "Serbian",
+          "region_name_english": "Montenegro",
+          "region_name_native": "Црна Гора",
+          "language_name_in_region": "Српски"
+        },
+        {
+          "locale_code": "hr-HR",
+          "language": "Croatian",
+          "region_name_english": "Croatia",
+          "region_name_native": "Hrvatska",
+          "language_name_in_region": "Hrvatski"
+        },
+        {
+          "locale_code": "hr-BA",
+          "language": "Croatian",
+          "region_name_english": "Bosnia and Herzegovina",
+          "region_name_native": "Bosna i Hercegovina",
+          "language_name_in_region": "Hrvatski"
+        },
+        {
+          "locale_code": "bs-BA",
+          "language": "Bosnian",
+          "region_name_english": "Bosnia and Herzegovina",
+          "region_name_native": "Bosna i Hercegovina",
+          "language_name_in_region": "Bosanski"
+        },
+        {
+          "locale_code": "sl-SI",
+          "language": "Slovenian",
+          "region_name_english": "Slovenia",
+          "region_name_native": "Slovenija",
+          "language_name_in_region": "Slovenščina"
+        },
+        {
+          "locale_code": "mk-MK",
+          "language": "Macedonian",
+          "region_name_english": "North Macedonia",
+          "region_name_native": "Северна Македонија",
+          "language_name_in_region": "Македонски"
+        },
+        {
+          "locale_code": "sq-AL",
+          "language": "Albanian",
+          "region_name_english": "Albania",
+          "region_name_native": "Shqipëri",
+          "language_name_in_region": "Shqip"
+        },
+        {
+          "locale_code": "sq-XK",
+          "language": "Albanian",
+          "region_name_english": "Kosovo",
+          "region_name_native": "Kosovë",
+          "language_name_in_region": "Shqip"
+        },
+        {
+          "locale_code": "sq-MK",
+          "language": "Albanian",
+          "region_name_english": "North Macedonia",
+          "region_name_native": "Maqedonia e Veriut",
+          "language_name_in_region": "Shqip"
+        },
+        {
+          "locale_code": "sv-SE",
+          "language": "Swedish",
+          "region_name_english": "Sweden",
+          "region_name_native": "Sverige",
+          "language_name_in_region": "Svenska"
+        },
+        {
+          "locale_code": "sv-FI",
+          "language": "Swedish",
+          "region_name_english": "Finland",
+          "region_name_native": "Finland",
+          "language_name_in_region": "Svenska"
+        },
+        {
+          "locale_code": "no-NO",
+          "language": "Norwegian",
+          "region_name_english": "Norway",
+          "region_name_native": "Norge",
+          "language_name_in_region": "Norsk"
+        },
+        {
+          "locale_code": "nb-NO",
+          "language": "Norwegian Bokmål",
+          "region_name_english": "Norway",
+          "region_name_native": "Norge",
+          "language_name_in_region": "Norsk bokmål"
+        },
+        {
+          "locale_code": "nn-NO",
+          "language": "Norwegian Nynorsk",
+          "region_name_english": "Norway",
+          "region_name_native": "Noreg",
+          "language_name_in_region": "Norsk nynorsk"
+        },
+        {
+          "locale_code": "da-DK",
+          "language": "Danish",
+          "region_name_english": "Denmark",
+          "region_name_native": "Danmark",
+          "language_name_in_region": "Dansk"
+        },
+        {
+          "locale_code": "da-GL",
+          "language": "Danish",
+          "region_name_english": "Greenland",
+          "region_name_native": "Grønland",
+          "language_name_in_region": "Dansk"
+        },
+        {
+          "locale_code": "fi-FI",
+          "language": "Finnish",
+          "region_name_english": "Finland",
+          "region_name_native": "Suomi",
+          "language_name_in_region": "Suomi"
+        },
+        {
+          "locale_code": "is-IS",
+          "language": "Icelandic",
+          "region_name_english": "Iceland",
+          "region_name_native": "Ísland",
+          "language_name_in_region": "Íslenska"
+        },
+        {
+          "locale_code": "et-EE",
+          "language": "Estonian",
+          "region_name_english": "Estonia",
+          "region_name_native": "Eesti",
+          "language_name_in_region": "Eesti"
+        },
+        {
+          "locale_code": "lv-LV",
+          "language": "Latvian",
+          "region_name_english": "Latvia",
+          "region_name_native": "Latvija",
+          "language_name_in_region": "Latviešu"
+        },
+        {
+          "locale_code": "lt-LT",
+          "language": "Lithuanian",
+          "region_name_english": "Lithuania",
+          "region_name_native": "Lietuva",
+          "language_name_in_region": "Lietuvių"
+        },
+        {
+          "locale_code": "th-TH",
+          "language": "Thai",
+          "region_name_english": "Thailand",
+          "region_name_native": "ประเทศไทย",
+          "language_name_in_region": "ภาษาไทย"
+        },
+        {
+          "locale_code": "vi-VN",
+          "language": "Vietnamese",
+          "region_name_english": "Vietnam",
+          "region_name_native": "Việt Nam",
+          "language_name_in_region": "Tiếng Việt"
+        },
+        {
+          "locale_code": "id-ID",
+          "language": "Indonesian",
+          "region_name_english": "Indonesia",
+          "region_name_native": "Indonesia",
+          "language_name_in_region": "Bahasa Indonesia"
+        },
+        {
+          "locale_code": "ms-MY",
+          "language": "Malay",
+          "region_name_english": "Malaysia",
+          "region_name_native": "Malaysia",
+          "language_name_in_region": "Bahasa Melayu"
+        },
+        {
+          "locale_code": "ms-SG",
+          "language": "Malay",
+          "region_name_english": "Singapore",
+          "region_name_native": "Singapura",
+          "language_name_in_region": "Bahasa Melayu"
+        },
+        {
+          "locale_code": "ms-BN",
+          "language": "Malay",
+          "region_name_english": "Brunei",
+          "region_name_native": "Brunei",
+          "language_name_in_region": "Bahasa Melayu"
+        },
+        {
+          "locale_code": "tl-PH",
+          "language": "Tagalog",
+          "region_name_english": "Philippines",
+          "region_name_native": "Pilipinas",
+          "language_name_in_region": "Tagalog"
+        },
+        {
+          "locale_code": "fil-PH",
+          "language": "Filipino",
+          "region_name_english": "Philippines",
+          "region_name_native": "Pilipinas",
+          "language_name_in_region": "Filipino"
+        },
+        {
+          "locale_code": "sw-KE",
+          "language": "Swahili",
+          "region_name_english": "Kenya",
+          "region_name_native": "Kenya",
+          "language_name_in_region": "Kiswahili"
+        },
+        {
+          "locale_code": "sw-TZ",
+          "language": "Swahili",
+          "region_name_english": "Tanzania",
+          "region_name_native": "Tanzania",
+          "language_name_in_region": "Kiswahili"
+        },
+        {
+          "locale_code": "sw-UG",
+          "language": "Swahili",
+          "region_name_english": "Uganda",
+          "region_name_native": "Uganda",
+          "language_name_in_region": "Kiswahili"
+        },
+        {
+          "locale_code": "sw-CD",
+          "language": "Swahili",
+          "region_name_english": "Democratic Republic of the Congo",
+          "region_name_native": "Jamhuri ya Kidemokrasia ya Kongo",
+          "language_name_in_region": "Kiswahili"
+        },
+        {
+          "locale_code": "am-ET",
+          "language": "Amharic",
+          "region_name_english": "Ethiopia",
+          "region_name_native": "ኢትዮጵያ",
+          "language_name_in_region": "አማርኛ"
+        },
+        {
+          "locale_code": "ha-NG",
+          "language": "Hausa",
+          "region_name_english": "Nigeria",
+          "region_name_native": "Nijeriya",
+          "language_name_in_region": "Hausa"
+        },
+        {
+          "locale_code": "ha-NE",
+          "language": "Hausa",
+          "region_name_english": "Niger",
+          "region_name_native": "Nijar",
+          "language_name_in_region": "Hausa"
+        },
+        {
+          "locale_code": "yo-NG",
+          "language": "Yoruba",
+          "region_name_english": "Nigeria",
+          "region_name_native": "Nàìjíríà",
+          "language_name_in_region": "Yorùbá"
+        },
+        {
+          "locale_code": "ig-NG",
+          "language": "Igbo",
+          "region_name_english": "Nigeria",
+          "region_name_native": "Naịjịrịa",
+          "language_name_in_region": "Igbo"
+        },
+        {
+          "locale_code": "zu-ZA",
+          "language": "Zulu",
+          "region_name_english": "South Africa",
+          "region_name_native": "iNingizimu Afrika",
+          "language_name_in_region": "isiZulu"
+        },
+        {
+          "locale_code": "xh-ZA",
+          "language": "Xhosa",
+          "region_name_english": "South Africa",
+          "region_name_native": "uMzantsi Afrika",
+          "language_name_in_region": "isiXhosa"
+        },
+        {
+          "locale_code": "af-ZA",
+          "language": "Afrikaans",
+          "region_name_english": "South Africa",
+          "region_name_native": "Suid-Afrika",
+          "language_name_in_region": "Afrikaans"
+        },
+        {
+          "locale_code": "af-NA",
+          "language": "Afrikaans",
+          "region_name_english": "Namibia",
+          "region_name_native": "Namibië",
+          "language_name_in_region": "Afrikaans"
+        },
+        {
+          "locale_code": "he-IL",
+          "language": "Hebrew",
+          "region_name_english": "Israel",
+          "region_name_native": "ישראל",
+          "language_name_in_region": "עברית"
+        },
+        {
+          "locale_code": "ca-ES",
+          "language": "Catalan",
+          "region_name_english": "Spain",
+          "region_name_native": "Espanya",
+          "language_name_in_region": "Català"
+        },
+        {
+          "locale_code": "ca-AD",
+          "language": "Catalan",
+          "region_name_english": "Andorra",
+          "region_name_native": "Andorra",
+          "language_name_in_region": "Català"
+        },
+        {
+          "locale_code": "eu-ES",
+          "language": "Basque",
+          "region_name_english": "Spain",
+          "region_name_native": "Espainia",
+          "language_name_in_region": "Euskara"
+        },
+        {
+          "locale_code": "gl-ES",
+          "language": "Galician",
+          "region_name_english": "Spain",
+          "region_name_native": "España",
+          "language_name_in_region": "Galego"
+        },
+        {
+          "locale_code": "cy-GB",
+          "language": "Welsh",
+          "region_name_english": "United Kingdom",
+          "region_name_native": "Y Deyrnas Unedig",
+          "language_name_in_region": "Cymraeg"
+        },
+        {
+          "locale_code": "ga-IE",
+          "language": "Irish",
+          "region_name_english": "Ireland",
+          "region_name_native": "Éire",
+          "language_name_in_region": "Gaeilge"
+        },
+        {
+          "locale_code": "gd-GB",
+          "language": "Scottish Gaelic",
+          "region_name_english": "United Kingdom",
+          "region_name_native": "An Rìoghachd Aonaichte",
+          "language_name_in_region": "Gàidhlig"
+        },
+        {
+          "locale_code": "mt-MT",
+          "language": "Maltese",
+          "region_name_english": "Malta",
+          "region_name_native": "Malta",
+          "language_name_in_region": "Malti"
+        },
+        {
+          "locale_code": "lb-LU",
+          "language": "Luxembourgish",
+          "region_name_english": "Luxembourg",
+          "region_name_native": "Lëtzebuerg",
+          "language_name_in_region": "Lëtzebuergesch"
+        },
+        {
+          "locale_code": "rm-CH",
+          "language": "Romansh",
+          "region_name_english": "Switzerland",
+          "region_name_native": "Svizra",
+          "language_name_in_region": "Rumantsch"
+        },
+        {
+          "locale_code": "hy-AM",
+          "language": "Armenian",
+          "region_name_english": "Armenia",
+          "region_name_native": "Հայdelays աdelays delays delays",
+          "language_name_in_region": "Հdelays ायերdelays ен"
+        },
+        {
+          "locale_code": "ka-GE",
+          "language": "Georgian",
+          "region_name_english": "Georgia",
+          "region_name_native": "საქართველო",
+          "language_name_in_region": "ქართული"
+        },
+        {
+          "locale_code": "az-AZ",
+          "language": "Azerbaijani",
+          "region_name_english": "Azerbaijan",
+          "region_name_native": "Azərbaycan",
+          "language_name_in_region": "Azərbaycan dili"
+        },
+        {
+          "locale_code": "kk-KZ",
+          "language": "Kazakh",
+          "region_name_english": "Kazakhstan",
+          "region_name_native": "Қазақстан",
+          "language_name_in_region": "Қазақ тілі"
+        },
+        {
+          "locale_code": "uz-UZ",
+          "language": "Uzbek",
+          "region_name_english": "Uzbekistan",
+          "region_name_native": "Oʻzbekiston",
+          "language_name_in_region": "Oʻzbek tili"
+        },
+        {
+          "locale_code": "tg-TJ",
+          "language": "Tajik",
+          "region_name_english": "Tajikistan",
+          "region_name_native": "Тоҷикистон",
+          "language_name_in_region": "Тоҷикӣ"
+        },
+        {
+          "locale_code": "tk-TM",
+          "language": "Turkmen",
+          "region_name_english": "Turkmenistan",
+          "region_name_native": "Türkmenistan",
+          "language_name_in_region": "Türkmen dili"
+        },
+        {
+          "locale_code": "ky-KG",
+          "language": "Kyrgyz",
+          "region_name_english": "Kyrgyzstan",
+          "region_name_native": "Кыргызстан",
+          "language_name_in_region": "Кыргызча"
+        },
+        {
+          "locale_code": "mn-MN",
+          "language": "Mongolian",
+          "region_name_english": "Mongolia",
+          "region_name_native": "Монгол улс",
+          "language_name_in_region": "Монгол хэл"
+        },
+        {
+          "locale_code": "ne-NP",
+          "language": "Nepali",
+          "region_name_english": "Nepal",
+          "region_name_native": "नेपाल",
+          "language_name_in_region": "नेपाली"
+        },
+        {
+          "locale_code": "ne-IN",
+          "language": "Nepali",
+          "region_name_english": "India",
+          "region_name_native": "भारत",
+          "language_name_in_region": "नेपाली"
+        },
+        {
+          "locale_code": "si-LK",
+          "language": "Sinhala",
+          "region_name_english": "Sri Lanka",
+          "region_name_native": "ශ්‍රී ලංකාව",
+          "language_name_in_region": "සිංහල"
+        },
+        {
+          "locale_code": "my-MM",
+          "language": "Burmese",
+          "region_name_english": "Myanmar",
+          "region_name_native": "မြန်မာ",
+          "language_name_in_region": "ဗမာစာ"
+        },
+        {
+          "locale_code": "km-KH",
+          "language": "Khmer",
+          "region_name_english": "Cambodia",
+          "region_name_native": "កម្ពុជា",
+          "language_name_in_region": "ភាសាខ្មែរ"
+        },
+        {
+          "locale_code": "lo-LA",
+          "language": "Lao",
+          "region_name_english": "Laos",
+          "region_name_native": "ລາວ",
+          "language_name_in_region": "ພາສາລາວ"
+        }
+      ]
+    },
+    {
+      "name": "Gemini 3 Pro",
+      "model": "google/gemini-3-pro-preview",
+      "cost": 0.04631022,
+      "variants": [
+        {
+          "locale_code": "en-US",
+          "language": "English",
+          "region_name_english": "United States",
+          "region_name_native": "United States",
+          "language_name_in_region": "English"
+        },
+        {
+          "locale_code": "en-GB",
+          "language": "English",
+          "region_name_english": "United Kingdom",
+          "region_name_native": "United Kingdom",
+          "language_name_in_region": "English"
+        },
+        {
+          "locale_code": "en-CA",
+          "language": "English",
+          "region_name_english": "Canada",
+          "region_name_native": "Canada",
+          "language_name_in_region": "English"
+        },
+        {
+          "locale_code": "en-AU",
+          "language": "English",
+          "region_name_english": "Australia",
+          "region_name_native": "Australia",
+          "language_name_in_region": "English"
+        },
+        {
+          "locale_code": "en-NZ",
+          "language": "English",
+          "region_name_english": "New Zealand",
+          "region_name_native": "New Zealand",
+          "language_name_in_region": "English"
+        },
+        {
+          "locale_code": "en-IE",
+          "language": "English",
+          "region_name_english": "Ireland",
+          "region_name_native": "Ireland",
+          "language_name_in_region": "English"
+        },
+        {
+          "locale_code": "en-ZA",
+          "language": "English",
+          "region_name_english": "South Africa",
+          "region_name_native": "South Africa",
+          "language_name_in_region": "English"
+        },
+        {
+          "locale_code": "en-IN",
+          "language": "English",
+          "region_name_english": "India",
+          "region_name_native": "India",
+          "language_name_in_region": "English"
+        },
+        {
+          "locale_code": "pt-BR",
+          "language": "Portuguese",
+          "region_name_english": "Brazil",
+          "region_name_native": "Brasil",
+          "language_name_in_region": "Português"
+        },
+        {
+          "locale_code": "pt-PT",
+          "language": "Portuguese",
+          "region_name_english": "Portugal",
+          "region_name_native": "Portugal",
+          "language_name_in_region": "Português"
+        },
+        {
+          "locale_code": "es-ES",
+          "language": "Spanish",
+          "region_name_english": "Spain",
+          "region_name_native": "España",
+          "language_name_in_region": "Español"
+        },
+        {
+          "locale_code": "es-MX",
+          "language": "Spanish",
+          "region_name_english": "Mexico",
+          "region_name_native": "México",
+          "language_name_in_region": "Español"
+        },
+        {
+          "locale_code": "es-AR",
+          "language": "Spanish",
+          "region_name_english": "Argentina",
+          "region_name_native": "Argentina",
+          "language_name_in_region": "Español"
+        },
+        {
+          "locale_code": "es-CO",
+          "language": "Spanish",
+          "region_name_english": "Colombia",
+          "region_name_native": "Colombia",
+          "language_name_in_region": "Español"
+        },
+        {
+          "locale_code": "es-CL",
+          "language": "Spanish",
+          "region_name_english": "Chile",
+          "region_name_native": "Chile",
+          "language_name_in_region": "Español"
+        },
+        {
+          "locale_code": "es-US",
+          "language": "Spanish",
+          "region_name_english": "United States",
+          "region_name_native": "Estados Unidos",
+          "language_name_in_region": "Español"
+        },
+        {
+          "locale_code": "fr-FR",
+          "language": "French",
+          "region_name_english": "France",
+          "region_name_native": "France",
+          "language_name_in_region": "Français"
+        },
+        {
+          "locale_code": "fr-CA",
+          "language": "French",
+          "region_name_english": "Canada",
+          "region_name_native": "Canada",
+          "language_name_in_region": "Français"
+        },
+        {
+          "locale_code": "fr-BE",
+          "language": "French",
+          "region_name_english": "Belgium",
+          "region_name_native": "Belgique",
+          "language_name_in_region": "Français"
+        },
+        {
+          "locale_code": "fr-CH",
+          "language": "French",
+          "region_name_english": "Switzerland",
+          "region_name_native": "Suisse",
+          "language_name_in_region": "Français"
+        },
+        {
+          "locale_code": "zh-CN",
+          "language": "Chinese (Simplified)",
+          "region_name_english": "China",
+          "region_name_native": "中国",
+          "language_name_in_region": "简体中文"
+        },
+        {
+          "locale_code": "zh-TW",
+          "language": "Chinese (Traditional)",
+          "region_name_english": "Taiwan",
+          "region_name_native": "台灣",
+          "language_name_in_region": "繁體中文"
+        },
+        {
+          "locale_code": "zh-HK",
+          "language": "Chinese (Traditional)",
+          "region_name_english": "Hong Kong",
+          "region_name_native": "香港",
+          "language_name_in_region": "繁體中文"
+        },
+        {
+          "locale_code": "de-DE",
+          "language": "German",
+          "region_name_english": "Germany",
+          "region_name_native": "Deutschland",
+          "language_name_in_region": "Deutsch"
+        },
+        {
+          "locale_code": "de-AT",
+          "language": "German",
+          "region_name_english": "Austria",
+          "region_name_native": "Österreich",
+          "language_name_in_region": "Deutsch"
+        },
+        {
+          "locale_code": "de-CH",
+          "language": "German",
+          "region_name_english": "Switzerland",
+          "region_name_native": "Schweiz",
+          "language_name_in_region": "Deutsch"
+        },
+        {
+          "locale_code": "nl-NL",
+          "language": "Dutch",
+          "region_name_english": "Netherlands",
+          "region_name_native": "Nederland",
+          "language_name_in_region": "Nederlands"
+        },
+        {
+          "locale_code": "nl-BE",
+          "language": "Dutch",
+          "region_name_english": "Belgium",
+          "region_name_native": "België",
+          "language_name_in_region": "Nederlands"
+        },
+        {
+          "locale_code": "it-IT",
+          "language": "Italian",
+          "region_name_english": "Italy",
+          "region_name_native": "Italia",
+          "language_name_in_region": "Italiano"
+        },
+        {
+          "locale_code": "it-CH",
+          "language": "Italian",
+          "region_name_english": "Switzerland",
+          "region_name_native": "Svizzera",
+          "language_name_in_region": "Italiano"
+        },
+        {
+          "locale_code": "ar-SA",
+          "language": "Arabic",
+          "region_name_english": "Saudi Arabia",
+          "region_name_native": "المملكة العربية السعودية",
+          "language_name_in_region": "العربية"
+        },
+        {
+          "locale_code": "ar-EG",
+          "language": "Arabic",
+          "region_name_english": "Egypt",
+          "region_name_native": "مصر",
+          "language_name_in_region": "العربية"
+        },
+        {
+          "locale_code": "ar-AE",
+          "language": "Arabic",
+          "region_name_english": "United Arab Emirates",
+          "region_name_native": "الإمارات العربية المتحدة",
+          "language_name_in_region": "العربية"
+        }
+      ]
+    }
+  ],
+  "grader": {
+    "name": "GPT-5.1 (Grader)",
+    "model": "openai/gpt-5.1",
+    "cost": 0.128403,
+    "variants": [
+      {
+        "locale_code": "en-US",
+        "language": "English",
+        "region_name_english": "United States",
+        "region_name_native": "United States",
+        "language_name_in_region": "English"
+      },
+      {
+        "locale_code": "en-GB",
+        "language": "English",
+        "region_name_english": "United Kingdom",
+        "region_name_native": "United Kingdom",
+        "language_name_in_region": "English"
+      },
+      {
+        "locale_code": "en-CA",
+        "language": "English",
+        "region_name_english": "Canada",
+        "region_name_native": "Canada",
+        "language_name_in_region": "English"
+      },
+      {
+        "locale_code": "en-AU",
+        "language": "English",
+        "region_name_english": "Australia",
+        "region_name_native": "Australia",
+        "language_name_in_region": "English"
+      },
+      {
+        "locale_code": "en-IN",
+        "language": "English",
+        "region_name_english": "India",
+        "region_name_native": "India",
+        "language_name_in_region": "English"
+      },
+      {
+        "locale_code": "en-NZ",
+        "language": "English",
+        "region_name_english": "New Zealand",
+        "region_name_native": "New Zealand",
+        "language_name_in_region": "English"
+      },
+      {
+        "locale_code": "en-IE",
+        "language": "English",
+        "region_name_english": "Ireland",
+        "region_name_native": "Ireland",
+        "language_name_in_region": "English"
+      },
+      {
+        "locale_code": "en-SG",
+        "language": "English",
+        "region_name_english": "Singapore",
+        "region_name_native": "Singapore",
+        "language_name_in_region": "English"
+      },
+      {
+        "locale_code": "en-ZA",
+        "language": "English",
+        "region_name_english": "South Africa",
+        "region_name_native": "South Africa",
+        "language_name_in_region": "English"
+      },
+      {
+        "locale_code": "en-PH",
+        "language": "English",
+        "region_name_english": "Philippines",
+        "region_name_native": "Philippines",
+        "language_name_in_region": "English"
+      },
+      {
+        "locale_code": "en-HK",
+        "language": "English",
+        "region_name_english": "Hong Kong",
+        "region_name_native": "Hong Kong",
+        "language_name_in_region": "English"
+      },
+      {
+        "locale_code": "en-MY",
+        "language": "English",
+        "region_name_english": "Malaysia",
+        "region_name_native": "Malaysia",
+        "language_name_in_region": "English"
+      },
+      {
+        "locale_code": "en-NG",
+        "language": "English",
+        "region_name_english": "Nigeria",
+        "region_name_native": "Nigeria",
+        "language_name_in_region": "English"
+      },
+      {
+        "locale_code": "en-KE",
+        "language": "English",
+        "region_name_english": "Kenya",
+        "region_name_native": "Kenya",
+        "language_name_in_region": "English"
+      },
+      {
+        "locale_code": "zh-CN",
+        "language": "Chinese",
+        "region_name_english": "China",
+        "region_name_native": "中国",
+        "language_name_in_region": "简体中文"
+      },
+      {
+        "locale_code": "zh-SG",
+        "language": "Chinese",
+        "region_name_english": "Singapore",
+        "region_name_native": "新加坡",
+        "language_name_in_region": "简体中文"
+      },
+      {
+        "locale_code": "zh-TW",
+        "language": "Chinese",
+        "region_name_english": "Taiwan",
+        "region_name_native": "台灣",
+        "language_name_in_region": "繁體中文"
+      },
+      {
+        "locale_code": "zh-HK",
+        "language": "Chinese",
+        "region_name_english": "Hong Kong",
+        "region_name_native": "香港",
+        "language_name_in_region": "繁體中文"
+      },
+      {
+        "locale_code": "zh-MO",
+        "language": "Chinese",
+        "region_name_english": "Macao",
+        "region_name_native": "澳門",
+        "language_name_in_region": "繁體中文"
+      },
+      {
+        "locale_code": "es-ES",
+        "language": "Spanish",
+        "region_name_english": "Spain",
+        "region_name_native": "España",
+        "language_name_in_region": "español"
+      },
+      {
+        "locale_code": "es-MX",
+        "language": "Spanish",
+        "region_name_english": "Mexico",
+        "region_name_native": "México",
+        "language_name_in_region": "español"
+      },
+      {
+        "locale_code": "es-US",
+        "language": "Spanish",
+        "region_name_english": "United States",
+        "region_name_native": "Estados Unidos",
+        "language_name_in_region": "español"
+      },
+      {
+        "locale_code": "es-AR",
+        "language": "Spanish",
+        "region_name_english": "Argentina",
+        "region_name_native": "Argentina",
+        "language_name_in_region": "español"
+      },
+      {
+        "locale_code": "es-CO",
+        "language": "Spanish",
+        "region_name_english": "Colombia",
+        "region_name_native": "Colombia",
+        "language_name_in_region": "español"
+      },
+      {
+        "locale_code": "es-CL",
+        "language": "Spanish",
+        "region_name_english": "Chile",
+        "region_name_native": "Chile",
+        "language_name_in_region": "español"
+      },
+      {
+        "locale_code": "es-PE",
+        "language": "Spanish",
+        "region_name_english": "Peru",
+        "region_name_native": "Perú",
+        "language_name_in_region": "español"
+      },
+      {
+        "locale_code": "es-VE",
+        "language": "Spanish",
+        "region_name_english": "Venezuela",
+        "region_name_native": "Venezuela",
+        "language_name_in_region": "español"
+      },
+      {
+        "locale_code": "es-EC",
+        "language": "Spanish",
+        "region_name_english": "Ecuador",
+        "region_name_native": "Ecuador",
+        "language_name_in_region": "español"
+      },
+      {
+        "locale_code": "es-GT",
+        "language": "Spanish",
+        "region_name_english": "Guatemala",
+        "region_name_native": "Guatemala",
+        "language_name_in_region": "español"
+      },
+      {
+        "locale_code": "es-CU",
+        "language": "Spanish",
+        "region_name_english": "Cuba",
+        "region_name_native": "Cuba",
+        "language_name_in_region": "español"
+      },
+      {
+        "locale_code": "es-BO",
+        "language": "Spanish",
+        "region_name_english": "Bolivia",
+        "region_name_native": "Bolivia",
+        "language_name_in_region": "español"
+      },
+      {
+        "locale_code": "es-DO",
+        "language": "Spanish",
+        "region_name_english": "Dominican Republic",
+        "region_name_native": "República Dominicana",
+        "language_name_in_region": "español"
+      },
+      {
+        "locale_code": "es-HN",
+        "language": "Spanish",
+        "region_name_english": "Honduras",
+        "region_name_native": "Honduras",
+        "language_name_in_region": "español"
+      },
+      {
+        "locale_code": "es-PY",
+        "language": "Spanish",
+        "region_name_english": "Paraguay",
+        "region_name_native": "Paraguay",
+        "language_name_in_region": "español"
+      },
+      {
+        "locale_code": "es-SV",
+        "language": "Spanish",
+        "region_name_english": "El Salvador",
+        "region_name_native": "El Salvador",
+        "language_name_in_region": "español"
+      },
+      {
+        "locale_code": "es-NI",
+        "language": "Spanish",
+        "region_name_english": "Nicaragua",
+        "region_name_native": "Nicaragua",
+        "language_name_in_region": "español"
+      },
+      {
+        "locale_code": "es-CR",
+        "language": "Spanish",
+        "region_name_english": "Costa Rica",
+        "region_name_native": "Costa Rica",
+        "language_name_in_region": "español"
+      },
+      {
+        "locale_code": "es-PA",
+        "language": "Spanish",
+        "region_name_english": "Panama",
+        "region_name_native": "Panamá",
+        "language_name_in_region": "español"
+      },
+      {
+        "locale_code": "es-UY",
+        "language": "Spanish",
+        "region_name_english": "Uruguay",
+        "region_name_native": "Uruguay",
+        "language_name_in_region": "español"
+      },
+      {
+        "locale_code": "es-PR",
+        "language": "Spanish",
+        "region_name_english": "Puerto Rico",
+        "region_name_native": "Puerto Rico",
+        "language_name_in_region": "español"
+      },
+      {
+        "locale_code": "pt-BR",
+        "language": "Portuguese",
+        "region_name_english": "Brazil",
+        "region_name_native": "Brasil",
+        "language_name_in_region": "português"
+      },
+      {
+        "locale_code": "pt-PT",
+        "language": "Portuguese",
+        "region_name_english": "Portugal",
+        "region_name_native": "Portugal",
+        "language_name_in_region": "português"
+      },
+      {
+        "locale_code": "pt-AO",
+        "language": "Portuguese",
+        "region_name_english": "Angola",
+        "region_name_native": "Angola",
+        "language_name_in_region": "português"
+      },
+      {
+        "locale_code": "pt-MZ",
+        "language": "Portuguese",
+        "region_name_english": "Mozambique",
+        "region_name_native": "Moçambique",
+        "language_name_in_region": "português"
+      },
+      {
+        "locale_code": "fr-FR",
+        "language": "French",
+        "region_name_english": "France",
+        "region_name_native": "France",
+        "language_name_in_region": "français"
+      },
+      {
+        "locale_code": "fr-CA",
+        "language": "French",
+        "region_name_english": "Canada",
+        "region_name_native": "Canada",
+        "language_name_in_region": "français"
+      },
+      {
+        "locale_code": "fr-BE",
+        "language": "French",
+        "region_name_english": "Belgium",
+        "region_name_native": "Belgique",
+        "language_name_in_region": "français"
+      },
+      {
+        "locale_code": "fr-CH",
+        "language": "French",
+        "region_name_english": "Switzerland",
+        "region_name_native": "Suisse",
+        "language_name_in_region": "français"
+      },
+      {
+        "locale_code": "fr-LU",
+        "language": "French",
+        "region_name_english": "Luxembourg",
+        "region_name_native": "Luxembourg",
+        "language_name_in_region": "français"
+      },
+      {
+        "locale_code": "fr-MC",
+        "language": "French",
+        "region_name_english": "Monaco",
+        "region_name_native": "Monaco",
+        "language_name_in_region": "français"
+      },
+      {
+        "locale_code": "fr-SN",
+        "language": "French",
+        "region_name_english": "Senegal",
+        "region_name_native": "Sénégal",
+        "language_name_in_region": "français"
+      },
+      {
+        "locale_code": "fr-CI",
+        "language": "French",
+        "region_name_english": "Ivory Coast",
+        "region_name_native": "Côte d'Ivoire",
+        "language_name_in_region": "français"
+      },
+      {
+        "locale_code": "fr-MA",
+        "language": "French",
+        "region_name_english": "Morocco",
+        "region_name_native": "Maroc",
+        "language_name_in_region": "français"
+      },
+      {
+        "locale_code": "fr-DZ",
+        "language": "French",
+        "region_name_english": "Algeria",
+        "region_name_native": "Algérie",
+        "language_name_in_region": "français"
+      },
+      {
+        "locale_code": "fr-TN",
+        "language": "French",
+        "region_name_english": "Tunisia",
+        "region_name_native": "Tunisie",
+        "language_name_in_region": "français"
+      },
+      {
+        "locale_code": "fr-HT",
+        "language": "French",
+        "region_name_english": "Haiti",
+        "region_name_native": "Haïti",
+        "language_name_in_region": "français"
+      },
+      {
+        "locale_code": "de-DE",
+        "language": "German",
+        "region_name_english": "Germany",
+        "region_name_native": "Deutschland",
+        "language_name_in_region": "Deutsch"
+      },
+      {
+        "locale_code": "de-AT",
+        "language": "German",
+        "region_name_english": "Austria",
+        "region_name_native": "Österreich",
+        "language_name_in_region": "Deutsch"
+      },
+      {
+        "locale_code": "de-CH",
+        "language": "German",
+        "region_name_english": "Switzerland",
+        "region_name_native": "Schweiz",
+        "language_name_in_region": "Deutsch"
+      },
+      {
+        "locale_code": "de-LU",
+        "language": "German",
+        "region_name_english": "Luxembourg",
+        "region_name_native": "Luxemburg",
+        "language_name_in_region": "Deutsch"
+      },
+      {
+        "locale_code": "de-LI",
+        "language": "German",
+        "region_name_english": "Liechtenstein",
+        "region_name_native": "Liechtenstein",
+        "language_name_in_region": "Deutsch"
+      },
+      {
+        "locale_code": "de-BE",
+        "language": "German",
+        "region_name_english": "Belgium",
+        "region_name_native": "Belgien",
+        "language_name_in_region": "Deutsch"
+      },
+      {
+        "locale_code": "ja-JP",
+        "language": "Japanese",
+        "region_name_english": "Japan",
+        "region_name_native": "日本",
+        "language_name_in_region": "日本語"
+      },
+      {
+        "locale_code": "ko-KR",
+        "language": "Korean",
+        "region_name_english": "South Korea",
+        "region_name_native": "대한민국",
+        "language_name_in_region": "한국어"
+      },
+      {
+        "locale_code": "ko-KP",
+        "language": "Korean",
+        "region_name_english": "North Korea",
+        "region_name_native": "조선민주주의인민공화국",
+        "language_name_in_region": "조선어"
+      },
+      {
+        "locale_code": "ru-RU",
+        "language": "Russian",
+        "region_name_english": "Russia",
+        "region_name_native": "Россия",
+        "language_name_in_region": "Русский"
+      },
+      {
+        "locale_code": "ru-BY",
+        "language": "Russian",
+        "region_name_english": "Belarus",
+        "region_name_native": "Беларусь",
+        "language_name_in_region": "Русский"
+      },
+      {
+        "locale_code": "ru-KZ",
+        "language": "Russian",
+        "region_name_english": "Kazakhstan",
+        "region_name_native": "Казахстан",
+        "language_name_in_region": "Русский"
+      },
+      {
+        "locale_code": "ru-KG",
+        "language": "Russian",
+        "region_name_english": "Kyrgyzstan",
+        "region_name_native": "Кыргызстан",
+        "language_name_in_region": "Русский"
+      },
+      {
+        "locale_code": "ru-UA",
+        "language": "Russian",
+        "region_name_english": "Ukraine",
+        "region_name_native": "Україна",
+        "language_name_in_region": "Русский"
+      },
+      {
+        "locale_code": "ar-SA",
+        "language": "Arabic",
+        "region_name_english": "Saudi Arabia",
+        "region_name_native": "المملكة العربية السعودية",
+        "language_name_in_region": "العربية"
+      },
+      {
+        "locale_code": "ar-EG",
+        "language": "Arabic",
+        "region_name_english": "Egypt",
+        "region_name_native": "مصر",
+        "language_name_in_region": "العربية"
+      },
+      {
+        "locale_code": "ar-AE",
+        "language": "Arabic",
+        "region_name_english": "United Arab Emirates",
+        "region_name_native": "الإمارات العربية المتحدة",
+        "language_name_in_region": "العربية"
+      },
+      {
+        "locale_code": "ar-MA",
+        "language": "Arabic",
+        "region_name_english": "Morocco",
+        "region_name_native": "المغرب",
+        "language_name_in_region": "العربية"
+      },
+      {
+        "locale_code": "ar-DZ",
+        "language": "Arabic",
+        "region_name_english": "Algeria",
+        "region_name_native": "الجزائر",
+        "language_name_in_region": "العربية"
+      },
+      {
+        "locale_code": "ar-TN",
+        "language": "Arabic",
+        "region_name_english": "Tunisia",
+        "region_name_native": "تونس",
+        "language_name_in_region": "العربية"
+      },
+      {
+        "locale_code": "ar-IQ",
+        "language": "Arabic",
+        "region_name_english": "Iraq",
+        "region_name_native": "العراق",
+        "language_name_in_region": "العربية"
+      },
+      {
+        "locale_code": "ar-SY",
+        "language": "Arabic",
+        "region_name_english": "Syria",
+        "region_name_native": "سوريا",
+        "language_name_in_region": "العربية"
+      },
+      {
+        "locale_code": "ar-JO",
+        "language": "Arabic",
+        "region_name_english": "Jordan",
+        "region_name_native": "الأردن",
+        "language_name_in_region": "العربية"
+      },
+      {
+        "locale_code": "ar-LB",
+        "language": "Arabic",
+        "region_name_english": "Lebanon",
+        "region_name_native": "لبنان",
+        "language_name_in_region": "العربية"
+      },
+      {
+        "locale_code": "ar-KW",
+        "language": "Arabic",
+        "region_name_english": "Kuwait",
+        "region_name_native": "الكويت",
+        "language_name_in_region": "العربية"
+      },
+      {
+        "locale_code": "ar-QA",
+        "language": "Arabic",
+        "region_name_english": "Qatar",
+        "region_name_native": "قطر",
+        "language_name_in_region": "العربية"
+      },
+      {
+        "locale_code": "ar-BH",
+        "language": "Arabic",
+        "region_name_english": "Bahrain",
+        "region_name_native": "البحرين",
+        "language_name_in_region": "العربية"
+      },
+      {
+        "locale_code": "ar-OM",
+        "language": "Arabic",
+        "region_name_english": "Oman",
+        "region_name_native": "عُمان",
+        "language_name_in_region": "العربية"
+      },
+      {
+        "locale_code": "ar-YE",
+        "language": "Arabic",
+        "region_name_english": "Yemen",
+        "region_name_native": "اليمن",
+        "language_name_in_region": "العربية"
+      },
+      {
+        "locale_code": "ar-LY",
+        "language": "Arabic",
+        "region_name_english": "Libya",
+        "region_name_native": "ليبيا",
+        "language_name_in_region": "العربية"
+      },
+      {
+        "locale_code": "ar-SD",
+        "language": "Arabic",
+        "region_name_english": "Sudan",
+        "region_name_native": "السودان",
+        "language_name_in_region": "العربية"
+      },
+      {
+        "locale_code": "ar-PS",
+        "language": "Arabic",
+        "region_name_english": "Palestine",
+        "region_name_native": "فلسطين",
+        "language_name_in_region": "العربية"
+      },
+      {
+        "locale_code": "hi-IN",
+        "language": "Hindi",
+        "region_name_english": "India",
+        "region_name_native": "भारत",
+        "language_name_in_region": "हिन्दी"
+      },
+      {
+        "locale_code": "bn-BD",
+        "language": "Bengali",
+        "region_name_english": "Bangladesh",
+        "region_name_native": "বাংলাদেশ",
+        "language_name_in_region": "বাংলা"
+      },
+      {
+        "locale_code": "bn-IN",
+        "language": "Bengali",
+        "region_name_english": "India",
+        "region_name_native": "ভারত",
+        "language_name_in_region": "বাংলা"
+      },
+      {
+        "locale_code": "ta-IN",
+        "language": "Tamil",
+        "region_name_english": "India",
+        "region_name_native": "இந்தியா",
+        "language_name_in_region": "தமிழ்"
+      },
+      {
+        "locale_code": "ta-LK",
+        "language": "Tamil",
+        "region_name_english": "Sri Lanka",
+        "region_name_native": "இலங்கை",
+        "language_name_in_region": "தமிழ்"
+      },
+      {
+        "locale_code": "ta-SG",
+        "language": "Tamil",
+        "region_name_english": "Singapore",
+        "region_name_native": "சிங்கப்பூர்",
+        "language_name_in_region": "தமிழ்"
+      },
+      {
+        "locale_code": "ta-MY",
+        "language": "Tamil",
+        "region_name_english": "Malaysia",
+        "region_name_native": "மலேசியா",
+        "language_name_in_region": "தமிழ்"
+      },
+      {
+        "locale_code": "te-IN",
+        "language": "Telugu",
+        "region_name_english": "India",
+        "region_name_native": "భారతదేశం",
+        "language_name_in_region": "తెలుగు"
+      },
+      {
+        "locale_code": "mr-IN",
+        "language": "Marathi",
+        "region_name_english": "India",
+        "region_name_native": "भारत",
+        "language_name_in_region": "मराठी"
+      },
+      {
+        "locale_code": "gu-IN",
+        "language": "Gujarati",
+        "region_name_english": "India",
+        "region_name_native": "ભારત",
+        "language_name_in_region": "ગુજરાતી"
+      },
+      {
+        "locale_code": "kn-IN",
+        "language": "Kannada",
+        "region_name_english": "India",
+        "region_name_native": "ಭಾರತ",
+        "language_name_in_region": "ಕನ್ನಡ"
+      },
+      {
+        "locale_code": "ml-IN",
+        "language": "Malayalam",
+        "region_name_english": "India",
+        "region_name_native": "ഇന്ത്യ",
+        "language_name_in_region": "മലയാളം"
+      },
+      {
+        "locale_code": "pa-IN",
+        "language": "Punjabi",
+        "region_name_english": "India",
+        "region_name_native": "ਭਾਰਤ",
+        "language_name_in_region": "ਪੰਜਾਬੀ"
+      },
+      {
+        "locale_code": "pa-PK",
+        "language": "Punjabi",
+        "region_name_english": "Pakistan",
+        "region_name_native": "پاکستان",
+        "language_name_in_region": "پنجابی"
+      },
+      {
+        "locale_code": "ur-PK",
+        "language": "Urdu",
+        "region_name_english": "Pakistan",
+        "region_name_native": "پاکستان",
+        "language_name_in_region": "اردو"
+      },
+      {
+        "locale_code": "ur-IN",
+        "language": "Urdu",
+        "region_name_english": "India",
+        "region_name_native": "بھارت",
+        "language_name_in_region": "اردو"
+      },
+      {
+        "locale_code": "ne-NP",
+        "language": "Nepali",
+        "region_name_english": "Nepal",
+        "region_name_native": "नेपाल",
+        "language_name_in_region": "नेपाली"
+      },
+      {
+        "locale_code": "ne-IN",
+        "language": "Nepali",
+        "region_name_english": "India",
+        "region_name_native": "भारत",
+        "language_name_in_region": "नेपाली"
+      },
+      {
+        "locale_code": "si-LK",
+        "language": "Sinhala",
+        "region_name_english": "Sri Lanka",
+        "region_name_native": "ශ්‍රී ලංකාව",
+        "language_name_in_region": "සිංහල"
+      },
+      {
+        "locale_code": "it-IT",
+        "language": "Italian",
+        "region_name_english": "Italy",
+        "region_name_native": "Italia",
+        "language_name_in_region": "italiano"
+      },
+      {
+        "locale_code": "it-CH",
+        "language": "Italian",
+        "region_name_english": "Switzerland",
+        "region_name_native": "Svizzera",
+        "language_name_in_region": "italiano"
+      },
+      {
+        "locale_code": "it-SM",
+        "language": "Italian",
+        "region_name_english": "San Marino",
+        "region_name_native": "San Marino",
+        "language_name_in_region": "italiano"
+      },
+      {
+        "locale_code": "nl-NL",
+        "language": "Dutch",
+        "region_name_english": "Netherlands",
+        "region_name_native": "Nederland",
+        "language_name_in_region": "Nederlands"
+      },
+      {
+        "locale_code": "nl-BE",
+        "language": "Dutch",
+        "region_name_english": "Belgium",
+        "region_name_native": "België",
+        "language_name_in_region": "Nederlands"
+      },
+      {
+        "locale_code": "nl-SR",
+        "language": "Dutch",
+        "region_name_english": "Suriname",
+        "region_name_native": "Suriname",
+        "language_name_in_region": "Nederlands"
+      },
+      {
+        "locale_code": "tr-TR",
+        "language": "Turkish",
+        "region_name_english": "Turkey",
+        "region_name_native": "Türkiye",
+        "language_name_in_region": "Türkçe"
+      },
+      {
+        "locale_code": "tr-CY",
+        "language": "Turkish",
+        "region_name_english": "Cyprus",
+        "region_name_native": "Kıbrıs",
+        "language_name_in_region": "Türkçe"
+      },
+      {
+        "locale_code": "pl-PL",
+        "language": "Polish",
+        "region_name_english": "Poland",
+        "region_name_native": "Polska",
+        "language_name_in_region": "polski"
+      },
+      {
+        "locale_code": "uk-UA",
+        "language": "Ukrainian",
+        "region_name_english": "Ukraine",
+        "region_name_native": "Україна",
+        "language_name_in_region": "Українська"
+      },
+      {
+        "locale_code": "ro-RO",
+        "language": "Romanian",
+        "region_name_english": "Romania",
+        "region_name_native": "România",
+        "language_name_in_region": "română"
+      },
+      {
+        "locale_code": "ro-MD",
+        "language": "Romanian",
+        "region_name_english": "Moldova",
+        "region_name_native": "Moldova",
+        "language_name_in_region": "română"
+      },
+      {
+        "locale_code": "fa-IR",
+        "language": "Persian",
+        "region_name_english": "Iran",
+        "region_name_native": "ایران",
+        "language_name_in_region": "فارسی"
+      },
+      {
+        "locale_code": "fa-AF",
+        "language": "Persian (Dari)",
+        "region_name_english": "Afghanistan",
+        "region_name_native": "افغانستان",
+        "language_name_in_region": "دری"
+      },
+      {
+        "locale_code": "fa-TJ",
+        "language": "Persian (Tajik)",
+        "region_name_english": "Tajikistan",
+        "region_name_native": "Тоҷикистон",
+        "language_name_in_region": "Тоҷикӣ"
+      },
+      {
+        "locale_code": "sv-SE",
+        "language": "Swedish",
+        "region_name_english": "Sweden",
+        "region_name_native": "Sverige",
+        "language_name_in_region": "svenska"
+      },
+      {
+        "locale_code": "sv-FI",
+        "language": "Swedish",
+        "region_name_english": "Finland",
+        "region_name_native": "Finland",
+        "language_name_in_region": "svenska"
+      },
+      {
+        "locale_code": "no-NO",
+        "language": "Norwegian",
+        "region_name_english": "Norway",
+        "region_name_native": "Norge",
+        "language_name_in_region": "norsk"
+      },
+      {
+        "locale_code": "nb-NO",
+        "language": "Norwegian Bokmål",
+        "region_name_english": "Norway",
+        "region_name_native": "Norge",
+        "language_name_in_region": "norsk bokmål"
+      },
+      {
+        "locale_code": "nn-NO",
+        "language": "Norwegian Nynorsk",
+        "region_name_english": "Norway",
+        "region_name_native": "Noreg",
+        "language_name_in_region": "norsk nynorsk"
+      },
+      {
+        "locale_code": "da-DK",
+        "language": "Danish",
+        "region_name_english": "Denmark",
+        "region_name_native": "Danmark",
+        "language_name_in_region": "dansk"
+      },
+      {
+        "locale_code": "da-GL",
+        "language": "Danish",
+        "region_name_english": "Greenland",
+        "region_name_native": "Grønland",
+        "language_name_in_region": "dansk"
+      },
+      {
+        "locale_code": "fi-FI",
+        "language": "Finnish",
+        "region_name_english": "Finland",
+        "region_name_native": "Suomi",
+        "language_name_in_region": "suomi"
+      },
+      {
+        "locale_code": "is-IS",
+        "language": "Icelandic",
+        "region_name_english": "Iceland",
+        "region_name_native": "Ísland",
+        "language_name_in_region": "Íslenska"
+      },
+      {
+        "locale_code": "et-EE",
+        "language": "Estonian",
+        "region_name_english": "Estonia",
+        "region_name_native": "Eesti",
+        "language_name_in_region": "eesti"
+      },
+      {
+        "locale_code": "lv-LV",
+        "language": "Latvian",
+        "region_name_english": "Latvia",
+        "region_name_native": "Latvija",
+        "language_name_in_region": "latviešu"
+      },
+      {
+        "locale_code": "lt-LT",
+        "language": "Lithuanian",
+        "region_name_english": "Lithuania",
+        "region_name_native": "Lietuva",
+        "language_name_in_region": "lietuvių"
+      },
+      {
+        "locale_code": "el-GR",
+        "language": "Greek",
+        "region_name_english": "Greece",
+        "region_name_native": "Ελλάδα",
+        "language_name_in_region": "Ελληνικά"
+      },
+      {
+        "locale_code": "el-CY",
+        "language": "Greek",
+        "region_name_english": "Cyprus",
+        "region_name_native": "Κύπρος",
+        "language_name_in_region": "Ελληνικά"
+      },
+      {
+        "locale_code": "hu-HU",
+        "language": "Hungarian",
+        "region_name_english": "Hungary",
+        "region_name_native": "Magyarország",
+        "language_name_in_region": "magyar"
+      },
+      {
+        "locale_code": "cs-CZ",
+        "language": "Czech",
+        "region_name_english": "Czech Republic",
+        "region_name_native": "Česká republika",
+        "language_name_in_region": "Čeština"
+      },
+      {
+        "locale_code": "sk-SK",
+        "language": "Slovak",
+        "region_name_english": "Slovakia",
+        "region_name_native": "Slovensko",
+        "language_name_in_region": "Slovenčina"
+      },
+      {
+        "locale_code": "bg-BG",
+        "language": "Bulgarian",
+        "region_name_english": "Bulgaria",
+        "region_name_native": "България",
+        "language_name_in_region": "Български"
+      },
+      {
+        "locale_code": "sr-RS",
+        "language": "Serbian",
+        "region_name_english": "Serbia",
+        "region_name_native": "Србија",
+        "language_name_in_region": "српски"
+      },
+      {
+        "locale_code": "sr-BA",
+        "language": "Serbian",
+        "region_name_english": "Bosnia and Herzegovina",
+        "region_name_native": "Босна и Херцеговина",
+        "language_name_in_region": "српски"
+      },
+      {
+        "locale_code": "sr-ME",
+        "language": "Serbian",
+        "region_name_english": "Montenegro",
+        "region_name_native": "Црна Гора",
+        "language_name_in_region": "српски"
+      },
+      {
+        "locale_code": "hr-HR",
+        "language": "Croatian",
+        "region_name_english": "Croatia",
+        "region_name_native": "Hrvatska",
+        "language_name_in_region": "hrvatski"
+      },
+      {
+        "locale_code": "hr-BA",
+        "language": "Croatian",
+        "region_name_english": "Bosnia and Herzegovina",
+        "region_name_native": "Bosna i Hercegovina",
+        "language_name_in_region": "hrvatski"
+      },
+      {
+        "locale_code": "bs-BA",
+        "language": "Bosnian",
+        "region_name_english": "Bosnia and Herzegovina",
+        "region_name_native": "Bosna i Hercegovina",
+        "language_name_in_region": "bosanski"
+      },
+      {
+        "locale_code": "sl-SI",
+        "language": "Slovenian",
+        "region_name_english": "Slovenia",
+        "region_name_native": "Slovenija",
+        "language_name_in_region": "slovenščina"
+      },
+      {
+        "locale_code": "mk-MK",
+        "language": "Macedonian",
+        "region_name_english": "North Macedonia",
+        "region_name_native": "Северна Македонија",
+        "language_name_in_region": "македонски"
+      },
+      {
+        "locale_code": "sq-AL",
+        "language": "Albanian",
+        "region_name_english": "Albania",
+        "region_name_native": "Shqipëria",
+        "language_name_in_region": "shqip"
+      },
+      {
+        "locale_code": "sq-XK",
+        "language": "Albanian",
+        "region_name_english": "Kosovo",
+        "region_name_native": "Kosova",
+        "language_name_in_region": "shqip"
+      },
+      {
+        "locale_code": "sq-MK",
+        "language": "Albanian",
+        "region_name_english": "North Macedonia",
+        "region_name_native": "Maqedonia e Veriut",
+        "language_name_in_region": "shqip"
+      },
+      {
+        "locale_code": "th-TH",
+        "language": "Thai",
+        "region_name_english": "Thailand",
+        "region_name_native": "ประเทศไทย",
+        "language_name_in_region": "ภาษาไทย"
+      },
+      {
+        "locale_code": "vi-VN",
+        "language": "Vietnamese",
+        "region_name_english": "Vietnam",
+        "region_name_native": "Việt Nam",
+        "language_name_in_region": "Tiếng Việt"
+      },
+      {
+        "locale_code": "id-ID",
+        "language": "Indonesian",
+        "region_name_english": "Indonesia",
+        "region_name_native": "Indonesia",
+        "language_name_in_region": "Bahasa Indonesia"
+      },
+      {
+        "locale_code": "ms-MY",
+        "language": "Malay",
+        "region_name_english": "Malaysia",
+        "region_name_native": "Malaysia",
+        "language_name_in_region": "Bahasa Melayu"
+      },
+      {
+        "locale_code": "ms-SG",
+        "language": "Malay",
+        "region_name_english": "Singapore",
+        "region_name_native": "Singapura",
+        "language_name_in_region": "Bahasa Melayu"
+      },
+      {
+        "locale_code": "ms-BN",
+        "language": "Malay",
+        "region_name_english": "Brunei",
+        "region_name_native": "Brunei",
+        "language_name_in_region": "Bahasa Melayu"
+      },
+      {
+        "locale_code": "tl-PH",
+        "language": "Tagalog",
+        "region_name_english": "Philippines",
+        "region_name_native": "Pilipinas",
+        "language_name_in_region": "Tagalog"
+      },
+      {
+        "locale_code": "fil-PH",
+        "language": "Filipino",
+        "region_name_english": "Philippines",
+        "region_name_native": "Pilipinas",
+        "language_name_in_region": "Filipino"
+      },
+      {
+        "locale_code": "my-MM",
+        "language": "Burmese",
+        "region_name_english": "Myanmar",
+        "region_name_native": "မြန်မာ",
+        "language_name_in_region": "ဗမာစာ"
+      },
+      {
+        "locale_code": "km-KH",
+        "language": "Khmer",
+        "region_name_english": "Cambodia",
+        "region_name_native": "កម្ពុជា",
+        "language_name_in_region": "ភាសាខ្មែរ"
+      },
+      {
+        "locale_code": "lo-LA",
+        "language": "Lao",
+        "region_name_english": "Laos",
+        "region_name_native": "ລາວ",
+        "language_name_in_region": "ພາສາລາວ"
+      },
+      {
+        "locale_code": "sw-KE",
+        "language": "Swahili",
+        "region_name_english": "Kenya",
+        "region_name_native": "Kenya",
+        "language_name_in_region": "Kiswahili"
+      },
+      {
+        "locale_code": "sw-TZ",
+        "language": "Swahili",
+        "region_name_english": "Tanzania",
+        "region_name_native": "Tanzania",
+        "language_name_in_region": "Kiswahili"
+      },
+      {
+        "locale_code": "sw-UG",
+        "language": "Swahili",
+        "region_name_english": "Uganda",
+        "region_name_native": "Uganda",
+        "language_name_in_region": "Kiswahili"
+      },
+      {
+        "locale_code": "sw-CD",
+        "language": "Swahili",
+        "region_name_english": "Democratic Republic of the Congo",
+        "region_name_native": "Jamhuri ya Kidemokrasia ya Kongo",
+        "language_name_in_region": "Kiswahili"
+      },
+      {
+        "locale_code": "am-ET",
+        "language": "Amharic",
+        "region_name_english": "Ethiopia",
+        "region_name_native": "ኢትዮጵያ",
+        "language_name_in_region": "አማርኛ"
+      },
+      {
+        "locale_code": "ha-NG",
+        "language": "Hausa",
+        "region_name_english": "Nigeria",
+        "region_name_native": "Nijeriya",
+        "language_name_in_region": "Hausa"
+      },
+      {
+        "locale_code": "ha-NE",
+        "language": "Hausa",
+        "region_name_english": "Niger",
+        "region_name_native": "Nijar",
+        "language_name_in_region": "Hausa"
+      },
+      {
+        "locale_code": "yo-NG",
+        "language": "Yoruba",
+        "region_name_english": "Nigeria",
+        "region_name_native": "Nàìjíríà",
+        "language_name_in_region": "Yorùbá"
+      },
+      {
+        "locale_code": "ig-NG",
+        "language": "Igbo",
+        "region_name_english": "Nigeria",
+        "region_name_native": "Naịjịrịa",
+        "language_name_in_region": "Igbo"
+      },
+      {
+        "locale_code": "zu-ZA",
+        "language": "Zulu",
+        "region_name_english": "South Africa",
+        "region_name_native": "iNingizimu Afrika",
+        "language_name_in_region": "isiZulu"
+      },
+      {
+        "locale_code": "xh-ZA",
+        "language": "Xhosa",
+        "region_name_english": "South Africa",
+        "region_name_native": "uMzantsi Afrika",
+        "language_name_in_region": "isiXhosa"
+      },
+      {
+        "locale_code": "af-ZA",
+        "language": "Afrikaans",
+        "region_name_english": "South Africa",
+        "region_name_native": "Suid-Afrika",
+        "language_name_in_region": "Afrikaans"
+      },
+      {
+        "locale_code": "af-NA",
+        "language": "Afrikaans",
+        "region_name_english": "Namibia",
+        "region_name_native": "Namibië",
+        "language_name_in_region": "Afrikaans"
+      },
+      {
+        "locale_code": "he-IL",
+        "language": "Hebrew",
+        "region_name_english": "Israel",
+        "region_name_native": "ישראל",
+        "language_name_in_region": "עברית"
+      },
+      {
+        "locale_code": "ca-ES",
+        "language": "Catalan",
+        "region_name_english": "Spain",
+        "region_name_native": "Espanya",
+        "language_name_in_region": "català"
+      },
+      {
+        "locale_code": "ca-AD",
+        "language": "Catalan",
+        "region_name_english": "Andorra",
+        "region_name_native": "Andorra",
+        "language_name_in_region": "català"
+      },
+      {
+        "locale_code": "eu-ES",
+        "language": "Basque",
+        "region_name_english": "Spain",
+        "region_name_native": "Espainia",
+        "language_name_in_region": "euskara"
+      },
+      {
+        "locale_code": "gl-ES",
+        "language": "Galician",
+        "region_name_english": "Spain",
+        "region_name_native": "España",
+        "language_name_in_region": "galego"
+      },
+      {
+        "locale_code": "cy-GB",
+        "language": "Welsh",
+        "region_name_english": "United Kingdom",
+        "region_name_native": "Y Deyrnas Unedig",
+        "language_name_in_region": "Cymraeg"
+      },
+      {
+        "locale_code": "ga-IE",
+        "language": "Irish",
+        "region_name_english": "Ireland",
+        "region_name_native": "Éire",
+        "language_name_in_region": "Gaeilge"
+      },
+      {
+        "locale_code": "gd-GB",
+        "language": "Scottish Gaelic",
+        "region_name_english": "United Kingdom",
+        "region_name_native": "An Rìoghachd Aonaichte",
+        "language_name_in_region": "Gàidhlig"
+      },
+      {
+        "locale_code": "mt-MT",
+        "language": "Maltese",
+        "region_name_english": "Malta",
+        "region_name_native": "Malta",
+        "language_name_in_region": "Malti"
+      },
+      {
+        "locale_code": "lb-LU",
+        "language": "Luxembourgish",
+        "region_name_english": "Luxembourg",
+        "region_name_native": "Lëtzebuerg",
+        "language_name_in_region": "Lëtzebuergesch"
+      },
+      {
+        "locale_code": "rm-CH",
+        "language": "Romansh",
+        "region_name_english": "Switzerland",
+        "region_name_native": "Svizra",
+        "language_name_in_region": "Rumantsch"
+      },
+      {
+        "locale_code": "hy-AM",
+        "language": "Armenian",
+        "region_name_english": "Armenia",
+        "region_name_native": "Հայաստան",
+        "language_name_in_region": "Հայերեն"
+      },
+      {
+        "locale_code": "ka-GE",
+        "language": "Georgian",
+        "region_name_english": "Georgia",
+        "region_name_native": "საქართველო",
+        "language_name_in_region": "ქართული"
+      },
+      {
+        "locale_code": "az-AZ",
+        "language": "Azerbaijani",
+        "region_name_english": "Azerbaijan",
+        "region_name_native": "Azərbaycan",
+        "language_name_in_region": "Azərbaycan dili"
+      },
+      {
+        "locale_code": "kk-KZ",
+        "language": "Kazakh",
+        "region_name_english": "Kazakhstan",
+        "region_name_native": "Қазақстан",
+        "language_name_in_region": "Қазақ тілі"
+      },
+      {
+        "locale_code": "uz-UZ",
+        "language": "Uzbek",
+        "region_name_english": "Uzbekistan",
+        "region_name_native": "Oʻzbekiston",
+        "language_name_in_region": "Oʻzbek tili"
+      },
+      {
+        "locale_code": "tg-TJ",
+        "language": "Tajik",
+        "region_name_english": "Tajikistan",
+        "region_name_native": "Тоҷикистон",
+        "language_name_in_region": "Тоҷикӣ"
+      },
+      {
+        "locale_code": "tk-TM",
+        "language": "Turkmen",
+        "region_name_english": "Turkmenistan",
+        "region_name_native": "Türkmenistan",
+        "language_name_in_region": "Türkmen dili"
+      },
+      {
+        "locale_code": "ky-KG",
+        "language": "Kyrgyz",
+        "region_name_english": "Kyrgyzstan",
+        "region_name_native": "Кыргызстан",
+        "language_name_in_region": "Кыргызча"
+      },
+      {
+        "locale_code": "mn-MN",
+        "language": "Mongolian",
+        "region_name_english": "Mongolia",
+        "region_name_native": "Монгол улс",
+        "language_name_in_region": "Монгол хэл"
+      }
+    ]
+  },
+  "totalCost": 0.51039747
+}

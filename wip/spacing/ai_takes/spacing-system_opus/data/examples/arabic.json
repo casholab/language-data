@@ -1,0 +1,39 @@
+{
+  "language_code": "ar",
+  "script_code": "Arab",
+  "spacing_type": "SPACE_DELIMITED",
+  "primary_attributes": {
+    "boundary_marking": "EXPLICIT_SPACE",
+    "segmentation_unit": "WORD",
+    "segmentation_predictability": "DETERMINISTIC",
+    "space_semantics": "WORD_DELIMITER",
+    "internal_separators": false
+  },
+  "secondary_attributes": {
+    "script_mixing_cues": false,
+    "cursive_joining": true,
+    "vowel_representation": "PARTIAL",
+    "pedagogical_spacing": false,
+    "line_break_rules": "SPACE_ONLY"
+  },
+  "computational": {
+    "tokenization_difficulty": 2,
+    "recommended_approach": "WHITESPACE_SPLIT",
+    "common_tokenizers": ["CAMeL Tools", "Farasa", "Stanford Arabic Segmenter", "Madamira"],
+    "ambiguity_notes": "Orthographic words may contain clitics (conjunctions, prepositions, pronouns) that are separate morphemes. Tokenization level depends on application: orthographic vs. morphological."
+  },
+  "notes": "Arabic is space-delimited at the orthographic word level. However, clitics attach to content words: وَالكِتَاب = وَ (and) + الـ (the) + كِتَاب (book). Morphological tokenization splits these. Cursive joining within words; letters change form by position. Short vowels typically unwritten except in Quran, children's books, dictionaries.",
+  "examples": [
+    {
+      "text": "أنا أتعلم اللغة العربية",
+      "segmented": "أنا|أتعلم|اللغة|العربية",
+      "translation": "I am learning the Arabic language"
+    },
+    {
+      "text": "وكتابها",
+      "segmented": "و|كتاب|ها (morphological) OR وكتابها (orthographic)",
+      "translation": "and her book"
+    }
+  ]
+}
+

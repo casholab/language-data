@@ -1,0 +1,34 @@
+{
+  "language_code": "en",
+  "script_code": "Latn",
+  "spacing_type": "SPACE_DELIMITED",
+  "primary_attributes": {
+    "boundary_marking": "EXPLICIT_SPACE",
+    "segmentation_unit": "WORD",
+    "segmentation_predictability": "DETERMINISTIC",
+    "space_semantics": "WORD_DELIMITER",
+    "internal_separators": false
+  },
+  "secondary_attributes": {
+    "script_mixing_cues": false,
+    "cursive_joining": false,
+    "vowel_representation": "FULL",
+    "pedagogical_spacing": false,
+    "line_break_rules": "SPACE_ONLY"
+  },
+  "computational": {
+    "tokenization_difficulty": 1,
+    "recommended_approach": "WHITESPACE_SPLIT",
+    "common_tokenizers": ["NLTK", "spaCy", "TreeTagger"],
+    "ambiguity_notes": "Hyphenated compounds and contractions require handling"
+  },
+  "notes": "Standard space-delimited orthography. Punctuation attaches to preceding word. Contractions (don't, won't) treated as single tokens or split depending on application.",
+  "examples": [
+    {
+      "text": "The quick brown fox jumps over the lazy dog.",
+      "segmented": "The|quick|brown|fox|jumps|over|the|lazy|dog|.",
+      "translation": null
+    }
+  ]
+}
+
